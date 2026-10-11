@@ -1,126 +1,86 @@
 # Veille épidémiologique du 11/10/2026
 
 Date de rédaction : 11/10/2026
-Sources : ECDC (ecdc.europa.eu), US CDC (cdc.gov), Africa CDC (africacdc.org), OMS (who.int), FluTracker (flutrackers.com)
+Sources : OMS, ECDC, US CDC, Africa CDC (sources officielles uniquement)
 
-## Pathogènes prioritaires (N ≥ 1)
+## Pathogènes prioritaires (N >= 1)
 
 ### Tableau récapitulatif
 
-| Pathogène | Niveau de risque N | Début de l'épidémie / 1er cas signalé | Région impactée |
+| Pathogène | Niveau de risque | Début de l'épidémie / 1er cas signalé | Pays, sous-continent ou continent impacté |
 |---|---|---|---|
-| Maladie à virus Ebola (Bundibugyo, BDBV) | N = 2 (E = 16) | Mai 2026 (RDC) | Est de la RDC (Ituri, Nord-Kivu, Haut-Uélé…), cas importés en Ouganda, au Kenya et dans l'UE |
-| Virus chikungunya | N = 2 (E = 13) | Saison 2026 (circulation autochtone en France dès l'été 2026) | France (146 cas autochtones), Italie, Amériques, Asie du Sud-Est (Inde) |
-| Virus de la dengue | N = 1 (E = 11) | Saison 2026 (transmission autochtone en Europe dès l'été 2026) | Italie (68 cas), France (6 cas), régions tropicales (> 2 millions de cas) |
-| Mpox (clade I) | N = 1 (E = 11) | Novembre 2024 (premiers cas clade I aux États-Unis) | États-Unis (≥ 22 États), Afrique centrale et de l'Est |
-| Pneumonie d'étiologie indéterminée (peste pulmonaire suspectée) — Irkoutsk | N = 1 (E = 10) | 29 septembre 2026 (hospitalisation) / décès le 2 octobre 2026 | Oblast d'Irkoutsk, Fédération de Russie |
-| Fièvre hémorragique Crimée-Congo (CCHF) | N = 1 (E = 9) | Saison 2026 (premiers cas autochtones au printemps 2026) | Espagne (4 cas autochtones) |
+| Virus Ebola Bundibugyo (BDBV) | N = 2 (E = 15) | Épidémie déclarée en mai 2026 (RDC) | RDC (est), Ouganda, Kenya ; cas importés en Europe (Allemagne, France, Royaume-Uni, Pays-Bas) |
+| Virus du Nil occidental (WNV) | N = 2 (E = 13) | Saison de transmission 2026 (été) | 18 pays d'Europe |
+| Virus chikungunya (CHIKV) | N = 2 (E = 13) | Transmission autochtone signalée depuis l'été 2026 | France (146 cas autochtones), Italie ; circulation mondiale (250 051 cas en 2026) |
+| Virus de la dengue (DENV) | N = 2 (E = 12) | Transmission autochtone en France et Italie depuis l'été 2026 | Amériques, Asie, Afrique ; cas autochtones en France et Italie |
+| Pneumonie d'étiologie indéterminée (peste pneumonique suspectée, Irkoutsk) | N = 1 (E = 10) | Hospitalisation le 29/09/2026, décès le 02/10/2026 | Fédération de Russie (oblast d'Irkoutsk) |
 
 ### Détail par pathogène
 
-- **Maladie à virus Ebola — virus Bundibugyo (E = 16, N = 2)**
-  - MCM = 5/8 : pas de vaccin homologué contre le virus Bundibugyo (les vaccins approuvés ciblent l'espèce Zaire) ; traitement symptomatique et anticorps monoclonaux en évaluation ; contre-mesures non médicales (isolement, recherche des contacts) mises en œuvre mais insuffisantes (ECDC, Africa CDC).
-  - TE = 5/5 : transmission interhumaine soutenue, expansion géographique continue (36 zones de santé touchées, dont Alimbongo au Nord-Kivu récemment), propagation internationale (cas importés au Kenya, Pays-Bas, France, Allemagne, États-Unis) (OMS DON, 7/10/2026).
-  - IC = 3/3 : létalité très élevée, ~48 % des cas confirmés (ECDC, 7/10/2026).
-  - IS = 3/4 : un cas importé a déjà été signalé en France (24/06/2026, rétabli) ; évacuations médicales vers l'UE (Pays-Bas, 1/10/2026) ; risque d'importation jugé très faible mais réel (ECDC, 8/10/2026).
-  - **E = 16 → N = 2**
-  - Nombre de cas : 8 728 cas confirmés cumulés en RDC, dont 4 205 décès (données au 6/10/2026 ; ECDC, 7/10/2026) ; 1 066 patients hospitalisés en isolement.
-  - Foyers principaux : est de la RDC — Ituri (28/36 zones de santé touchées), Nord-Kivu (17/34), Haut-Uélé (7/13), Tshopo, Bas-Uélé, Sud-Ubangi (OMS DON619, 7/10/2026) ; cas importé mortel au Kenya (décédé le 5/10/2026, 28 contacts en quarantaine) ; épisode ougandais clôturé le 25/08/2026 (20 cas, mai–juin) (ECDC, 8/10/2026).
-  - Variation sur la semaine : + 775 cas confirmés et + 379 décès depuis le DON du 25/09/2026 (OMS, 7/10/2026) ; hausse globale se poursuivant, avec des signes de ralentissement dans certaines zones selon le Directeur général de l'OMS (point presse du 7/10/2026 : 8 665 cas / 4 178 décès confirmés).
-  - Létalité : ~48 % (4 205 décès / 8 728 cas confirmés ; ECDC, 7/10/2026).
-  - Début de l'épidémie : mai 2026 en RDC — 17e flambée de maladie à virus Ebola en RDC, plus grande flambée jamais documentée à virus Bundibugyo (OMS DON619, 7/10/2026 ; Africa CDC, 2/10/2026).
+1. **Virus Ebola Bundibugyo (BDBV) (E = 15, N = 2)**
+   - Nombre de cas : 8 728 cas confirmés, dont 4 205 décès, et 1 066 patients hospitalisés en isolement (ECDC, données du 07/10/2026, au 06/10/2026) ; + 775 cas confirmés et 379 décès depuis le DON du 25/09/2026 (OMS, DON du 10/10/2026).
+   - Foyers principaux : est de la RDC (provinces du Bas-Uele, Haut-Uele, Ituri, Nord-Kivu — dont la zone de santé d'Alimbongo récemment touchée — Sud-Kivu, Sud-Ubangi, Tshopo ; 63 zones de santé touchées), cas importés en Ouganda (Kampala), premier cas importé confirmé au Kenya (décédé le 05/10/2026), évacuations sanitaires aux Pays-Bas (01/10/2026), cas importés précédents en Allemagne, en France (guéri le 04/07/2026) et au Royaume-Uni (ECDC, US CDC, Africa CDC, OMS, octobre 2026).
+   - Variation sur la semaine : hausse modérée — + 63 cas confirmés et + 27 décès entre les données au 05/10 et au 06/10 (ECDC, 07/10/2026) ; l'épidémie s'étend géographiquement (zone de santé supplémentaire) et la courbe est en plateau selon Africa CDC, qui met en garde contre une sous-déclaration possible (Africa CDC, 01/10/2026).
+   - Létalité : environ 48 % (4 205 décès / 8 728 cas confirmés ; ECDC, 07/10/2026) ; 50 soignants décédés depuis le début de l'épidémie (Africa CDC, 04/10/2026).
+   - Début de l'épidémie : mai 2026 (déclaration de l'épidémie en RDC ; ECDC, Threat Assessment Brief du 21/05/2026 ; Ouganda : éclosion déclarée le 15/05/2026).
+   - Justification des scores : MCM = 5/8 (pas de vaccin homologué ni de traitement spécifique contre le virus Bundibugyo, prise en charge symptomatique ; mesures non médicales connues mais difficiles à appliquer — insécurité, réticence communautaire ; sources OMS, Africa CDC). TE = 4/5 (transmission interhumaine soutenue, extension géographique continue, cas exportés ; source ECDC). IC = 3/3 (létalité d'environ 48 % ; source ECDC). IS = 3/4 (cas importés déjà survenus en France et en Europe, mesures publiques aux frontières probables ; sources ECDC, US CDC).
 
-- **Virus chikungunya (E = 13, N = 2)**
-  - MCM = 5/8 : pas de vaccin homologué en Europe ni de traitement antiviral spécifique ; prise en charge symptomatique et lutte antivectorielle (ECDC).
-  - TE = 4/5 : vecteurs Aedes albopictus/aegypti établis dans le sud de l'Europe ; transmission autochtone soutenue en France métropolitaine (ECDC, CDTR semaine 41, 9/10/2026).
-  - IC = 1/3 : maladie rarement mortelle mais arthralgies chroniques invalidantes (ECDC).
-  - IS = 3/4 : 146 cas autochtones en France métropolitaine, impact sanitaire régional réel (ECDC, 7/10/2026).
-  - **E = 13 → N = 2**
-  - Nombre de cas : France : 146 cas autochtones ; Italie : 1 cas autochtone (au 7/10/2026 ; ECDC CDTR semaine 41). Monde : 250 051 cas et 87 décès depuis le début de 2026 (ECDC, données de septembre 2026).
-  - Foyers principaux : France métropolitaine ; au niveau mondial, Asie du Sud-Est (Inde, État du Kerala, Thiruvananthapuram) et Amériques (ECDC, septembre 2026).
-  - Variation sur la semaine : circulation autochtone continue en France ; à l'échelle mondiale, hausse nette en août (29 268 cas) par rapport à juillet (6 748 cas) (ECDC, septembre 2026).
-  - Létalité : très faible — 87 décès associés sur 250 051 cas mondiaux en 2026, soit < 0,1 % (ECDC, septembre 2026).
-  - Début de l'épidémie : transmission autochtone européenne depuis l'été 2026 (saison 2026) (ECDC).
+2. **Virus du Nil occidental (WNV) (E = 13, N = 2)**
+   - Nombre de cas : 1 855 cas humains d'infection acquise localement depuis le début de la saison 2026, dans 208 zones affectées de 18 pays européens, dont 6 zones nouvellement affectées cette semaine (ECDC, CDTR semaine 41, données au 07/10/2026).
+   - Foyers principaux : 18 pays d'Europe (Europe du Sud et de l'Est principalement) ; extension continue du nombre de zones affectées (ECDC, CDTR semaines 40-41, octobre 2026).
+   - Variation sur la semaine : hausse — + 90 cas par rapport à la semaine 40 (1 765 cas au 02/10/2026) ; + 6 nouvelles zones affectées (ECDC, CDTR semaines 40-41).
+   - Létalité : formes neuro-invasives graves et décès rapportés principalement chez les personnes âgées et immunodéprimées ; pas de vaccin ni de traitement spécifique (ECDC, CDTR semaine 41, 09/10/2026).
+   - Début de l'épidémie : saison de transmission 2026 (surveillance estivale européenne) ; 16 zones signalées comme affectées pour la première fois dès la semaine 40 (ECDC, 02/10/2026).
+   - Justification des scores : MCM = 5/8 (ni vaccin ni traitement, lutte antivectorielle partiellement efficace ; source ECDC). TE = 4/5 (vecteur moustique présent en Europe, transmission vectorielle soutenue ; source ECDC). IC = 2/3 (formes neuro-invasives graves chez les sujets à risque ; source ECDC). IS = 2/4 (surveillance renforcée en Europe, risque modéré pour la France continentale ; source ECDC).
 
-- **Virus de la dengue (E = 11, N = 1)**
-  - MCM = 4/8 : vaccin (Qdenga) disponible uniquement pour certaines indications/voyageurs, pas d'antiviral spécifique, lutte antivectorielle opérationnelle (ECDC).
-  - TE = 4/5 : Aedes établis dans une grande partie de l'Europe du Sud, cas importés nombreux, transmission autochtone documentée (ECDC).
-  - IC = 1/3 : létalité faible en Europe, formes sévères possibles (ECDC).
-  - IS = 2/4 : transmission autochtone en Italie (68 cas) et en France (6 cas), impact limité mais avéré (ECDC, 7/10/2026).
-  - **E = 11 → N = 1**
-  - Nombre de cas : Italie : 68 cas autochtones ; France : 6 cas autochtones (au 7/10/2026 ; ECDC CDTR semaine 41). Monde : plus de 2 millions de cas et plus de 1 000 décès depuis le début de 2026 (ECDC, données de septembre 2026).
-  - Foyers principaux : Europe du Sud (Italie, France) ; régions tropicales d'Amérique, d'Asie et du Pacifique (ECDC).
-  - Variation sur la semaine : transmission autochtone européenne toujours active fin de saison ; Nouvelle-Calédonie en baisse (2 234 cas cumulés 2026, activité faible fin septembre) (ECDC, 17–18/09/2026).
-  - Létalité : > 1 000 décès pour > 2 millions de cas mondiaux en 2026 (< 0,1 %) ; aucun décès rapporté pour les cas européens par l'ECDC (ECDC, septembre 2026).
-  - Début de l'épidémie : saison 2026, transmission autochtone européenne depuis l'été 2026 (ECDC).
+3. **Virus chikungunya (CHIKV) (E = 13, N = 2)**
+   - Nombre de cas : France : 146 cas autochtones en 2026 ; Italie : 1 cas autochtone (ECDC, CDTR semaine 41, données au 07/10/2026) ; à l'échelle mondiale : 250 051 cas et 87 décès en 2026, dont 29 268 cas en août (ECDC, aperçu mondial, données au 30/08/2026).
+   - Foyers principaux : France métropolitaine (transmission autochtone), Italie ; circulation mondiale active en Asie, Afrique et Amériques (ECDC, octobre 2026).
+   - Variation sur la semaine : hausse en France — 146 cas au 07/10 contre 124 au 30/09 (ECDC, CDTR semaines 40-41) ; hausse mondiale en août (29 268 cas vs 6 748 en juillet ; ECDC, données au 30/08/2026).
+   - Létalité : faible (87 décès pour 250 051 cas en 2026, < 0,1 % ; ECDC, données au 30/08/2026).
+   - Début de l'épidémie : transmission autochtone détectée en France métropolitaine et en Italie au cours de l'été 2026 (ECDC, surveillance saisonnière 2026).
+   - Justification des scores : MCM = 5/8 (ni vaccin ni traitement spécifique, prise en charge symptomatique ; lutte antivectorielle partiellement efficace ; source ECDC). TE = 4/5 (Aedes albopictus établi en France et dans une grande partie de l'Europe, transmission vectorielle documentée ; source ECDC). IC = 1/3 (maladie généralement bénigne, arthralgies chroniques possibles ; source ECDC). IS = 3/4 (146 cas autochtones en France même, clusters locaux, médiatisation ; source ECDC).
 
-- **Mpox — clade I (E = 11, N = 1)**
-  - MCM = 3/8 : vaccins (JYNNEOS/IMVAMUNE) et traitement (tecovirimat) disponibles, mais couverture vaccinale limitée (US CDC).
-  - TE = 4/5 : depuis août 2026, proportion croissante de cas clade I aux États-Unis sans voyage international récent ni lien connu — émergence possible de transmission autochtone (US CDC, 5/10/2026).
-  - IC = 2/3 : létalité modérée du clade I en Afrique ; cas américains majoritairement non mortels (US CDC).
-  - IS = 2/4 : risque d'importation en France persistant, pas de transmission soutenue documentée dans l'UE cette semaine (US CDC ; ECDC CDTR).
-  - **E = 11 → N = 1**
-  - Nombre de cas : plus de 80 cas confirmés de clade I aux États-Unis depuis novembre 2024, dans au moins 22 États ; majorité chez des hommes gays, bisexuels ou ayant des rapports avec des hommes (US CDC, 5/10/2026).
-  - Foyers principaux : États-Unis (≥ 22 États) ; épidémie de clade I/II toujours active en Afrique centrale et de l'Est (US CDC).
-  - Variation sur la semaine : proportion croissante de cas sans lien de voyage depuis août 2026 — tendance à la hausse (US CDC, 5/10/2026).
-  - Létalité : aucun décès lié aux cas américains de clade I rapporté par le US CDC dans les données consultées (US CDC, 5/10/2026).
-  - Début de l'épidémie : premiers cas de clade I aux États-Unis en novembre 2024 ; épidémie africaine clade Ib identifiée en RDC en 2023–2024 (US CDC).
+4. **Virus de la dengue (DENV) (E = 12, N = 2)**
+   - Nombre de cas : plus de 2 millions de cas et plus de 1 000 décès dans le monde depuis le début de 2026 (ECDC, aperçu mondial, données au 30/09/2026) ; transmission autochtone signalée en France et en Italie en 2026 (ECDC, CDTR semaine 41, données au 07/10/2026).
+   - Foyers principaux : Amériques (dont une épidémie en expansion en Floride, États-Unis), Asie et Afrique ; foyers autochtones en Europe du Sud (France, Italie) liés à Aedes albopictus (ECDC, septembre-octobre 2026).
+   - Variation sur la semaine : saison de transmission active en Europe, avec des cas autochtones supplémentaires attendus dans les semaines à venir selon l'ECDC (ECDC, évaluation du risque dengue, octobre 2026).
+   - Létalité : environ 0,05 % à l'échelle mondiale (> 1 000 décès pour > 2 millions de cas en 2026 ; ECDC, données au 30/09/2026).
+   - Début de l'épidémie : transmission autochtone documentée en France et en Italie depuis l'été 2026 (ECDC, surveillance saisonnière 2026).
+   - Justification des scores : MCM = 4/8 (vaccin à usage restreint, pas de traitement antiviral, réhydratation efficace ; source ECDC). TE = 4/5 (vecteur établi en Europe, grandes épidémies mondiales ; source ECDC). IC = 2/3 (dengue sévère et hospitalisations chez certains patients ; source ECDC). IS = 2/4 (cas autochtones en France et Italie, pression ponctuelle possible sur le système de soins ; source ECDC).
 
-- **Pneumonie d'étiologie indéterminée, peste pulmonaire suspectée — Irkoutsk, Russie (E = 10, N = 1)**
-  - MCM = 3/8 : la peste pulmonaire est curable par antibiotiques si traitée précocement ; vaccin existant mais non utilisé en population générale (OMS, 7/10/2026).
-  - TE = 3/5 : transmission interhumaine possible par aérosols en cas de peste pulmonaire confirmée ; ~200 contacts placés en observation/quarantaine, pas de cas secondaire confirmé à ce jour (OMS DON620, 7/10/2026 ; FluTracker, 2–7/10/2026).
-  - IC = 3/3 : décès d'une technicienne de laboratoire (28 ans) le 2/10/2026 après une pneumonie sévère ; peste pulmonaire suspectée en raison d'une exposition professionnelle à l'Institut antipesteux d'Irkoutsk (OMS DON620).
-  - IS = 1/4 : risque pour l'Europe jugé très faible par l'OMS (6/10/2026) ; ECDC : informations insuffisantes pour conclure (CDTR semaine 41, 9/10/2026).
-  - **E = 10 → N = 1**
-  - Nombre de cas : 1 cas mortel confirmé (décès le 2/10/2026) ; aucune confirmation de peste à ce stade — la Fédération de Russie a informé l'OMS qu'aucun cas de peste n'était enregistré récemment dans l'oblast d'Irkoutsk (OMS DON620, 7/10/2026).
-  - Foyers principaux : Irkoutsk/Shelekhov, oblast d'Irkoutsk, Sibérie (FluTracker, 2/10/2026 ; OMS).
-  - Variation sur la semaine : événement unique du 2/10/2026 ; > 90 % des contacts ont terminé leur observation médicale au 7/10/2026, pas de nouveau cas signalé (FluTracker/OMS, 7/10/2026).
-  - Létalité : 1 décès (cas index) ; pas d'autres décès rapportés (OMS, 7/10/2026).
-  - Début de l'épidémie : hospitalisation le 29/09/2026, décès le 2/10/2026 ; événement signalé à l'OMS le 2/10/2026 (OMS DON620).
-
-- **Fièvre hémorragique de Crimée-Congo (CCHF) (E = 9, N = 1)**
-  - MCM = 4/8 : pas de vaccin homologué dans l'UE ; ribavirine controversée ; mesures de protection individuelle et lutte antitique disponibles (ECDC).
-  - TE = 2/5 : transmission par tiques et possible transmission nosocomiale ; aucun nouveau cas la semaine dernière (ECDC, 7/10/2026).
-  - IC = 2/3 : létalité de la CCHF substantielle (5–30 % selon les foyers) (ECDC).
-  - IS = 1/4 : cas limités à l'Espagne ; pas de cas signalé en France cette semaine (ECDC, 7/10/2026).
-  - **E = 9 → N = 1**
-  - Nombre de cas : 4 cas autochtones en Espagne depuis le début de 2026, aucun autre pays européen concerné (ECDC CDTR semaine 41, 9/10/2026).
-  - Foyers principaux : Espagne (zones rurales à vecteurs Hyalomma).
-  - Variation sur la semaine : stabilité — aucun nouveau cas signalé à l'ECDC la semaine dernière (ECDC, 7/10/2026).
-  - Létalité : aucun décès rapporté pour les cas espagnols de 2026 dans les données ECDC consultées (ECDC, 7/10/2026).
-  - Début de l'épidémie : cas autochtones espagnols signalés depuis le printemps 2026, dans le cadre de la surveillance saisonnière 2026 (ECDC).
+5. **Pneumonie d'étiologie indéterminée (peste pneumonique suspectée) — Irkoutsk, Fédération de Russie (E = 10, N = 1)**
+   - Nombre de cas : 1 décès (employée de l'Institut antipeste d'Irkoutsk) le 02/10/2026 après hospitalisation le 29/09/2026 ; aucun cas de peste confirmé selon les autorités russes ; enquête épidémiologique en cours (OMS, DON du 10/10/2026).
+   - Foyers principaux : oblast d'Irkoutsk (Sibérie) ; mesures de prévention et de contrôle mises en œuvre, dépistage des contacts ne mettant en évidence aucun agent à haut risque selon les autorités russes (OMS, DON du 10/10/2026).
+   - Variation sur la semaine : pas de nouveau cas signalé ; l'OMS estime le risque « modéré à faible » pour Irkoutsk, faible pour la Fédération de Russie et très faible pour la Région européenne de l'OMS (OMS, 07/10/2026).
+   - Létalité : non applicable (peste pneumonique non confirmée) ; en cas de peste pneumonique non traitée, l'évolution peut être fatale en 18 à 24 heures, mais les antibiotiques usuels sont efficaces en cas de traitement précoce (OMS, DON du 10/10/2026).
+   - Début de l'épidémie / 1er cas signalé : hospitalisation le 29/09/2026, décès le 02/10/2026 (OMS, DON du 10/10/2026).
+   - Justification des scores : MCM = 3/8 (antibiothérapie et prophylaxie des contacts disponibles et efficaces contre la peste ; isolement applicable ; source OMS). TE = 3/5 (transmission par aérosols possible en cas de peste pneumonique, mais aucun cas secondaire documenté à ce jour ; source OMS). IC = 3/3 (pneumonie grave décédée, potentiel létal élevé si peste confirmée ; source OMS). IS = 1/4 (événement localisé, très faible risque pour l'Europe selon l'OMS ; source OMS).
 
 ## Points suivis sans niveau de priorité (N = 0)
 
-- Grippe saisonnière : circulation hivernale attendue et contre-mesures efficaces (vaccins) — évènement habituel, E = 0 (ECDC CDTR semaine 41 ; US CDC FluView).
-- COVID-19 : circulation respiratoire endémique attendue avec vaccins et traitements disponibles — évènement habituel, E = 0 (ECDC CDTR ; US CDC).
-- Infection à VRS : épidémie saisonnière récurrente en Europe — évènement habituel, E = 0 (ECDC CDTR).
-- Virus du Nil occidental : saison 2026 importante (1 765 cas autochtones dans 16 pays de l'UE/EEE au 2/10/2026) mais circulation saisonnière attendue et documentée chaque année — évènement habituel, E = 0 (ECDC CDTR semaines 40–41).
-- Rougeole : résurgence importante aux États-Unis (4 080 cas confirmés en 2026 au 8/10/2026, 42 nouvelles flambées ; US CDC) et circulation résiduelle en Europe (143 cas en août 2026 ; ECDC), mais contre-mesures vaccinales très efficaces (MCM = 1), absence d'impact notable signalé en France cette semaine (IS = 1) — E = 6 → N = 0.
-- Choléra : flambées récurrentes en Afrique, Asie, Moyen-Orient et Amériques, avec vaccination orale disponible (production annuelle multipliée par ~2,6 entre 2022 et 2025 ; OMS, 29/09/2026) — évènement récurrent hors de France, E = 0.
-- Grippe aviaire A(H5) : épizooties animales continues et cas humains sporadiques (US CDC, données au 2/09/2026), risque pour le grand public jugé faible dans l'UE (ECDC) ; pas de cas humain confirmé dans l'UE/EEE à ce jour — E < 7 → N = 0.
-- Salmonella Strathcona (épidémie multi-pays UE/EEE, en cours depuis 2023) : toxi-infection alimentaire connue, contre-mesures efficaces, pas de nouveau foyer signalé au 9/10/2026 (ECDC) — E = 0.
-- Sindbis (cas symptomatique unique en Allemagne) : cas isolé d'alphavirus arthropodé à expression clinique bénigne, sans transmission interhumaine ni foyer identifié (ECDC, 9/10/2026) — E = 6 → N = 0.
+- Fièvre hémorragique de Crimée-Congo (FHCC) : événement saisonnier attendu dans les foyers connus d'Espagne (4 cas autochtones en 2026, aucun nouveau cas cette semaine ; ECDC, CDTR semaine 41).
+- Rougeole : résurgence importante mais événement attendu lié à la baisse de couverture vaccinale, avec un vaccin efficace disponible (États-Unis : 3 897 cas confirmés sur 4 080 rapportés en 2026 ; US CDC, 09/10/2026).
+- Grippe saisonnière, COVID-19 et VRS : circulation respiratoire habituelle pour la période, sans signal inhabituel (US CDC, ECDC, octobre 2026).
+- Grippe aviaire A(H5) : activité animale en cours mais aucun indicateur d'activité grippale inhabituelle chez l'humain selon le US CDC (semaine du 04/09/2026).
+- MERS-CoV : aucun nouveau cas signalé dans le monde entre le 31/08 et le 29/09/2026 (ECDC, mise à jour du 02/10/2026).
+- Choléra : septième pandémie connue et en cours avec contre-mesures disponibles (vaccin oral, réhydratation) ; 42 717 nouveaux cas et 257 décès dans le monde sur la dernière période de notification (ECDC, données au 28/09/2026).
 
 ## Sources consultées
 
-- ECDC — Communicable disease threats report, semaine 41 (3–9 octobre 2026) : https://www.ecdc.europa.eu/en/publications-data/communicable-disease-threats-report-3-9-october-week-41 et https://www.ecdc.europa.eu/sites/default/files/documents/communicable-disease-threats-report-week-41-2026.pdf
-- ECDC — Communicable disease threats report, semaine 40 (26 septembre – 2 octobre 2026) : https://www.ecdc.europa.eu/en/publications-data/communicable-disease-threats-report-26-september-2-october-week-40
-- ECDC — Flambée de maladie à virus Ebola en RDC et Ouganda (mise à jour du 7–8/10/2026) : https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda
-- OMS — Disease Outbreak News, Ebola à virus Bundibugyo, RDC (7/10/2026) : https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON619
-- OMS — Disease Outbreak News, Pneumonie d'étiologie indéterminée, Fédération de Russie (7/10/2026) : https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON620
-- OMS — Point presse du Directeur général (7/10/2026) : https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-media-briefing---7-october-2026
-- OMS — Tendances mondiales choléra/méningite/peste (29/09/2026) : https://www.who.int/news/item/29-09-2026-who-reports-latest-global-trends-in-cholera--meningitis-and-plague
-- US CDC — Ebola Outbreak: Current Situation (9/10/2026) : https://www.cdc.gov/ebola/situation-summary/index.html
-- US CDC — Global Monkeypox: Current Situation (5/10/2026) : https://www.cdc.gov/monkeypox/situation-summary/index.html
-- US CDC — A(H5) Bird Flu: Current Situation : https://www.cdc.gov/bird-flu/situation-summary/index.html
-- US CDC — Measles Cases and Outbreaks (9/10/2026) : https://www.cdc.gov/measles/data-research/index.html
-- US CDC — West Nile Virus, Current Year Data (6/10/2026) : https://www.cdc.gov/west-nile-virus/data-maps/current-year-data.html
-- Africa CDC — Solidarité avec le Kenya, préparation régionale face à Ebola (6/10/2026) : https://africacdc.org/news-item/africa-cdc-expresses-solidarity-with-kenya-and-calls-for-stronger-regional-ebola-preparedness/
-- Africa CDC — Bundibugyo Virus Disease Outbreak Situational Report (2/10/2026) : https://khub.africacdc.org/records/resource/bundibugyo-virus-disease-outbreak-situational-report-october-2-2026
-- ECDC — Chikungunya virus disease worldwide overview : https://www.ecdc.europa.eu/en/chikungunya-monthly
-- ECDC — Dengue worldwide overview : https://www.ecdc.europa.eu/en/dengue-monthly
-- FluTracker — Irkoutsk/Shelekhov, pneumonie d'étiologie inconnue / peste suspectée (2–7/10/2026) : https://flutrackers.com/threads/russia-the-woman-died-of-the-plague-in-shelekhov-october-2-2026-gov-denies-says-pneumonia-of-unknown-etiology-cause-of-death.1041087/
+- OMS — DON, maladie à virus Ebola (Bundibugyo), RDC : https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON619
+- OMS — DON, pneumonie d'étiologie indéterminée, Fédération de Russie : https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON620
+- ECDC — Épidémie de maladie à virus Ebola en RDC et en Ouganda (mise à jour du 08/10/2026) : https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda
+- ECDC — CDTR semaine 41 (3-9 octobre 2026) : https://www.ecdc.europa.eu/en/publications-data/communicable-disease-threats-report-3-9-october-week-41
+- ECDC — CDTR semaine 40 (26 septembre - 2 octobre 2026) : https://www.ecdc.europa.eu/en/publications-data/communicable-disease-threats-report-26-september-2-october-week-40
+- ECDC — Aperçu mondial de la dengue : https://www.ecdc.europa.eu/en/dengue-monthly
+- ECDC — Aperçu mondial du chikungunya : https://www.ecdc.europa.eu/en/chikungunya-monthly
+- ECDC — Aperçu mondial du MERS-CoV : https://www.ecdc.europa.eu/en/middle-east-respiratory-syndrome-coronavirus-mers-cov-situation-update
+- ECDC — Aperçu mondial du choléra : https://www.ecdc.europa.eu/en/all-topics-z/cholera/surveillance-and-disease-data/cholera-monthly
+- US CDC — Résumé de la situation Ebola : https://www.cdc.gov/ebola/situation-summary/index.html
+- US CDC — Cas et épidémies de rougeole : https://www.cdc.gov/measles/data-research/index.html
+- US CDC — Surveillance A(H5) chez l'humain : https://www.cdc.gov/bird-flu/h5-monitoring/index.html
+- Africa CDC — Communiqué du 06/10/2026 sur le cas importé au Kenya : https://africacdc.org/news-item/africa-cdc-expresses-solidarity-with-kenya-and-calls-for-stronger-regional-ebola-preparedness/
 
 ---
 Mistral AI pour GDB
