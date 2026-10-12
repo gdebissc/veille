@@ -95,7 +95,7 @@ Sources : OMS, ECDC, US CDC, Africa CDC, COREB, Santé publique France (sources 
 
   - Nombre de cas : 1 022 cas humains cumulés dans le monde depuis 1997, au 10 juin 2026 (US CDC [23]) ; cumul OMS au 6 septembre 2026 [22] ; 12 cas humains internationaux rapportés du 4 août 2025 au 10 juin 2026 (Bangladesh 3, Cambodge 8, Inde 1), dont 1 décès (Bangladesh, février 2026) [23] ; cas sporadiques aux États-Unis après exposition à des volailles ou bovins laitiers infectés, sans transmission interhumaine documentée [24].
   - Foyers principaux : circulation mondiale chez les oiseaux sauvages, foyers dans les volailles et les bovins laitiers américains ; émergence de réassortants H5N1/H5Nx décrite en Asie et au Brésil (US CDC, EID [28]).
-  - Variation sur la semaine : stable — la surveillance CDC ne montre aucun indicateur d'activité grippique inhabituelle chez l'humain, y compris A(H5N1), au 30 septembre 2026 [21] ; saison grippale américaine 2025-2026 close le 3 octobre 2026 [33].
+  - Variation sur la semaine : stable — la surveillance CDC ne montre aucun indicateur d'activité grippique inhabituelle chez l'humain, y compris A(H5N1), au 30 septembre 2026 [21] ; saison grippale américaine 2025-2026 close le 3 octobre 2026 [29].
   - Létalité : historiquement élevée chez l'humain (~50 % des cas confirmés avant 2024), mais incidence humaine très faible ; 1 décès parmi les 12 cas internationaux rapportés depuis août 2025 [22,23].
   - Début de l'épidémie : circulation animale continue depuis 2024 (clade 2.3.4.4b) ; premier cas humain américain lié aux bovins laitiers en mars 2024 [24].
 
@@ -112,25 +112,25 @@ Sources : OMS, ECDC, US CDC, Africa CDC, COREB, Santé publique France (sources 
   - Sensibilité : la plupart des virus A(H5N1) restent sensibles aux inhibiteurs de la neuraminidase et au baloxavir, souvent résistants aux adamantanes (US CDC [26]).
 
 - **Pneumonie d'étiologie indéterminée (peste pneumonique suspectée), Fédération de Russie (E = 7, N = 1)** — évènement inhabituel
-  - Sous-scores : MCM = 2/8 (antibiotiques efficaces et chimioprophylaxie disponibles pour la peste ; isolement et biosécurité connus et applicables [29,30]) ; TE = 1/5 (cas unique lié à une exposition professionnelle en laboratoire, aucune chaîne de transmission documentée [29]) ; IC = 3/3 (peste pneumonique : forme grave, létalité élevée en l'absence de traitement précoce [30]) ; IS = 1/4 (évènement localisé en Russie, pas d'impact plausible en France à ce stade [29]).
+  - Sous-scores : MCM = 2/8 (antibiotiques efficaces et chimioprophylaxie disponibles pour la peste ; isolement et biosécurité connus et applicables [30,31]) ; TE = 1/5 (cas unique lié à une exposition professionnelle en laboratoire, aucune chaîne de transmission documentée [30]) ; IC = 3/3 (peste pneumonique : forme grave, létalité élevée en l'absence de traitement précoce [31]) ; IS = 1/4 (évènement localisé en Russie, pas d'impact plausible en France à ce stade [30]).
 
   **Situation épidémiologique**
 
-  - Nombre de cas : 1 décès (employé de l'Institut antipesteux d'Irkoutsk, hospitalisé le 29 septembre, décédé le 2 octobre 2026) (OMS, DON 620, 10 octobre 2026 [29]) ; aucun cas de peste confirmé à ce jour : plus de 5 500 tests laboratoire négatifs pour les agents de haute menace, observation médicale des contacts (7 jours) achevée le 9 octobre sans aucun cas symptomatique ; la Fédération de Russie indique que le patient avait été vacciné contre les agents de haute menace manipulés et que le décès a été classé « pneumonie d'étiologie indéterminée » [29].
-  - Foyers principaux : Irkoutsk, Fédération de Russie (exposition en laboratoire) [29].
-  - Variation sur la semaine : pas de nouveau cas ; l'OMS ne relève pas de preuve de transmission en cours et poursuit sa surveillance, l'absence de diagnostic confirmé restant l'incertitude clé [29].
-  - Létalité : 1 décès / 1 cas (peste pneumonique suspectée, non confirmée à ce jour) [29].
-  - Début de l'épidémie / 1er cas : 29 septembre 2026 (hospitalisation pour pneumonie sévère) [29].
+  - Nombre de cas : 1 décès (employé de l'Institut antipesteux d'Irkoutsk, hospitalisé le 29 septembre, décédé le 2 octobre 2026) (OMS, DON 620, 10 octobre 2026 [30]) ; aucun cas de peste confirmé à ce jour : plus de 5 500 tests laboratoire négatifs pour les agents de haute menace, observation médicale des contacts (7 jours) achevée le 9 octobre sans aucun cas symptomatique ; la Fédération de Russie indique que le patient avait été vacciné contre les agents de haute menace manipulés et que le décès a été classé « pneumonie d'étiologie indéterminée » [30].
+  - Foyers principaux : Irkoutsk, Fédération de Russie (exposition en laboratoire) [30].
+  - Variation sur la semaine : pas de nouveau cas ; l'OMS ne relève pas de preuve de transmission en cours et poursuit sa surveillance, l'absence de diagnostic confirmé restant l'incertitude clé [30].
+  - Létalité : 1 décès / 1 cas (peste pneumonique suspectée, non confirmée à ce jour) [30].
+  - Début de l'épidémie / 1er cas : 29 septembre 2026 (hospitalisation pour pneumonie sévère) [30].
 
   **Contre-mesures (pas de R&D spécifique à cet évènement)**
 
-  - Antibiothérapie précoce : les antibiotiques usuels des entérobactéries sont efficaces contre la peste s'ils sont administrés précocement ; la maladie peut être fatale en 18 à 24 heures en l'absence de traitement (OMS, fiche d'information peste [30]).
-  - Vaccin contre la peste : non utilisé en routine ; la riposte repose sur l'isolement, la chimioprophylaxie des contacts et la biosécurité/biosûreté des laboratoires, rappelées par l'OMS à l'occasion de cet évènement [29,30] ; les recommandations américaines (CDC, MMWR) détaillent les schémas curatifs et prophylactiques [31].
+  - Antibiothérapie précoce : les antibiotiques usuels des entérobactéries sont efficaces contre la peste s'ils sont administrés précocement ; la maladie peut être fatale en 18 à 24 heures en l'absence de traitement (OMS, fiche d'information peste [31]).
+  - Vaccin contre la peste : non utilisé en routine ; la riposte repose sur l'isolement, la chimioprophylaxie des contacts et la biosécurité/biosûreté des laboratoires, rappelées par l'OMS à l'occasion de cet évènement [30,31] ; les recommandations américaines (CDC, MMWR) détaillent les schémas curatifs et prophylactiques [32].
 
 ## Points suivis sans niveau de priorité (N = 0)
 
-- Rougeole : 4 080 cas confirmés aux États-Unis en 2026 au 9 octobre (US CDC [32]) — résurgence attendue dans un contexte de couverture vaccinale en baisse (92,4 % des kindergartners en 2025-2026), évènement habituel, contre-mesures éprouvées (vaccin ROR) → E = 0.
-- Grippe saisonnière : saison 2025-2026 close le 3 octobre, activité faible et stable (US CDC FluView semaine 39 [33]) — évènement habituel → E = 0.
+- Rougeole : 4 080 cas confirmés aux États-Unis en 2026 au 9 octobre (US CDC [33]) — résurgence attendue dans un contexte de couverture vaccinale en baisse (92,4 % des kindergartners en 2025-2026), évènement habituel, contre-mesures éprouvées (vaccin ROR) → E = 0.
+- Grippe saisonnière : saison 2025-2026 close le 3 octobre, activité faible et stable (US CDC FluView semaine 39 [29]) — évènement habituel → E = 0.
 - Virus du Nil occidental : saison 2026 en cours avec 1 855 cas autochtones et 208 zones touchées dans 18 pays d'Europe au 7 octobre (ECDC, CDTR semaine 41 [6]) — évènement saisonnier habituel en Europe → E = 0.
 - Dengue : transmission autochtone en Italie et en France en 2026 au 7 octobre ; activité faible dans les territoires français d'outre-mer (Martinique, Guadeloupe, Guyane) au 13 septembre (ECDC [34]) — transmission saisonnière attendue, impact clinique limité → N = 0.
 - Fièvre hémorragique de Crimée-Congo : surveillance saisonnière UE/EEE, cas autochtones en Espagne en 2026, aucun signal nouveau (ECDC, CDTR semaine 41 [6]) → N = 0.
@@ -171,11 +171,11 @@ Sources : OMS, ECDC, US CDC, Africa CDC, COREB, Santé publique France (sources 
 <a id="ref-26"></a>[26] https://www.cdc.gov/bird-flu/hcp/clinicians-evaluating-patients/clinical-guidance-treatment.html
 <a id="ref-27"></a>[27] https://wwwnc.cdc.gov/eid/article/32/10/26-0186_article
 <a id="ref-28"></a>[28] https://wwwnc.cdc.gov/eid/current
-<a id="ref-29"></a>[29] https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON620
-<a id="ref-30"></a>[30] https://www.who.int/news-room/fact-sheets/detail/plague
-<a id="ref-31"></a>[31] https://www.cdc.gov/mmwr/volumes/70/rr/rr7003a1.htm
-<a id="ref-32"></a>[32] https://www.cdc.gov/measles/data-research/index.html
-<a id="ref-33"></a>[33] https://www.cdc.gov/fluview/surveillance/2026-week-39.html
+<a id="ref-29"></a>[29] https://www.cdc.gov/fluview/surveillance/2026-week-39.html
+<a id="ref-30"></a>[30] https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON620
+<a id="ref-31"></a>[31] https://www.who.int/news-room/fact-sheets/detail/plague
+<a id="ref-32"></a>[32] https://www.cdc.gov/mmwr/volumes/70/rr/rr7003a1.htm
+<a id="ref-33"></a>[33] https://www.cdc.gov/measles/data-research/index.html
 <a id="ref-34"></a>[34] https://www.ecdc.europa.eu/en/dengue-monthly
 <a id="ref-35"></a>[35] https://www.ecdc.europa.eu/en/covid-19/variants-concern
 <a id="ref-36"></a>[36] https://www.ecdc.europa.eu/en/all-topics-z/cholera/surveillance-and-disease-data/cholera-monthly
