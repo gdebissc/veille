@@ -1,6 +1,6 @@
 # Veille épidémiologique du 12/10/2026
 
-Date de rédaction : 12/10/2026
+Date de rédaction : 12/10/2026 (veille actualisée à la demande)
 Sources : OMS, ECDC, US CDC, Africa CDC, FluTracker (sources autorisées uniquement)
 
 ## Pathogènes prioritaires (N ≥ 1)
@@ -29,7 +29,7 @@ Sources : OMS, ECDC, US CDC, Africa CDC, FluTracker (sources autorisées uniquem
   - Sous-scores : MCM = 5/8 (pas de vaccin ni traitement spécifique ; prise en charge symptomatique ; lutte antivectorielle partiellement efficace) ; TE = 4/5 (vecteur Aedes albopictum bien établi dans le sud de la France et en Europe, transmission autochtone documentée) ; IC = 2/3 (formes fébriles arthralgiques souvent invalidantes, complications rares, létalité faible) ; IS = 3/4 (146 cas autochtones en France métropolitaine en 2026, transmission active sur le territoire national).
   - Nombre de cas : 146 cas localement acquis en France et 1 cas en Italie depuis le début de 2026 au 7 octobre 2026 (ECDC, CDTR semaine 41).
   - Foyers principaux : France métropolitaine (dép. du Sud principalement), Italie ; à l'échelle mondiale : 250 051 cas et 87 décès en 2026, dont 29 268 cas en août dans 9 pays hors UE/EEE (ECDC, aperçu mondial, septembre 2026).
-  - Variation sur la semaine : hausse marquée de la circulation mondiale entre juillet (6 748 cas) et août (29 268 cas) 2026 (ECDC).
+  - Variation sur la semaine : hausse — 146 cas en France au 7 octobre contre 124 au 30 septembre (ECDC, CDTR semaines 40-41) ; hausse marquée de la circulation mondiale entre juillet (6 748 cas) et août (29 268 cas) 2026 (ECDC).
   - Létalité : faible (87 décès / 250 051 cas mondiaux en 2026 ; 2 décès en août) (ECDC).
   - Début de l'épidémie : saison de transmission 2026 en Europe ; circulation mondiale continue documentée par l'ECDC depuis janvier 2026 (ECDC, CDTR semaines 40-41, données au 7 octobre 2026).
 
@@ -51,18 +51,18 @@ Sources : OMS, ECDC, US CDC, Africa CDC, FluTracker (sources autorisées uniquem
 
 - **Pneumonie d'étiologie indéterminée (peste pneumonique suspectée), Fédération de Russie (E = 7, N = 1)** — évènement inhabituel
   - Sous-scores : MCM = 2/8 (antibiotiques efficaces et chimioprophylaxie disponibles pour la peste ; mesures d'isolement et de biosécurité connues et applicables) ; TE = 1/5 (cas unique lié à une exposition professionnelle en laboratoire, aucune chaîne de transmission documentée) ; IC = 3/3 (peste pneumonique : forme grave, létalité élevée en l'absence de traitement précoce) ; IS = 1/4 (évènement localisé en Russie, pas d'impact plausible en France à ce stade).
-  - Nombre de cas : 1 décès (employé de l'Institut antipesteux d'Irkoutsk, hospitalisé le 29 septembre, décédé le 2 octobre 2026) (OMS, DON 620, 10 octobre 2026).
+  - Nombre de cas : 1 décès (employée de l'Institut antipesteux d'Irkoutsk, hospitalisée le 29 septembre, décédée le 2 octobre 2026) (OMS, DON 620, 10 octobre 2026) ; aucun cas de peste confirmé à ce jour.
   - Foyers principaux : Irkoutsk, Fédération de Russie (exposition en laboratoire).
-  - Variation sur la semaine : pas de nouveaux cas signalés depuis le DON du 10 octobre 2026.
+  - Variation sur la semaine : pas de nouveau cas — la Fédération de Russie a déclaré à l'OMS le 6 octobre qu'aucun cas de peste n'a été confirmé ; l'observation d'environ 190 contacts s'est achevée le 7-8 octobre sans aucun cas symptomatique (OMS ; FluTrackers, 8 octobre 2026).
   - Létalité : 1 décès / 1 cas (peste pneumonique suspectée, non confirmée à ce jour).
   - Début de l'épidémie / 1er cas : 29 septembre 2026 (hospitalisation pour pneumonie sévère) (OMS, DON 620).
 
 ## Points suivis sans niveau de priorité (N = 0)
 
-- Rougeole : 4 080 cas confirmés aux États-Unis en 2026 au 8 octobre (US CDC) — résurgence attendue dans un contexte de couverture vaccinale en baisse, évènement habituel, contre-mesures éprouvées (vaccin ROR) → E = 0.
+- Rougeole : 4 080 cas confirmés aux États-Unis en 2026 au 9 octobre (US CDC) — résurgence attendue dans un contexte de couverture vaccinale en baisse, évènement habituel, contre-mesures éprouvées (vaccin ROR) → E = 0.
 - Grippe saisonnière : saison 2025-2026 close le 3 octobre, activité faible et stable (US CDC FluView semaine 39) — évènement habituel → E = 0.
-- Virus du Nil occidental : saison 2026 en cours avec 208 zones touchées en UE au 7 octobre (ECDC, CDTR semaine 41) — évènement saisonnier habituel en Europe → E = 0.
-- Dengue : 68 cas autochtones en Italie et 6 en France en 2026 au 7 octobre (ECDC) — transmission saisonnière attendue, impact clinique limité → N = 0.
+- Virus du Nil occidental : saison 2026 en cours avec 1 855 cas autochtones et 208 zones touchées dans 18 pays d'Europe au 7 octobre (ECDC, CDTR semaine 41) — évènement saisonnier habituel en Europe → E = 0.
+- Dengue : transmission autochtone en Italie et en France en 2026 au 7 octobre ; plus de 2 millions de cas et 1 000 décès dans le monde depuis janvier 2026 (ECDC) — transmission saisonnière attendue, impact clinique limité → N = 0.
 - Fièvre hémorragique de Crimée-Congo : 4 cas autochtones en Espagne en 2026, aucun nouveau cas la semaine écoulée (ECDC, CDTR semaine 41) → N = 0.
 - COVID-19 : circulation résiduelle suivie via les variants surveillés par l'ECDC (mise à jour au 9 octobre 2026), pas de nouveau variant préoccupant signalé cette semaine → E = 0.
 - MERS, VRS, vibrionose, Salmonella Strathcona, cas Sindbis en Allemagne : sujets du CDTR semaine 41 (ECDC) sans signal nouveau → N = 0.
@@ -75,6 +75,7 @@ Sources : OMS, ECDC, US CDC, Africa CDC, FluTracker (sources autorisées uniquem
 - ECDC — Épidémie de maladie à virus Ebola en RDC et en Ouganda (7 octobre 2026) : https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda
 - ECDC — CDTR semaine 41 (3-9 octobre 2026) : https://www.ecdc.europa.eu/en/publications-data/communicable-disease-threats-report-3-9-october-week-41
 - ECDC — CDTR semaine 41 (PDF, données au 7 octobre 2026) : https://www.ecdc.europa.eu/sites/default/files/documents/communicable-disease-threats-report-week-41-2026.pdf
+- ECDC — CDTR semaine 40 (26 septembre - 2 octobre 2026) : https://www.ecdc.europa.eu/en/publications-data/communicable-disease-threats-report-26-september-2-october-week-40
 - ECDC — Aperçu mondial de la dengue (septembre 2026) : https://www.ecdc.europa.eu/en/dengue-monthly
 - ECDC — Aperçu mondial du chikungunya (septembre 2026) : https://www.ecdc.europa.eu/en/chikungunya-monthly
 - ECDC — Variants du SARS-CoV-2 (9 octobre 2026) : https://www.ecdc.europa.eu/en/covid-19/variants-concern
@@ -88,6 +89,7 @@ Sources : OMS, ECDC, US CDC, Africa CDC, FluTracker (sources autorisées uniquem
 - Africa CDC — SitRep BVD du 2 octobre 2026 : https://khub.africacdc.org/records/resource/bundibugyo-virus-disease-outbreak-situational-report-october-2-2026
 - Africa CDC — SitRep BVD du 1er octobre 2026 : https://khub.africacdc.org/records/resource/bundibugyo-virus-disease-outbreak-situational-report-october-1-2026
 - Africa CDC — Communiqué Kenya / préparation régionale Ebola (6 octobre 2026) : https://africacdc.org/news-item/africa-cdc-expresses-solidarity-with-kenya-and-calls-for-stronger-regional-ebola-preparedness/
+- FluTrackers — Russie / Irkoutsk : décès suspect de peste, contacts quarantains (2-8 octobre 2026) : https://flutrackers.com/threads/russia-the-woman-died-of-the-plague-in-shelekhov-october-2-2026-gov-denies-says-pneumonia-of-unknown-etiology-cause-of-death.1041087/
 
 ---
 Mistral AI pour GDB
