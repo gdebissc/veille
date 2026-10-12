@@ -1,7 +1,7 @@
 # Veille épidémiologique du 12/10/2026
 
 Date de rédaction : 12/10/2026 (édition actualisée de la veille du jour)
-Sources : OMS, ECDC, US CDC, Africa CDC, FluTracker (sources autorisées uniquement)
+Sources : OMS, ECDC, US CDC, Africa CDC, COREB, Santé publique France (sources autorisées uniquement)
 
 ## Pathogènes prioritaires (N ≥ 1)
 
@@ -95,7 +95,7 @@ Sources : OMS, ECDC, US CDC, Africa CDC, FluTracker (sources autorisées uniquem
 
   - Nombre de cas : 1 022 cas humains cumulés dans le monde depuis 1997, au 10 juin 2026 (US CDC [23]) ; cumul OMS au 6 septembre 2026 [22] ; 12 cas humains internationaux rapportés du 4 août 2025 au 10 juin 2026 (Bangladesh 3, Cambodge 8, Inde 1), dont 1 décès (Bangladesh, février 2026) [23] ; cas sporadiques aux États-Unis après exposition à des volailles ou bovins laitiers infectés, sans transmission interhumaine documentée [24].
   - Foyers principaux : circulation mondiale chez les oiseaux sauvages, foyers dans les volailles et les bovins laitiers américains ; émergence de réassortants H5N1/H5Nx décrite en Asie et au Brésil (US CDC, EID [28]).
-  - Variation sur la semaine : stable — la surveillance CDC ne montre aucun indicateur d'activité grippique inhabituelle chez l'humain, y compris A(H5N1), au 30 septembre 2026 [21] ; saison grippale américaine 2025-2026 close le 3 octobre 2026 [34].
+  - Variation sur la semaine : stable — la surveillance CDC ne montre aucun indicateur d'activité grippique inhabituelle chez l'humain, y compris A(H5N1), au 30 septembre 2026 [21] ; saison grippale américaine 2025-2026 close le 3 octobre 2026 [33].
   - Létalité : historiquement élevée chez l'humain (~50 % des cas confirmés avant 2024), mais incidence humaine très faible ; 1 décès parmi les 12 cas internationaux rapportés depuis août 2025 [22,23].
   - Début de l'épidémie : circulation animale continue depuis 2024 (clade 2.3.4.4b) ; premier cas humain américain lié aux bovins laitiers en mars 2024 [24].
 
@@ -118,7 +118,7 @@ Sources : OMS, ECDC, US CDC, Africa CDC, FluTracker (sources autorisées uniquem
 
   - Nombre de cas : 1 décès (employé de l'Institut antipesteux d'Irkoutsk, hospitalisé le 29 septembre, décédé le 2 octobre 2026) (OMS, DON 620, 10 octobre 2026 [29]) ; aucun cas de peste confirmé à ce jour : plus de 5 500 tests laboratoire négatifs pour les agents de haute menace, observation médicale des contacts (7 jours) achevée le 9 octobre sans aucun cas symptomatique ; la Fédération de Russie indique que le patient avait été vacciné contre les agents de haute menace manipulés et que le décès a été classé « pneumonie d'étiologie indéterminée » [29].
   - Foyers principaux : Irkoutsk, Fédération de Russie (exposition en laboratoire) [29].
-  - Variation sur la semaine : pas de nouveau cas ; l'observation d'environ 190 contacts, rapportée via FluTrackers, s'est achevée le 7-8 octobre sans aucun cas symptomatique [32] ; l'OMS ne relève pas de preuve de transmission en cours et poursuit sa surveillance, l'absence de diagnostic confirmé restant l'incertitude clé [29].
+  - Variation sur la semaine : pas de nouveau cas ; l'OMS ne relève pas de preuve de transmission en cours et poursuit sa surveillance, l'absence de diagnostic confirmé restant l'incertitude clé [29].
   - Létalité : 1 décès / 1 cas (peste pneumonique suspectée, non confirmée à ce jour) [29].
   - Début de l'épidémie / 1er cas : 29 septembre 2026 (hospitalisation pour pneumonie sévère) [29].
 
@@ -129,17 +129,17 @@ Sources : OMS, ECDC, US CDC, Africa CDC, FluTracker (sources autorisées uniquem
 
 ## Points suivis sans niveau de priorité (N = 0)
 
-- Rougeole : 4 080 cas confirmés aux États-Unis en 2026 au 9 octobre (US CDC [33]) — résurgence attendue dans un contexte de couverture vaccinale en baisse (92,4 % des kindergartners en 2025-2026), évènement habituel, contre-mesures éprouvées (vaccin ROR) → E = 0.
-- Grippe saisonnière : saison 2025-2026 close le 3 octobre, activité faible et stable (US CDC FluView semaine 39 [34]) — évènement habituel → E = 0.
+- Rougeole : 4 080 cas confirmés aux États-Unis en 2026 au 9 octobre (US CDC [32]) — résurgence attendue dans un contexte de couverture vaccinale en baisse (92,4 % des kindergartners en 2025-2026), évènement habituel, contre-mesures éprouvées (vaccin ROR) → E = 0.
+- Grippe saisonnière : saison 2025-2026 close le 3 octobre, activité faible et stable (US CDC FluView semaine 39 [33]) — évènement habituel → E = 0.
 - Virus du Nil occidental : saison 2026 en cours avec 1 855 cas autochtones et 208 zones touchées dans 18 pays d'Europe au 7 octobre (ECDC, CDTR semaine 41 [6]) — évènement saisonnier habituel en Europe → E = 0.
-- Dengue : transmission autochtone en Italie et en France en 2026 au 7 octobre ; activité faible dans les territoires français d'outre-mer (Martinique, Guadeloupe, Guyane) au 13 septembre (ECDC [35]) — transmission saisonnière attendue, impact clinique limité → N = 0.
+- Dengue : transmission autochtone en Italie et en France en 2026 au 7 octobre ; activité faible dans les territoires français d'outre-mer (Martinique, Guadeloupe, Guyane) au 13 septembre (ECDC [34]) — transmission saisonnière attendue, impact clinique limité → N = 0.
 - Fièvre hémorragique de Crimée-Congo : surveillance saisonnière UE/EEE, cas autochtones en Espagne en 2026, aucun signal nouveau (ECDC, CDTR semaine 41 [6]) → N = 0.
-- COVID-19 : circulation résiduelle suivie via les variants surveillés par l'ECDC (mise à jour au 9 octobre 2026 [36]), pas de nouveau variant préoccupant signalé cette semaine → E = 0.
+- COVID-19 : circulation résiduelle suivie via les variants surveillés par l'ECDC (mise à jour au 9 octobre 2026 [35]), pas de nouveau variant préoccupant signalé cette semaine → E = 0.
 - MERS, VRS, vibrionose, Salmonella Strathcona, cas Sindbis symptomatique en Allemagne : sujets du CDTR semaine 41 (ECDC [6]) sans signal nouveau → N = 0.
-- Choléra : 249 136 cas et 1 970 décès dans le monde du 1er janvier au 28 septembre 2026 (ECDC [37]) — flambées connues dans un contexte d'upsurge mondial, contre-mesures efficaces disponibles (vaccin oral, réhydratation), pas d'impact attendu en France → E = 0.
-- Fièvre jaune : circulation sylvatique dans les Amériques (79 cas humains du 1er janvier au 26 mai 2026, OMS DON 610 [38]) — évènement habituel → E = 0.
+- Choléra : 249 136 cas et 1 970 décès dans le monde du 1er janvier au 28 septembre 2026 (ECDC [36]) — flambées connues dans un contexte d'upsurge mondial, contre-mesures efficaces disponibles (vaccin oral, réhydratation), pas d'impact attendu en France → E = 0.
+- Fièvre jaune : circulation sylvatique dans les Amériques (79 cas humains du 1er janvier au 26 mai 2026, OMS DON 610 [37]) — évènement habituel → E = 0.
 - Fièvre de Lassa : flambées endémiques cycliques attendues en Afrique de l'Ouest — évènement habituel → E = 0.
-- Marburg : l'épidémie d'Éthiopie (14 cas, 9 décès) a été déclarée terminée le 26 janvier 2026 (US CDC [39]) — pas d'évènement actif → E = 0.
+- Marburg : l'épidémie d'Éthiopie (14 cas, 9 décès) a été déclarée terminée le 26 janvier 2026 (US CDC [38]) — pas d'évènement actif → E = 0.
 
 ## Références
 
@@ -174,14 +174,13 @@ Sources : OMS, ECDC, US CDC, Africa CDC, FluTracker (sources autorisées uniquem
 <a id="ref-29"></a>[29] https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON620
 <a id="ref-30"></a>[30] https://www.who.int/news-room/fact-sheets/detail/plague
 <a id="ref-31"></a>[31] https://www.cdc.gov/mmwr/volumes/70/rr/rr7003a1.htm
-<a id="ref-32"></a>[32] https://flutrackers.com/threads/russia-the-woman-died-of-the-plague-in-shelekhov-october-2-2026-gov-denies-says-pneumonia-of-unknown-etiology-cause-of-death.1041087/
-<a id="ref-33"></a>[33] https://www.cdc.gov/measles/data-research/index.html
-<a id="ref-34"></a>[34] https://www.cdc.gov/fluview/surveillance/2026-week-39.html
-<a id="ref-35"></a>[35] https://www.ecdc.europa.eu/en/dengue-monthly
-<a id="ref-36"></a>[36] https://www.ecdc.europa.eu/en/covid-19/variants-concern
-<a id="ref-37"></a>[37] https://www.ecdc.europa.eu/en/all-topics-z/cholera/surveillance-and-disease-data/cholera-monthly
-<a id="ref-38"></a>[38] https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON610
-<a id="ref-39"></a>[39] https://www.cdc.gov/marburg/outbreaks/index.html
+<a id="ref-32"></a>[32] https://www.cdc.gov/measles/data-research/index.html
+<a id="ref-33"></a>[33] https://www.cdc.gov/fluview/surveillance/2026-week-39.html
+<a id="ref-34"></a>[34] https://www.ecdc.europa.eu/en/dengue-monthly
+<a id="ref-35"></a>[35] https://www.ecdc.europa.eu/en/covid-19/variants-concern
+<a id="ref-36"></a>[36] https://www.ecdc.europa.eu/en/all-topics-z/cholera/surveillance-and-disease-data/cholera-monthly
+<a id="ref-37"></a>[37] https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON610
+<a id="ref-38"></a>[38] https://www.cdc.gov/marburg/outbreaks/index.html
 
 ---
 Mistral AI pour GDB
