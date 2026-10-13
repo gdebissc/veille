@@ -22,7 +22,7 @@ Sources : OMS, ECDC, US CDC, Africa CDC, COREB, Santé publique France
   **Situation épidémiologique**
 
   - Nombre de cas : 8 728 cas confirmés, dont 4 205 décès, au 06/10/2026 (RDC) [[1](#ref-1)] ; 1 066 patients hospitalisés en isolement au même jour [[1](#ref-1)].
-  - Foyers principaux : est de la RDC — zones de santé des provinces d'Ituri, Nord-Kivu, Sud-Kivu, Haut-Uélé, Bas-Uélé et Tshopo [[6](#ref-6)] ; extension à la zone de santé d'Alimbongo (Nord-Kivu) depuis fin septembre [[2](#ref-2)] ; premier cas importé confirmé au Kenya (patient décédé le 05/10/2026, 28 contacts identifiés, 23 passagers et 4 membres d'équipage du même vol recherchés) [[2](#ref-2), [3](#ref-3)] ; évacuation sanitaire d'une travailleuse de santé positive vers les Pays-Bas le 01/10/2026 [[2](#ref-2)] ; l'Ouganda a terminé son épisode épidémique en août 2026 [[3](#ref-3)].
+  - Foyers principaux : est de la RDC — zones de santé des provinces d'Ituri, Nord-Kivu, Sud-Kivu, Haut-Uélé, Bas-Uélé et Tshopo [[6](#ref-6)] ; extension à la zone de santé d'Alimbongo (Nord-Kivu) depuis fin septembre [[2](#ref-2)] ; premier cas importé confirmé au Kenya (patient décédé le 05/10/2026, 28 contacts identifiés, 23 passagers et 4 membres d'équipage du même vol recherchés ; le Kenya est le 4e pays à confirmer un cas de BVD) [[2](#ref-2), [3](#ref-3), [4](#ref-4)] ; évacuation sanitaire d'une travailleuse de santé positive vers les Pays-Bas le 01/10/2026 [[2](#ref-2)] ; l'Ouganda a terminé son épisode épidémique en août 2026 [[3](#ref-3)].
   - Variation sur la semaine : +775 cas confirmés et +379 décès entre le DON du 25/09/2026 et celui du 08/10/2026 [[2](#ref-2)] ; +63 cas et +27 décès entre les rapports ECDC des 06 et 07/10/2026 [[1](#ref-1)].
   - Létalité : ≈ 48 % des cas confirmés (4 205/8 728 au 06/10/2026) [[1](#ref-1)].
   - Début de l'épidémie / 1er cas signalé : mai 2026 ; cas index infirmier décédé dans un établissement de santé de Bunia (Ituri) [[6](#ref-6), [7](#ref-7)] ; épidémie déclarée urgence de santé publique de portée internationale en mai 2026 [[9](#ref-9)].
@@ -30,7 +30,7 @@ Sources : OMS, ECDC, US CDC, Africa CDC, COREB, Santé publique France
 
   **Vaccins en recherche et développement**
 
-  - Ervebo (rVSV-ZEBOV) — MSD, vaccin viral recombinant à base de virus de la stomatite vésiculaire ; autorisé pour le virus Ebola-Zaïre, évalué contre BDBV dans un essai randomisé de phase 3 en RDC avec 20 000 doses allouées, aux côté de 50 000 doses pour les personnels de santé et de première ligne (recommandations SAGE) ; statut au 20/08/2026 [[8](#ref-8), [10](#ref-10)].
+  - Ervebo (rVSV-ZEBOV) — MSD, vaccin viral recombinant à base de virus de la stomatite vésiculaire ; autorisé pour le virus Ebola-Zaïre, évalué contre BDBV dans un essai randomisé de phase 3 en RDC avec 20 000 doses allouées, aux côtés de 50 000 doses pour les personnels de santé et de première ligne (recommandations SAGE) ; statut au 20/08/2026 [[8](#ref-8), [10](#ref-10)].
   - rVSV-Bundibugyo — IAVI, vaccin rVSV monovalent à dose unique ; candidat jugé le plus prometteur par les groupes consultatifs de l'OMS, développement estimé à 7-9 mois avant évaluation clinique ; statut au 28/05/2026 [[9](#ref-9)].
   - ChAdOx1-Bundibugyo — Université d'Oxford / Serum Institute of India, vecteur adenoviral chimpanzé ; disponible à terme pour évaluation d'efficacité sous 2-3 mois (données animales complémentaires requises), statut au 28/05/2026 [[9](#ref-9)] ; l'OMS a annoncé le 07/10/2026 le démarrage imminent d'essais vaccinaux en RDC [[7](#ref-7)].
   - Vaccins multivalents à ARNm (plateforme financée par la CEPI) — protection à large spectre contre les orthoebolavirus démontrée en préclinique (PNAS, 2026) ; préclinique, statut 2026 [[9](#ref-9), [12](#ref-12)].
@@ -44,7 +44,7 @@ Sources : OMS, ECDC, US CDC, Africa CDC, COREB, Santé publique France
 
 - **Virus du chikungunya (CHIKV) (E = 11, N = 1)**
 
-  Évènement inhabituel (transmission autochtone multi-foyers d'ampleur inhabituelle en France hexagonale). MCM = 3/8 (deux vaccins homologqués dans le monde mais non déployés en France métropolitaine, pas de traitement antiviral spécifique ; lutte antivectorielle partiellement efficace). TE = 4/5 (vecteur Aedes albopictus implanté dans 83 départements métropolitains, transmission vectorielle active documentée [[13](#ref-13), [14](#ref-14)]). IC = 1/3 (maladie fébrile avec arthralgies souvent invalidantes, rarement mortelle). IS = 3/4 (foyers actifs dans quatre régions françaises, mesures de lutte antivectorielle et investigations en cours) [[13](#ref-13)].
+  Évènement inhabituel (transmission autochtone multi-foyers d'ampleur inhabituelle en France hexagonale). MCM = 3/8 (deux vaccins homologués dans le monde mais non déployés en France métropolitaine, pas de traitement antiviral spécifique ; lutte antivectorielle partiellement efficace). TE = 4/5 (vecteur Aedes albopictus implanté dans 83 départements métropolitains, transmission vectorielle active documentée [[13](#ref-13), [14](#ref-14)]). IC = 1/3 (maladie fébrile avec arthralgies souvent invalidantes, rarement mortelle). IS = 3/4 (foyers actifs dans quatre régions françaises, mesures de lutte antivectorielle et investigations en cours) [[13](#ref-13)].
 
   **Situation épidémiologique**
 
@@ -102,7 +102,7 @@ Sources : OMS, ECDC, US CDC, Africa CDC, COREB, Santé publique France
 - MERS-CoV : 2 cas (dont 1 décès) en Arabie saoudite depuis le début de 2026, plus bas niveau détecté depuis 2014 ; E < 7 [[24](#ref-24)].
 - Grippe saisonnière, COVID-19, VRS : circulation respiratoire attendue début de saison, E = 0 [[19](#ref-19)].
 - Virus Sindbis : premier cas symptomatique autochtone confirmé en Allemagne (septembre 2026) ; cas unique sans chaîne de transmission documentée, E < 7 [[19](#ref-19)].
-- Rougeole/diphtérie tox+ en Île-de-France, Salmonella Strathcona, vibriose : suivis de routine dans le CDTR de l'ECDC, sans signal inhabituel [[19](#ref-19)].
+- Diphtérie tox+ en Île-de-France, Salmonella Strathcona, vibriose : suivis de routine dans le CDTR de l'ECDC, sans signal inhabituel [[19](#ref-19)].
 
 ## Références
 
