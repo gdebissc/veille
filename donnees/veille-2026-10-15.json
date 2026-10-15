@@ -1,0 +1,279 @@
+{
+  "date": "2026-10-15",
+  "fenetre": { "debut": "2026-09-15", "fin": "2026-10-15" },
+  "agents": [
+    {
+      "agent": "virus-ebola-bundibugyo",
+      "nom": "Maladie à virus Ebola (virus Bundibugyo)",
+      "zone": "RD Congo (cas importés Kenya)",
+      "scores": { "MCM_medical": 3, "MCM_non_medical": 1, "TE": 4, "IC": 3, "IS": 2, "E": 13, "N": 2 },
+      "justifications": {
+        "MCM": "Médical 3 : aucun vaccin ni traitement spécifique approuvé, essais en cours ; non médical 1 : isolement et suivi des contacts efficaces mais contraignants (suivi des contacts à 80,4 %, décès communautaires).",
+        "TE": "Transmission interhumaine soutenue en RD Congo, environ 480 nouveaux cas par semaine ; cas importé au Kenya.",
+        "IC": "Létalité brute de 48 %.",
+        "IS": "Cas importés ou évacués déjà signalés en Europe dont un cas en France, risque très faible pour la population de l'UE/EEE ; pas de diffusion attendue en 4 semaines."
+      },
+      "borderline": false,
+      "tendance": "stable",
+      "statut": "en cours",
+      "region": "RD Congo (7 provinces sur 26) ; cas importés Kenya",
+      "cas": { "valeur": 9167, "unite": "cas confirmés", "date": "2026-10-14", "source": "cdc-ebola-situation" },
+      "deces": { "valeur": 4413, "unite": "décès confirmés", "date": "2026-10-14", "source": "cdc-ebola-situation" },
+      "letalite": { "valeur": 48.1, "unite": "%", "date": "2026-10-14", "source": "cdc-ebola-situation", "calcul": true, "formule": "4413 / 9167" },
+      "foyers": "Ituri (6 513 cas, 3 007 décès), Nord-Kivu (1 785 cas, 1 021 décès), Haut-Uélé (364 cas, 153 décès) au 06/10/2026",
+      "variation": { "texte": "Nouveaux cas hebdomadaires de 475 à 487 (+2,5 %) sur les trois dernières semaines épidémiologiques complètes ; décès hebdomadaires stables (222 à 224)", "periode": "semaine", "date": "2026-10-06", "source": "oms-don619" },
+      "debut": { "date": null, "texte": "Détectée pour la première fois en mai 2026 (date exacte non précisée) ; USPPI déclarée le 17/05/2026", "source": "oms-don619" },
+      "note": null
+    },
+    {
+      "agent": "virus-chikungunya",
+      "nom": "Chikungunya autochtone",
+      "zone": "France hexagonale (et Italie)",
+      "scores": { "MCM_medical": 1, "MCM_non_medical": 1, "TE": 4, "IC": 2, "IS": 3, "E": 11, "N": 1 },
+      "justifications": {
+        "MCM": "Vaccins disponibles avec limites ; lutte antivectorielle efficace mais contraignante.",
+        "TE": "Homme hôte amplificateur, moustique vecteur présent et en saison.",
+        "IC": "Létalité faible mais arthralgies prolongées fréquentes.",
+        "IS": "20 foyers de transmission autochtone en France, dont 18 actifs."
+      },
+      "borderline": true,
+      "tendance": "hausse",
+      "statut": "en cours",
+      "region": "France (Tarn, Lot, Gard, Gironde, Landes, Val-de-Marne, Var) ; Italie (Rome)",
+      "cas": { "valeur": 147, "unite": "cas autochtones UE/EEE (146 France, 1 Italie)", "date": "2026-10-07", "source": "ecdc-cdtr-41" },
+      "deces": { "valeur": null, "date": null, "source": "ecdc-cdtr-41" },
+      "foyers": "Prayssac (Lot) 34 cas ; Prignac-et-Marcamps (Gironde) 30 cas",
+      "variation": { "texte": "+22 cas en France sur la semaine", "periode": "semaine", "date": "2026-10-07", "source": "ecdc-cdtr-41" },
+      "debut": { "date": null, "texte": "Non disponible", "source": null },
+      "note": null
+    },
+    {
+      "agent": "virus-rougeole",
+      "nom": "Rougeole",
+      "zone": "UE/EEE",
+      "scores": { "MCM_medical": 1, "MCM_non_medical": 1, "TE": 5, "IC": 2, "IS": 2, "E": 11, "N": 1 },
+      "justifications": {
+        "MCM": "Vaccin efficace mais couverture sous-optimale, pas de traitement spécifique ; isolement et rattrapage vaccinal.",
+        "TE": "Transmission aérienne, R0 très élevé.",
+        "IC": "Hospitalisations fréquentes dans les groupes touchés, létalité faible en Europe.",
+        "IS": "Cas importés et foyers locaux plausibles, couverture vaccinale sous-optimale."
+      },
+      "borderline": true,
+      "tendance": "hausse",
+      "statut": "en cours",
+      "region": "Bulgarie, Suède, Italie, Espagne, Allemagne",
+      "cas": { "valeur": 143, "unite": "cas en août 2026 (10 pays)", "date": "2026-08-31", "source": "ecdc-cdtr-41" },
+      "deces": { "valeur": 0, "unite": "décès sur 12 mois (2 335 cas)", "date": "2026-08-31", "source": "ecdc-cdtr-41" },
+      "variation": { "texte": "Hausse par rapport au mois précédent", "periode": "mois", "date": "2026-08-31", "source": "ecdc-cdtr-41" },
+      "debut": { "date": null, "texte": "Non disponible", "source": null },
+      "note": null
+    },
+    {
+      "agent": "virus-west-nile",
+      "nom": "Virus du Nil occidental",
+      "zone": "UE/EEE (France 161 cas)",
+      "scores": { "MCM_medical": 3, "MCM_non_medical": 2, "TE": 2, "IC": 2, "IS": 2, "E": 11, "N": 1 },
+      "justifications": {
+        "MCM": "Ni vaccin humain ni traitement spécifique ; lutte antivectorielle et sécurité transfusionnelle partiellement efficaces.",
+        "TE": "Homme hôte terminal.",
+        "IC": "Formes neuro-invasives graves chez les personnes à risque.",
+        "IS": "161 cas autochtones en France, 7 régions, sans diffusion interhumaine."
+      },
+      "borderline": true,
+      "tendance": "hausse",
+      "statut": "en cours",
+      "region": "Italie, France, Grèce, Roumanie, Pays-Bas, Serbie",
+      "cas": { "valeur": 1855, "unite": "cas humains autochtones UE/EEE (18 pays), dont 161 en France au 05/10/2026", "date": "2026-10-07", "source": "ecdc-cdtr-41" },
+      "deces": { "valeur": null, "date": null, "source": "ecdc-cdtr-41" },
+      "variation": { "texte": "+16 cas en France sur la semaine (SPF) ; 6 nouvelles zones touchées dans l'UE/EEE", "periode": "semaine", "date": "2026-10-07", "source": "ecdc-cdtr-41" },
+      "debut": { "date": null, "texte": "Non disponible", "source": null },
+      "note": null
+    },
+    {
+      "agent": "virus-fievre-hemorragique-crimee-congo",
+      "nom": "Fièvre hémorragique de Crimée-Congo",
+      "zone": "Espagne",
+      "scores": { "MCM_medical": 3, "MCM_non_medical": 2, "TE": 2, "IC": 3, "IS": 1, "E": 11, "N": 1 },
+      "justifications": {
+        "MCM": "Pas de vaccin ni de traitement validé ; mesures contre les tiques partiellement efficaces.",
+        "TE": "Zoonose transmise par les tiques, transmission interhumaine rare (soins).",
+        "IC": "Forme hémorragique grave, létalité élevée.",
+        "IS": "Aucun cas en France, cas importés peu probables."
+      },
+      "borderline": true,
+      "tendance": "stable",
+      "statut": "en cours",
+      "region": "Espagne",
+      "cas": { "valeur": 4, "unite": "cas autochtones", "date": "2026-10-07", "source": "ecdc-cdtr-41" },
+      "deces": { "valeur": null, "date": null, "source": "ecdc-cdtr-41" },
+      "variation": { "texte": "Aucun nouveau cas la semaine dernière", "periode": "semaine", "date": "2026-10-07", "source": "ecdc-cdtr-41" },
+      "debut": { "date": null, "texte": "Non disponible", "source": null },
+      "note": null
+    },
+    {
+      "agent": "corynebacterium-diphtheriae",
+      "nom": "Diphtérie toxinogène",
+      "zone": "France (Île-de-France) ; Sénégal",
+      "scores": { "MCM_medical": 1, "MCM_non_medical": 1, "TE": 3, "IC": 3, "IS": 2, "E": 10, "N": 1 },
+      "justifications": {
+        "MCM": "Vaccin, antibiotiques et antitoxine disponibles mais couverture vaccinale insuffisante chez les populations précaires.",
+        "TE": "Transmission par contacts étroits dans des populations précaires.",
+        "IC": "Létalité de 4,4 % au Sénégal (calcul).",
+        "IS": "14 cas en Île-de-France, souche toxinogène en circulation."
+      },
+      "borderline": false,
+      "tendance": "indéterminée",
+      "statut": "en cours",
+      "region": "Île-de-France ; Sénégal (13 régions)",
+      "cas": { "valeur": 14, "unite": "cas en Île-de-France", "date": "2026-10-07", "source": "coreb-veille-20261013" },
+      "deces": { "valeur": null, "date": null, "source": "coreb-veille-20261013" },
+      "letalite": { "valeur": 4.4, "unite": "% (Sénégal)", "date": "2026-10-04", "source": "coreb-veille-20261013", "calcul": true, "formule": "11 / 248" },
+      "foyers": "Sénégal : 248 cas confirmés et 11 décès au 04/10/2026 (relayé par COREB)",
+      "variation": { "texte": "Non documentée dans la source", "periode": "non disponible", "date": null, "source": "coreb-veille-20261013" },
+      "debut": { "date": null, "texte": "Fin juillet 2026 au Sénégal (date exacte non précisée)", "source": "coreb-veille-20261013" },
+      "note": null
+    },
+    {
+      "agent": "virus-dengue",
+      "nom": "Dengue autochtone",
+      "zone": "Italie et France",
+      "scores": { "MCM_medical": 1, "MCM_non_medical": 1, "TE": 4, "IC": 1, "IS": 2, "E": 9, "N": 1 },
+      "justifications": {
+        "MCM": "Vaccin disponible avec limites ; lutte antivectorielle efficace mais contraignante.",
+        "TE": "Homme hôte amplificateur, vecteur présent en Europe.",
+        "IC": "Maladie le plus souvent bénigne.",
+        "IS": "6 cas autochtones en France, aucun foyer actif au 07/10/2026."
+      },
+      "borderline": false,
+      "tendance": "stable",
+      "statut": "en cours",
+      "region": "Italie (68 cas), France (6 cas)",
+      "cas": { "valeur": 74, "unite": "cas autochtones UE/EEE (68 Italie, 6 France)", "date": "2026-10-07", "source": "ecdc-cdtr-41" },
+      "deces": { "valeur": null, "date": null, "source": "ecdc-cdtr-41" },
+      "variation": { "texte": "+9 cas en Italie sur la semaine, aucun en France", "periode": "semaine", "date": "2026-10-07", "source": "ecdc-cdtr-41" },
+      "debut": { "date": null, "texte": "Non disponible", "source": null },
+      "note": null
+    },
+    {
+      "agent": "virus-mpox",
+      "nom": "Mpox (clade Ib)",
+      "zone": "Afrique ; transmission communautaire en Europe",
+      "scores": { "MCM_medical": 1, "MCM_non_medical": 1, "TE": 3, "IC": 2, "IS": 2, "E": 9, "N": 1 },
+      "justifications": {
+        "MCM": "Vaccin disponible à couverture limitée, pas de traitement dont l'efficacité soit établie ; mesures de santé publique éprouvées.",
+        "TE": "Transmission par contacts étroits, notamment dans des réseaux sexuels.",
+        "IC": "Létalité d'environ 0,4 % (calcul).",
+        "IS": "90 cas de clade Ib cumulés en France, transmission communautaire."
+      },
+      "borderline": false,
+      "tendance": "baisse",
+      "statut": "en cours",
+      "region": "Madagascar, Angola, Kenya, RD Congo ; Espagne, Allemagne, Royaume-Uni, France, Portugal",
+      "cas": { "valeur": 63692, "unite": "cas confirmés cumulés depuis le 01/01/2025 (105 pays)", "date": "2026-06-30", "source": "oms-mpox-sitrep-68" },
+      "deces": { "valeur": 256, "unite": "décès", "date": "2026-06-30", "source": "oms-mpox-sitrep-68" },
+      "letalite": { "valeur": 0.4, "unite": "%", "date": "2026-06-30", "source": "oms-mpox-sitrep-68", "calcul": true, "formule": "256 / 63692" },
+      "foyers": "Madagascar : 940 cas sur six semaines (08/06 au 19/07/2026), 2 921 cas cumulés depuis décembre 2025",
+      "variation": { "texte": "Juin par rapport à mai : Afrique −49 % (1 422 à 722 cas), Europe −33 % (362 à 241 cas, calcul)", "periode": "mois", "date": "2026-06-30", "source": "oms-mpox-sitrep-68" },
+      "debut": { "date": null, "texte": "Non disponible (épidémie multi-pays)", "source": null },
+      "note": null
+    },
+    {
+      "agent": "virus-sindbis",
+      "nom": "Virus Sindbis",
+      "zone": "Allemagne (sud-ouest)",
+      "scores": { "MCM_medical": 3, "MCM_non_medical": 2, "TE": 1, "IC": 1, "IS": 0, "E": 7, "N": 1 },
+      "justifications": {
+        "MCM": "Prise en charge symptomatique ; lutte antivectorielle partiellement efficace.",
+        "TE": "Zoonose vectorielle, homme hôte terminal.",
+        "IC": "Maladie bénigne.",
+        "IS": "Cas isolé, aucun impact plausible en France."
+      },
+      "borderline": true,
+      "tendance": "stable",
+      "statut": "émergent",
+      "region": "Sud-ouest de l'Allemagne",
+      "cas": { "valeur": 1, "unite": "cas symptomatique autochtone", "date": "2026-10-07", "source": "ecdc-cdtr-41" },
+      "deces": { "valeur": null, "date": null, "source": "ecdc-cdtr-41" },
+      "variation": { "texte": "Aucun autre cas rapporté", "periode": "semaine", "date": "2026-10-07", "source": "ecdc-cdtr-41" },
+      "debut": { "date": "2026-07-12", "texte": "Début des signes du cas : 12/07/2026 ; confirmation en septembre 2026", "source": "ecdc-cdtr-41" },
+      "note": null
+    }
+  ],
+  "agents_non_identifies": [
+    {
+      "evenement": "Pneumonie d'étiologie indéterminée, décès d'un employé de l'Institut antipeste d'Irkoutsk",
+      "zone": "Oblast d'Irkoutsk, Fédération de Russie",
+      "hypotheses": ["Peste pulmonaire (Yersinia pestis), évoquée par les médias et démentie par les autorités russes", "Exposition de laboratoire non exclue"],
+      "diagnostic": "Aucun diagnostic confirmé ; plus de 5 500 tests de laboratoire sans détection d'agent dangereux ; peste non détectée",
+      "mesures": "Suivi des contacts 7 jours (terminé le 09/10/2026, sans symptôme), quarantaine hospitalière, mesures de prévention et contrôle de l'infection",
+      "scenario_defavorable": "Peste pulmonaire (Yersinia pestis) à transmission respiratoire",
+      "scores_provisoires": { "MCM_medical": 1, "MCM_non_medical": 1, "TE": 3, "IC": 3, "IS": 1, "E": 9, "N": 1 },
+      "source": "oms-don620",
+      "date": "2026-10-10"
+    }
+  ],
+  "suivis_n0": [
+    {
+      "agent": "influenza-aviaire-zoonotique",
+      "nom": "Influenza aviaire zoonotique (H9N2, H5N1)",
+      "zone": "Chine, Cambodge, Bangladesh",
+      "scores": { "E": 0, "N": 0 },
+      "tendance": "stable",
+      "justification": "Cas humains sporadiques sans transmission interhumaine soutenue : 2 cas H9N2 en Chine signalés le 25/09/2026 (183 cas depuis 2015, dont 2 décès), 1 cas H5N1 au Cambodge ; risque UE/EEE très faible."
+    },
+    {
+      "agent": "vibrio-cholerae",
+      "nom": "Choléra",
+      "zone": "Monde (Afghanistan, RD Congo, Yémen)",
+      "scores": { "E": 0, "N": 0 },
+      "tendance": "stable",
+      "justification": "Événement habituel en zone endémique : 46 153 cas depuis le 26/08/2026 (+8 %), décès en baisse de 45 % ; risque UE/EEE faible."
+    },
+    {
+      "agent": "coronavirus-mers",
+      "nom": "MERS-CoV",
+      "zone": "Arabie saoudite",
+      "scores": { "E": 0, "N": 0 },
+      "tendance": "baisse",
+      "justification": "2 cas en 2026 dont 1 décès, aucun nouveau cas depuis le 31/08/2026 ; risque UE/EEE faible."
+    },
+    {
+      "agent": "virus-lassa",
+      "nom": "Fièvre de Lassa",
+      "zone": "Nigéria",
+      "scores": { "E": 0, "N": 0 },
+      "tendance": "indéterminée",
+      "justification": "Zone endémique : 1 138 cas confirmés et 268 décès (23,6 %) depuis janvier 2026 au 06/09/2026, donnée ancienne relayée par COREB."
+    },
+    {
+      "agent": "salmonella-strathcona",
+      "nom": "Salmonella Strathcona ST2559",
+      "zone": "UE/EEE (10 pays)",
+      "scores": { "E": 0, "N": 0 },
+      "tendance": "indéterminée",
+      "justification": "Foyer alimentaire récurrent depuis 2023 (tomates cerises de Sicile) : plus de 160 nouveaux cas en 2026, source non totalement maîtrisée."
+    }
+  ],
+  "evolutions": { "precedente": null, "nouveaux": [], "sortis": [] },
+  "limites": [
+    "Dépôt GitHub gdebissc/veille inaccessible depuis la session : aucune veille précédente disponible, comparaison impossible, rapport non déposé.",
+    "Index des notes non lu : la note du jour est choisie en supposant qu'aucune note n'existe.",
+    "Données plus anciennes que la fenêtre mais dernières disponibles : mpox (30/06/2026, rapport OMS du 31/07/2026), rougeole (31/08/2026), Lassa (06/09/2026).",
+    "Discordances entre sources : Ebola 8 728 cas au 06/10 (OMS), 8 978 au 11/10 (COREB), 9 167 au 14/10 (CDC), chiffre retenu : CDC, le plus récent ; Kenya 1 cas (ECDC, COREB) contre 2 cas (CDC).",
+    "Le caractère inhabituel de la rougeole, du West Nile, de la fièvre de Crimée-Congo et du Sindbis est apprécié sans série historique tirée des sources consultées.",
+    "Documents lus par un outil de résumé automatique : chiffres non revérifiés sur les PDF originaux.",
+    "Alerte hantavirus Andes (navire de croisière, mai 2026) hors fenêtre, aucune mise à jour trouvée."
+  ],
+  "note_du_jour": { "agent": "virus-ebola-bundibugyo", "action": "création" },
+  "sources": {
+    "oms-don619": { "organisme": "OMS", "annee": 2026, "titre": "Disease Outbreak News DON619 : Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo (08/10/2026)", "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON619", "consulte": "2026-10-15" },
+    "oms-don620": { "organisme": "OMS", "annee": 2026, "titre": "Disease Outbreak News DON620 : Pneumonia of undetermined etiology, the Russian Federation (10/10/2026)", "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON620", "consulte": "2026-10-15" },
+    "cdc-ebola-situation": { "organisme": "US CDC", "annee": 2026, "titre": "Ebola Outbreak: Current Situation (mise à jour du 13/10/2026, chiffres au 14/10/2026)", "url": "https://www.cdc.gov/ebola/situation-summary/index.html", "consulte": "2026-10-15" },
+    "ecdc-cdtr-41": { "organisme": "ECDC", "annee": 2026, "titre": "Communicable disease threats report, 3-9 October 2026, week 41", "url": "https://www.ecdc.europa.eu/en/publications-data/communicable-disease-threats-report-3-9-october-week-41", "consulte": "2026-10-15" },
+    "ecdc-cdtr-40": { "organisme": "ECDC", "annee": 2026, "titre": "Communicable disease threats report, 26 September-2 October 2026, week 40", "url": "https://www.ecdc.europa.eu/en/publications-data/communicable-disease-threats-report-26-september-2-october-week-40", "consulte": "2026-10-15" },
+    "coreb-veille-20261013": { "organisme": "COREB Mission Nationale", "annee": 2026, "titre": "Veille épidémiologique REB de la COREB du 13/10/2026", "url": "https://www.coreb.infectiologie.com/UserFiles/File/veille-reb/veille-epidemiologique-reb-de-la-coreb-20261013.pdf", "consulte": "2026-10-15" },
+    "spf-arbo-20261007": { "organisme": "Santé publique France", "annee": 2026, "titre": "Chikungunya, dengue, Zika et virus West Nile en France hexagonale : bulletin de surveillance renforcée du 07/10/2026", "url": "https://www.santepubliquefrance.fr/en/vector-borne-diseases/chikungunya/national-bulletin/chikungunya-dengue-zika-and-west-nile-virus-3", "consulte": "2026-10-15" },
+    "oms-mpox-sitrep-68": { "organisme": "OMS", "annee": 2026, "titre": "Mpox : Multi-country External Situation Report no. 68 (31/07/2026)", "url": "https://cdn.who.int/media/docs/default-source/_sage-2026/multi-country-outbreak-of-mpox--external-situation-report_68.pdf", "consulte": "2026-10-15" },
+    "ecdc-avian-2026": { "organisme": "ECDC", "annee": 2026, "titre": "Avian influenza overview June-August 2026", "url": "https://www.ecdc.europa.eu/en/publications-data/avian-influenza-overview-june-august-2026", "consulte": "2026-10-15" }
+  }
+}
