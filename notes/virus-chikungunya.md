@@ -1,6 +1,6 @@
 # Virus du chikungunya (CHIKV) — transmission autochtone en France et circulation mondiale en 2026
 
-- **Date :** 2026-10-14 (mise à jour de la veille du jour)
+- **Date :** 2026-10-15 (mise à jour de la veille du jour)
 - **Sujet :** Maladies infectieuses émergentes / arboviroses
 - **Type :** veille
 
@@ -16,7 +16,7 @@ Le virus du chikungunya est un alphavirus à ARN simple brin de polarité positi
 
 ### Situation épidémiologique
 
-Depuis le 1er mai 2026 (début de la surveillance renforcée) jusqu'au 5 octobre, 24 épisodes de transmission vectorielle autochtone ont été identifiés en France hexagonale : 20 épisodes de chikungunya (+1 par rapport à la semaine précédente) totalisant 146 cas (1 à 34 cas par épisode) dans le Tarn, le Lot, le Gard (Occitanie), la Gironde, les Landes (Nouvelle-Aquitaine), le Val-de-Marne (Île-de-France) et le Var (PACA), et 4 épisodes de dengue totalisant 6 cas (Tarn, Hérault, Dordogne, Bouches-du-Rhône) [[1](#ref-1)]. Entre le 1er mai et le 4 octobre, 156 cas importés de chikungunya, 437 de dengue et 17 de Zika ont été identifiés [[1](#ref-1)]. Le premier cas autochtone de la saison a été détecté fin juillet 2026 dans le Tarn [[1](#ref-1)]. Le bulletin du 7 octobre (données au 5 octobre) restait le plus récent disponible au 14 octobre ; les investigations et mesures de lutte antivectorielle se poursuivent sur les foyers actifs [[1](#ref-1)]. Un cas autochtone a également été rapporté en Italie en 2026 [[4](#ref-4)]. La baisse des cas importés par rapport à 2025 s'explique par la fin de la grande épidémie de La Réunion [[5](#ref-5)].
+Depuis le 1er mai 2026 (début de la surveillance renforcée) jusqu'au 5 octobre, 24 épisodes de transmission vectorielle autochtone ont été identifiés en France hexagonale : 20 épisodes de chikungunya (+1 par rapport à la semaine précédente) totalisant 146 cas (1 à 34 cas par épisode) dans le Tarn, le Lot, le Gard (Occitanie), la Gironde, les Landes (Nouvelle-Aquitaine), le Val-de-Marne (Île-de-France) et le Var (PACA), et 4 épisodes de dengue totalisant 6 cas (Tarn, Hérault, Dordogne, Bouches-du-Rhône) [[1](#ref-1)]. Entre le 1er mai et le 4 octobre, 156 cas importés de chikungunya, 437 de dengue et 17 de Zika ont été identifiés [[1](#ref-1)]. Le premier cas autochtone de la saison a été détecté fin juillet 2026 dans le Tarn [[1](#ref-1)]. Le bulletin du 7 octobre (données au 5 octobre) restait le plus récent disponible au 15 octobre, aucun bulletin plus récent n'ayant été publié au jour de la mise à jour ; les investigations et mesures de lutte antivectorielle se poursuivent sur les foyers actifs [[1](#ref-1)]. Un cas autochtone a également été rapporté en Italie en 2026 [[4](#ref-4)]. La baisse des cas importés par rapport à 2025 s'explique par la fin de la grande épidémie de La Réunion [[5](#ref-5)].
 
 ### Contre-mesures
 
