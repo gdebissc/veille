@@ -3,10 +3,10 @@
 - **Sujet :** Orthoebolavirus bundibugyoense (virus Bundibugyo, BDBV), épidémie de 2026 en RD Congo
 - **Type :** veille
 - **Agents liés :** virus-ebola-bundibugyo
-- **Niveau N associé :** N = 2 (E = 13) à la veille du 15/10/2026
+- **Niveau N associé :** N = 2 (E = 13) à la veille du 16/10/2026
 - **Créée le :** date non retrouvée (historique git tronqué) ; version fusionnée du 15/10/2026
-- **Dernière mise à jour :** 15/10/2026
-- **Dernière vérification de l'état de la recherche :** 15/10/2026
+- **Dernière mise à jour :** 16/10/2026
+- **Dernière vérification de l'état de la recherche :** 16/10/2026
 
 ## Résumé
 
@@ -28,6 +28,7 @@ La prise en charge repose sur les soins de soutien : réhydratation, correction 
 - **Bilan au 14/10/2026.** 9 167 cas confirmés et 4 413 décès, soit une létalité de 48,1 % (calcul : 4 413 / 9 167) ; sept provinces de RD Congo sont touchées [[2](#ref-2)]. À titre de comparaison, le bilan au 06/06/2026 était de 515 cas confirmés et 91 décès en RD Congo [[8](#ref-8)].
 - **Origine.** Alerte du 05/05/2026 à Mongbwalu (Ituri) ; le cas index rapporté par l'OMS est un infirmier décédé à Bunia [[11](#ref-11)]. C'est la 17e flambée d'Ebola en RD Congo, avec plus de 1 000 cas confirmés en 40 jours après l'activation de la riposte, contre environ 235 jours en 2018 [[2](#ref-2)].
 - **Détail au 13/10/2026 (données de RD Congo au 12/10/2026).** 9 144 cas confirmés et 4 410 décès, 899 patients en isolement, 2 418 guéris et 77,6 % des contacts identifiés sous suivi ; le 12/10/2026, 79 nouveaux cas et 11 décès (Ituri 40 cas, Nord-Kivu 27, Haut-Uélé 8) [[12](#ref-12)]. Par province : Ituri 6 734 cas et 3 177 décès (28 zones de santé sur 36), Nord-Kivu 1 938 et 1 102 (17/34), Haut-Uélé 391 et 163 (7/13), Tshopo 63 et 22 (7/23), Bas-Uélé 13 et 4 (4/11), Sud-Kivu 3 et 1 (1/34), Sud-Ubangi 2 et 1 (1/16) ; 65 zones de santé sur 167 sont touchées, avec une extension à Alimbongo (Nord-Kivu) fin septembre [[2](#ref-2), [3](#ref-3), [12](#ref-12)].
+- **Bilan OMS Afrique au 07/10/2026.** 8 787 cas confirmés, 4 242 décès confirmés et 2 292 guérisons selon le bureau régional africain de l'OMS [[29](#ref-29)] ; le cas importé au Kenya (voyage RD Congo → Ouganda → Kenya) est décédé le 05/10/2026 et des mesures de riposte ont été lancées au Kenya et en Ouganda [[3](#ref-3), [29](#ref-29)].
 - **Foyers.** Au 06/10/2026, 64 zones de santé dans 7 provinces sur 26 ; l'Ituri est l'épicentre [[3](#ref-3)].
 - **Tendance.** Les nouveaux cas hebdomadaires sont passés de 475 à 487 (+2,5 %) sur les trois dernières semaines épidémiologiques complètes ; les décès hebdomadaires sont stables (222 à 224) ; le suivi des contacts est de 80,4 %, sous l'objectif, et une grande partie des décès survient dans la communauté [[3](#ref-3)].
 - **Autres pays.** L'Ouganda a rapporté 20 cas et sa fin d'épidémie a été déclarée fin août 2026 [[10](#ref-10)]. Un cas importé a été confirmé au Kenya le 06/10/2026 [[13](#ref-13)] : patient décédé le 05/10/2026, quatrième pays à confirmer un cas, 108 des 122 contacts en quarantaine et asymptomatiques au 11/10/2026, plus de 652 000 voyageurs dépistés depuis mai [[12](#ref-12), [14](#ref-14)]. Un soignant a été évacué vers les Pays-Bas [[3](#ref-3)]. Le CDC compte aussi un cas en France, sans cas actif [[2](#ref-2)] ; des cas importés ont été pris en charge en France (juin), en Allemagne (mai, juillet) et au Royaume-Uni (juillet) [[12](#ref-12)]. Aucun cas n'est signalé aux États-Unis, où le risque pour le public est jugé faible [[2](#ref-2)]. Africa CDC, qui a aidé à mobiliser environ 2,9 milliards de dollars pour la riposte, souligne que la transmission communautaire et la recherche des contacts restent des défis majeurs [[15](#ref-15)].
@@ -98,6 +99,7 @@ Le premier test RT-PCR à obtenir une autorisation d'usage d'urgence de l'OMS po
 |---|---|---|
 | 15/10/2026 (matin) | Version antérieure : situation épidémiologique au 13/10/2026, priorisation OMS des vaccins, essai PARTNERS | ECDC, OMS (DON616, DON619), CDC, Africa CDC |
 | 15/10/2026 (fusion) | Réécriture au gabarit actuel : tableaux de candidats vaccins et traitements avec identifiants d'essais, niveau de preuve, points de divergence, publications PubMed ; conservation du contenu de la version antérieure | CDC, OMS, ECDC, COREB, IPPS, Moderna, PubMed 2019 et 2026 |
+| 16/10/2026 | Mise à jour de la veille : bilan OMS Afrique au 07/10/2026 (8 787 cas, 4 242 décès, 2 292 guérisons), décès du cas importé au Kenya le 05/10/2026, extension à la zone d'Alimbongo (Nord-Kivu) | OMS Afrique, OMS (DON619) |
 
 ## Références
 
@@ -156,3 +158,5 @@ Le premier test RT-PCR à obtenir une autorisation d'usage d'urgence de l'OMS po
 <a id="ref-27"></a>[27] Mohapatra PR, Mishra B (2026). Closing Critical Gaps in the 2026 Bundibugyo Ebola Response: Five Actionable Priorities. Cureus. PMID : 42542607. doi:10.7759/cureus.111921. https://pubmed.ncbi.nlm.nih.gov/42542607/. Consulté le 15/10/2026.
 
 <a id="ref-28"></a>[28] Wayengera M et al. (2026). Building equitable epidemic response: the Interdisciplinary Consortium for Epidemics Research (ICER) position on Bundibugyo ebolavirus and regional preparedness in sub-Saharan Africa. Int J Infect Dis. PMID : 42863700. doi:10.1016/j.ijid.2026.109163. https://pubmed.ncbi.nlm.nih.gov/42863700/. Consulté le 15/10/2026.
+
+<a id="ref-29"></a>[29] OMS Bureau régional de l'Afrique (2026). From illness to hope: mental health at the heart of the Ebola response (chiffres au 07/10/2026). https://afro.who.int/countries/democratic-republic-of-congo/news/illness-hope-mental-health-heart-ebola-response. Consulté le 16/10/2026.
