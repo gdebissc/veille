@@ -12,7 +12,7 @@ La rougeole, maladie virale extrêmement transmissible (R0 > 12), connaît une r
 
 ### Agent et clinique
 
-La rougeole est causée par un morbillivirus (famille des *Paramyxoviridae*), transmis par aérosols et gouttelettes respiratoires ; c'est l'une des maladies humaines les plus contagieuses. Elle associe fièvre, rash maculopapuleux, coryza, conjonctivite et signe de Köplik ; les complications (otites, pneumonies, encéphalites) et la létalité sont plus élevées chez le nourrisson, l'adulte et l'immunodéprimé, de même que la panc encéphalite subaiguë sclérosante, complication tardive rare [[2](#ref-2)].
+La rougeole est causée par un morbillivirus (famille des *Paramyxoviridae*), transmis par aérosols et gouttelettes respiratoires ; c'est l'une des maladies humaines les plus contagieuses. Elle associe fièvre, rash maculopapuleux, coryza, conjonctivite et signe de Köplik ; les complications (otites, pneumonies, encéphalites) et la létalité sont plus élevées chez le nourrisson, l'adulte et l'immunodéprimé, de même que la panencéphalite subaiguë sclérosante, complication tardive rare [[2](#ref-2)].
 
 ### Contre-mesures
 
@@ -25,7 +25,7 @@ La vaccination par le vaccin vivant atténué, seul ou combiné (rougeole-rubéo
 
 ## État de la recherche
 
-- **Endgame rougeole-rubéole.** La recommandation de l'OMS de septembre 2024 pour l'introduction universelle des vaccins contenant la rubéole ouvre la voie à l'éradication combinée du syndrome de rubéole congitale et de la rougeole, via des campagnes de rattrapage des enfants de moins de 15 ans dans les 19 pays restés sans introduction [[3](#ref-3)].
+- **Endgame rougeole-rubéole.** La recommandation de l'OMS de septembre 2024 pour l'introduction universelle des vaccins contenant la rubéole ouvre la voie à l'éradication combinée du syndrome de rubéole congénitale et de la rougeole, via des campagnes de rattrapage des enfants de moins de 15 ans dans les 19 pays restés sans introduction [[3](#ref-3)].
 - **Bases structurelles de la neutralisation.** Des travaux de 2026 élucident la base structurale et mécanistique de la neutralisation de la protéine de fusion du virus de la rougeole par les anticorps, information utile pour les vaccins de nouvelle génération [[4](#ref-4)].
 - **Reframing des stratégies.** Des travaux de 2026 plaident pour dépasser le seul objectif d'élimination et reframer les stratégies vaccinales (couverture, confiance, accessibilité) face à la résurgence [[5](#ref-5)].
 - **Tendances régionales.** L'analyse des tendances d'élimination 2023-2024 dans la région OMS de la Méditerranée orientale montre des décalages épidémiologiques liés aux ruptures de services immunitaires post-COVID [[6](#ref-6)].
