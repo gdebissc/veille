@@ -26,7 +26,7 @@ Le vaccin JYNNEOS (MVA-BN), administré en schéma à deux doses à 28 jours d'i
 
 ## État de la recherche
 
-- **Accès aux vaccins.** Une initiative mondiale de stock de vaccins contre le mpox a été lancée le 27/08/2026 (mécanisme approuvé par le conseil de Gavi en 2025, financé par Gavi et coordonné par l'International Coordinating Group), opérationnelle depuis fin septembre 2026, pour garantir un accès timely et équitable en riposte aux flambées ; elle s'appuie sur le mécanisme d'accès et d'allocation établi en 2024 pendant la précédente urgence internationale [[6](#ref-6)].
+- **Accès aux vaccins.** Une initiative mondiale de stock de vaccins contre le mpox a été lancée le 27/08/2026 (mécanisme approuvé par le conseil de Gavi en 2025, financé par Gavi et coordonné par l'International Coordinating Group), opérationnelle depuis fin septembre 2026, pour garantir un accès rapide et équitable en riposte aux flambées ; elle s'appuie sur le mécanisme d'accès et d'allocation établi en 2024 pendant la précédente urgence internationale [[6](#ref-6)].
 - **Efficacité vaccinale en conditions réelles** contre le clade Ib (pré- et post-exposition) : des infections survenues après deux doses de JYNNEOS sont documentées depuis 2022-2024, ce qui motive des études d'efficacité réelle [[7](#ref-7)].
 - **Efficacité clinique du tecovirimat** : l'antiviral reste disponible en accès élargi sans preuve d'efficacité consolidée ; un essai randomisé contre placebo dans le clade Ib demeure une priorité [[7](#ref-7)].
 - **Surveillance génomique** du clade Ib aux États-Unis et en Europe pour retracer les chaînes de transmission domestiques émergentes [[1](#ref-1)].
