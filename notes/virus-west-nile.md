@@ -1,0 +1,54 @@
+# Virus West Nile (WNV) — saison 2026 record en Europe et diffusion en France
+
+- **Date :** 2026-10-16
+- **Sujet :** Maladies infectieuses émergentes / arboviroses
+- **Type :** veille
+
+## Résumé
+
+Le virus West Nile (WNV) est un flavivirus transmis par les moustiques du genre *Culex*, dont le cycle associe oiseaux réservoirs et humains hôtes accidentels. La saison 2026 est la plus importante jamais enregistrée en Europe : 1 855 cas humains autochtones dans 18 pays au 07/10/2026, dont 1 715 dans l'UE, avec des premiers cas autochtones en Belgique et une extension à de nouveaux territoires français (178 cas dans 8 régions au 12/10/2026) [[1](#ref-1), [2](#ref-2), [4](#ref-4)]. Il n'existe aucun vaccin ou antiviral homologué chez l'humain ; la prise en charge est supportive et les candidats vaccins restent en phases précoces [[3](#ref-3), [6](#ref-6)].
+
+## Connaissances générales
+
+### Agent, vecteurs et clinique
+
+Le WNV appartient au genre *Orthoflavivirus* (famille des *Flaviviridae*), qui comprend aussi les virus de l'encéphalite japonaise, de la dengue, de Zika et de la fièvre jaune [[5](#ref-5)]. La transmission humaine est principalement vectorielle (moustiques *Culex* infectés par des oiseaux) ; la plupart des infections sont asymptomatiques, et moins de 1 % évoluent vers une maladie neurovasive (méningite, encéphalite, paralysie flasque), dont la létalité peut atteindre 17 % chez les personnes vulnérables, en particulier âgées ou immunodéprimées [[3](#ref-3)]. La transmission est possible par transfusion, greffe et voie périnatale [[3](#ref-3)].
+
+### Situation épidémiologique
+
+- **Europe.** Au 07/10/2026, 1 855 cas humains autochtones ont été rapportés par 18 pays — Italie (748), Grèce (445), France (144 à cette date), Espagne (139), Roumanie (117), Macédoine du Nord (70), Pays-Bas (59), Serbie (57), Croatie (16), Belgique (15, premiers cas autochtones du pays), Chypre (13), Autriche (8), Kosovo (8), Hongrie (5), Albanie (4), Allemagne (4), Bulgarie (2), Moldavie (1) ; 208 zones affectées, dont 6 nouvelles sur la semaine [[1](#ref-1), [2](#ref-2)]. L'ECDC qualifie la saison de record historique, avec 1 715 cas dans l'UE, et souligne la diffusion vers des zones jusque-là épargnées [[2](#ref-2)].
+- **France.** 178 cas autochtones au 12/10/2026 (+17 en une semaine), répartis dans huit régions : Provence-Alpes-Côte d'Azur, Occitanie (7 départements), Île-de-France (7 départements), Auvergne-Rhône-Alpes (4 départements), Nouvelle-Aquitaine (Gironde), Pays de la Loire (3 départements), Centre-Val de Loire (Loiret) et Corse (2 départements) ; la surveillance renforcée court depuis le 01/05/2026 [[4](#ref-4)].
+
+### Contre-mesures
+
+Il n'existe ni vaccin humain homologué ni traitement antiviral autorisé contre le WNV ; quatre vaccins sont homologués pour les chevaux, mais aucun pour les personnes [[6](#ref-6)]. La prévention repose sur la lutte antivectorielle, le dépistage des dons de sang dans les zones touchées et la protection contre les piqûres ; la prise en charge des formes neuroinvasives est supportive [[3](#ref-3)].
+
+## État de la recherche
+
+### Vaccins
+
+- **HydroVax-001B** (Najît Technologies/Université d'Oregon, vaccin entier inactivé au peroxyde d'hydrogène) : évalué dans un essai de phase 1/2 sponsorisé par les NIH (IDCRC), chez des adultes de 18 à 49 ans ; premier candidat issu de cette plateforme à entrer en essai clinique chez l'humain [[6](#ref-6), [7](#ref-7)].
+- **HBV-002** (sous-unité recombinante de protéine d'enveloppe WN-80E sur adjuvant aluminique) : essai de phase 1 open-label avec escalation de dose chez l'adulte [[8](#ref-8)].
+- Une revue de juin 2026 recense l'ensemble des candidats humains évalués en essais cliniques et souligne les déficits de profilage immunitaire préclinique et de prédiction de sécurité qui ont freiné leur développement ; des souches de lignage 2 inactivées (SHUA-3) montrent une séroconversion complète et une protection totale chez la souris [[5](#ref-5)].
+
+### Thérapies
+
+Les antiviraux testés (interféron-α, ribavirine, analogues nucléosidiques) ont montré des résultats inconsistants ou non concluants en clinique ; les efforts récents portent sur l'immunothérapie passive (immunoglobulines, anticorps monoclonaux) et le repositionnement de médicaments, avec un besoin urgent d'essais cliniques suffisamment puissants [[3](#ref-3)].
+
+## Priorités de recherche
+
+1. **Développer un vaccin humain** : aucun n'est homologué malgré quatre vaccins vétérinaires disponibles ; accélérer les essais des candidats inactivés et sous-unitaires (HydroVax-001B, HBV-002) est la première lacune à combler [[5](#ref-5), [6](#ref-6)].
+2. **Essais thérapeutiques de la maladie neurovasive** : constituer des cohortes et des plateformes d'essais pour évaluer immunothérapies passives et repositionnement de molécules, la prise en charge restant purement supportive [[3](#ref-3)].
+3. **Comprendre les déterminants de la saison record 2026** : facteurs climatiques, aviaires et entomologiques de l'extension géographique (Belgique, nouveaux départements français), pour anticiper les saisons futures [[2](#ref-2), [4](#ref-4)].
+4. **Surveillance One Health intégrée** homme-animal-moustique, condition d'une détection précoce de l'extension du virus à de nouvelles zones [[2](#ref-2)].
+
+## Références
+
+<a id="ref-1"></a>[1] ECDC (2026). Surveillance of West Nile virus infections in humans in Europe, weekly report (données au 07/10/2026). https://wnv-weekly.ecdc.europa.eu/. Consulté le 16/10/2026.
+<a id="ref-2"></a>[2] ECDC (2026). Record-high West Nile virus infections reported amid spread to new parts of Europe (données au 07/10/2026). https://www.ecdc.europa.eu/en/news-events/record-high-west-nile-virus-infections-reported-amid-spread-new-parts-europe. Consulté le 16/10/2026.
+<a id="ref-3"></a>[3] (2026). West Nile Neuroinvasive Disease: Current Management, Emerging Therapies and Future Clinical Trial Priorities. https://pmc.ncbi.nlm.nih.gov/articles/PMC13354516. Consulté le 16/10/2026.
+<a id="ref-4"></a>[4] Santé publique France (2026). Chikungunya, dengue, Zika et virus West Nile en France hexagonale : bulletin de surveillance renforcée du 14/10/2026. https://www.santepubliquefrance.fr/en/vector-borne-diseases/chikungunya/national-bulletin/chikungunya-dengue-zika-and-west-nile-virus-mainland-france-enhanced-surveillance-bulletin-october. Consulté le 16/10/2026.
+<a id="ref-5"></a>[5] (2026). Advances and Challenges in Vaccine Development for West Nile Virus (WNV) Infection. Vaccines. doi:10.3390/vaccines14060499. https://doi.org/10.3390/vaccines14060499. Consulté le 16/10/2026.
+<a id="ref-6"></a>[6] IDCRC (2026). IDCRC launches clinical trial to study the safety and immunogenicity of an inactivated West Nile Virus vaccine. https://idcrc.org/about/news-archive/west-nile.html. Consulté le 16/10/2026.
+<a id="ref-7"></a>[7] Infection Control Today (2026). First-of-Its-Kind West Nile Virus Vaccine Now in Phase I Clinical Trials. https://www.infectioncontroltoday.com/view/first-its-kind-west-nile-virus-vaccine-now-phase-i-clinical-trials. Consulté le 16/10/2026.
+<a id="ref-8"></a>[8] Coller B-A et al. (2026). A Phase 1, Open Label, Safety Study of HBV-002 (West Nile Recombinant Subunit Vaccine) in Healthy Adults. PubMed. https://pubmed.ncbi.nlm.nih.gov/42167201/. Consulté le 16/10/2026.
