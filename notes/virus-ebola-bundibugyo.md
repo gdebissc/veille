@@ -3,9 +3,9 @@
 - **Sujet :** Orthoebolavirus bundibugyoense (virus Bundibugyo, BDBV), épidémie de 2026 en RD Congo
 - **Type :** veille
 - **Agents liés :** virus-ebola-bundibugyo
-- **Niveau N associé :** N = 2 (E = 13) à la veille du 17/10/2026
+- **Niveau N associé :** N = 2 (E = 13) à la veille du 18/10/2026
 - **Créée le :** date non retrouvée (historique git tronqué) ; version fusionnée du 15/10/2026
-- **Dernière mise à jour :** 17/10/2026
+- **Dernière mise à jour :** 18/10/2026
 - **Dernière vérification de l'état de la recherche :** 16/10/2026
 
 ## Résumé
@@ -32,13 +32,13 @@ La prise en charge repose sur les soins de soutien : réhydratation, correction 
 - **Bilan OMS Afrique au 07/10/2026.** 8 787 cas confirmés, 4 242 décès confirmés et 2 292 guérisons selon le bureau régional africain de l'OMS [[29](#ref-29)] ; le cas importé au Kenya (voyage RD Congo → Ouganda → Kenya) est décédé le 05/10/2026 et des mesures de riposte ont été lancées au Kenya et en Ouganda [[3](#ref-3), [29](#ref-29)].
 - **Foyers.** Au 06/10/2026, 64 zones de santé dans 7 provinces sur 26 ; l'Ituri est l'épicentre [[3](#ref-3)].
 - **Tendance.** Les nouveaux cas hebdomadaires sont passés de 475 à 487 (+2,5 %) sur les trois dernières semaines épidémiologiques complètes ; les décès hebdomadaires sont stables (222 à 224) ; le suivi des contacts est de 80,4 %, sous l'objectif, et une grande partie des décès survient dans la communauté [[3](#ref-3)].
-- **Autres pays.** L'Ouganda a rapporté 20 cas et sa fin d'épidémie a été déclarée fin août 2026 [[10](#ref-10)]. Un cas importé a été confirmé au Kenya le 06/10/2026 [[13](#ref-13)] : patient décédé le 05/10/2026, quatrième pays à confirmer un cas, 108 des 122 contacts en quarantaine et asymptomatiques au 11/10/2026, plus de 652 000 voyageurs dépistés depuis mai [[12](#ref-12), [14](#ref-14)]. Le Kenya a ensuite confirmé ses 2e et 3e cas les 14 et 16/10/2026 — deux proches familiaux du 1er cas, déjà placés en quarantaine avant l'apparition des symptômes et hospitalisés en unité de traitement désignée ; c'est la première chaîne de transmission secondaire documentée hors de la RD Congo ; le Kenya compte 3 cas dont 1 décès [[31](#ref-31)]. Un soignant a été évacué vers les Pays-Bas [[3](#ref-3)]. Le CDC compte aussi un cas en France, sans cas actif [[2](#ref-2)] ; des cas importés ont été pris en charge en France (juin), en Allemagne (mai, juillet) et au Royaume-Uni (juillet) [[12](#ref-12)]. Aucun cas n'est signalé aux États-Unis, où le risque pour le public est jugé faible [[2](#ref-2)]. Africa CDC, qui a aidé à mobiliser environ 2,9 milliards de dollars pour la riposte, souligne que la transmission communautaire et la recherche des contacts restent des défis majeurs [[15](#ref-15)].
+- **Autres pays.** L'Ouganda a rapporté 20 cas et sa fin d'épidémie a été déclarée fin août 2026 [[10](#ref-10)]. Un cas importé a été confirmé au Kenya le 06/10/2026 [[13](#ref-13)] : patient décédé le 05/10/2026, quatrième pays à confirmer un cas, 108 des 122 contacts en quarantaine et asymptomatiques au 11/10/2026, plus de 652 000 voyageurs dépistés depuis mai [[12](#ref-12), [14](#ref-14)]. Le Kenya a ensuite confirmé ses 2e et 3e cas les 14 et 16/10/2026 — deux proches familiaux du 1er cas, déjà placés en quarantaine avant l'apparition des symptômes et hospitalisés en unité de traitement désignée ; c'est la première chaîne de transmission secondaire documentée hors de la RD Congo [[31](#ref-31)]. Le 17/10/2026, le ministère kényan a confirmé quatre cas supplémentaires — trois personnels de santé et un proche familial, tous déjà en quarantaine après exposition au cas initial et pris en charge en unité de traitement désignée — portant le total kényan à 7 cas confirmés dont 1 décès ; 128 des 130 contacts identifiés (98,5 %) ont été retrouvés et placés en quarantaine, deux restent à localiser, et aucune transmission communautaire n'est documentée à ce stade [[32](#ref-32)]. Un soignant a été évacué vers les Pays-Bas [[3](#ref-3)]. Le CDC compte aussi un cas en France, sans cas actif [[2](#ref-2)] ; des cas importés ont été pris en charge en France (juin), en Allemagne (mai, juillet) et au Royaume-Uni (juillet) [[12](#ref-12)]. Aucun cas n'est signalé aux États-Unis, où le risque pour le public est jugé faible [[2](#ref-2)]. Africa CDC, qui a aidé à mobiliser environ 2,9 milliards de dollars pour la riposte, souligne que la transmission communautaire et la recherche des contacts restent des défis majeurs [[15](#ref-15)].
 - **Évaluation du risque.** L'ECDC juge le risque faible pour les personnes de l'UE/EEE se rendant dans les zones touchées et très faible pour la population [[10](#ref-10)].
 
 ### Points de divergence
 
 - **Nombre de cas.** 8 728 au 06/10/2026 selon l'OMS [[3](#ref-3)], 8 978 au 11/10/2026 selon la COREB [[13](#ref-13)] et 9 167 au 14/10/2026 selon le CDC [[2](#ref-2)] : les écarts reflètent surtout les dates des données.
-- **Kenya.** Un cas selon la COREB [[13](#ref-13)], deux cas et un décès selon le CDC [[2](#ref-2)].
+- **Kenya.** Un cas selon la COREB [[13](#ref-13)], deux cas et un décès selon le CDC au 14/10/2026 [[2](#ref-2)], sept cas dont un décès au 17/10/2026 selon Africa CDC [[32](#ref-32)] : les écarts reflètent les dates des données et la confirmation rapide des cas détectés en quarantaine.
 - **Ouganda.** 20 cas entre mai et juin 2026 selon l'OMS [[10](#ref-10)], 21 cas confirmés et probables dont 3 décès selon le CDC, dernier cas le 21/06/2026 [[2](#ref-2)].
 - **Usage d'Ervebo.** Non recommandé hors recherche selon le recensement de l'IPPS du 31/07/2026 [[4](#ref-4)] ; 50 000 doses allouées aux personnels de santé et de première ligne selon l'OMS le 20/08/2026 [[16](#ref-16)].
 - **Fin de l'épidémie en Ouganda.** Le 25/08/2026 ou le 27/08/2026 selon la section du CDTR de l'ECDC [[10](#ref-10)].
@@ -102,6 +102,7 @@ Le premier test RT-PCR à obtenir une autorisation d'usage d'urgence de l'OMS po
 | 15/10/2026 (fusion) | Réécriture au gabarit actuel : tableaux de candidats vaccins et traitements avec identifiants d'essais, niveau de preuve, points de divergence, publications PubMed ; conservation du contenu de la version antérieure | CDC, OMS, ECDC, COREB, IPPS, Moderna, PubMed 2019 et 2026 |
 | 16/10/2026 | Mise à jour de la veille : bilan OMS Afrique au 07/10/2026 (8 787 cas, 4 242 décès, 2 292 guérisons), décès du cas importé au Kenya le 05/10/2026, extension à la zone d'Alimbongo (Nord-Kivu) | OMS Afrique, OMS (DON619) |
 | 17/10/2026 | Mise à jour de la veille : bilan ECDC au 15/10/2026 (9 277 cas, 4 478 décès, 924 hospitalisés, létalité 48,3 %), 2e et 3e cas au Kenya confirmés les 14 et 16/10/2026 (première chaîne de transmission secondaire hors RD Congo, contacts en quarantaine) | ECDC, OMS Afrique |
+| 18/10/2026 | Mise à jour de la veille : quatre cas supplémentaires confirmés au Kenya le 17/10/2026 (trois soignants, un proche, tous en quarantaine), total kényan porté à 7 cas dont 1 décès, 128/130 contacts retrouvés, pas de transmission communautaire ; signalement par l'ECDC de deux cas possibles dans le Nord-Ubangi (huitième province potentielle, non confirmé) | Africa CDC, ECDC |
 
 ## Références
 
@@ -166,3 +167,5 @@ Le premier test RT-PCR à obtenir une autorisation d'usage d'urgence de l'OMS po
 <a id="ref-30"></a>[30] ECDC (2026). Ebola disease outbreak in the Democratic Republic of the Congo and Uganda (page de situation, données au 15/10/2026). https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda. Consulté le 17/10/2026.
 
 <a id="ref-31"></a>[31] OMS Bureau régional de l'Afrique (2026). WHO supports Kenya's Ebola response as third case is found early in quarantine (16/10/2026). https://afro.who.int/countries/kenya/news/who-supports-kenyas-ebola-response-third-case-found-early-quarantine. Consulté le 17/10/2026.
+
+<a id="ref-32"></a>[32] Africa CDC (2026). Africa CDC Reaffirms Support to Kenya Following Confirmation of Four Additional Ebola Cases (17/10/2026). https://africacdc.org/news-item/africa-cdc-reaffirms-support-to-kenya-following-confirmation-of-four-additional-ebola-cases/. Consulté le 18/10/2026.
