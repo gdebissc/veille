@@ -1,6 +1,6 @@
 # Fièvre de Crimée-Congo (CCHF) — cas autochtones en Espagne et candidats vaccinaux (2026)
 
-- **Date :** 2026-10-16
+- **Date :** 2026-10-19 (mise à jour de la veille du jour)
 - **Sujet :** Maladies infectieuses émergentes / fièvres hémorragiques virales à tiques
 - **Type :** veille
 
@@ -19,6 +19,8 @@ Le virus CCHF (genre *Orthonairovirus*, famille des *Nairoviridae*) est un virus
 Il n'existe pas de vaccin homologué ni de traitement antiviral validé ; la ribavirine est utilisée dans certaines pratiques sans preuve d'efficacité consolidée, et la prise en charge repose sur les soins de support et le contrôle de l'infection en soins intensifs [[3](#ref-3), [5](#ref-5)]. La prévention repose sur l'évitement des piqûres de tiques et la protection des professions agricoles et abattoirs dans les zones d'endémie.
 
 ### Situation épidémiologique
+
+- **Veille du 19/10/2026 :** aucun nouveau cas signalé ; dernier bilan inchangé : 4 cas autochtones en Espagne depuis le début 2026 au 07/10/2026, seul pays d'Europe avec transmission locale (source : ECDC).
 
 - **Europe.** Depuis le début 2026 et au 07/10/2026, un seul pays d'Europe rapporte des cas autochtones : l'Espagne (4 cas) ; aucun nouveau cas n'a été rapporté à l'ECDC la semaine précédente [[1](#ref-1)]. L'Espagne documente une transmission locale récurrente depuis 2016, liée au cycle *Hyalomma*-gibier-ruminants domestiques.
 - **Monde.** La CCHF est l'une des fièvres hémorragiques virales à la répartition géographique la plus large (Afrique, Moyen-Orient, Asie, Balkans), avec une extension possible liée aux changements climatiques et aux mouvements de tiques et d'animaux [[5](#ref-5)].
