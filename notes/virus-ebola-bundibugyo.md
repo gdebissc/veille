@@ -3,7 +3,7 @@
 - **Sujet :** Orthoebolavirus bundibugyoense (virus Bundibugyo, BDBV), épidémie de 2026 en RD Congo
 - **Type :** veille
 - **Agents liés :** virus-ebola-bundibugyo
-- **Niveau N associé :** N = 2 (E = 13) à la veille du 18/10/2026
+- **Niveau N associé :** N = 2 (E = 13) à la veille du 19/10/2026
 - **Créée le :** date non retrouvée (historique git tronqué) ; version fusionnée du 15/10/2026
 - **Dernière mise à jour :** 18/10/2026
 - **Dernière vérification de l'état de la recherche :** 16/10/2026
@@ -23,6 +23,8 @@ La transmission se fait par contact avec les liquides corporels d'une personne m
 La prise en charge repose sur les soins de soutien : réhydratation, correction des troubles électrolytiques, traitement de la fièvre, de la douleur, des vomissements et de la diarrhée, et des infections associées [[7](#ref-7)]. Les deux traitements approuvés par la FDA, Inmazeb et Ebanga, ne concernent que l'espèce Orthoebolavirus zairense [[7](#ref-7)]. Aucun vaccin ni traitement spécifique n'est approuvé pour le virus Bundibugyo [[3](#ref-3)]. La réponse repose donc presque entièrement sur des mesures non pharmaceutiques : isolement et contrôle de l'infection [[8](#ref-8)].
 
 ### Situation épidémiologique
+
+- **Veille du 19/10/2026 :** aucun nouveau bilan publié — page ECDC non renouvelée depuis le 16/10 (données au 14/10 : 9 277 cas confirmés et 4 478 décès en RD Congo, létalité 48,3 %) ; Kenya stable à 7 cas confirmés dont 1 décès au 17/10, tous les cas détectés en quarantaine, sans transmission communautaire documentée (sources : ECDC, Africa CDC).
 
 - **Détection.** Les premiers tests, calibrés pour le virus Ebola Zaïre, étaient négatifs ; le virus a été identifié par séquençage génomique à Kinshasa à la mi-mai 2026 [[8](#ref-8)]. L'épidémie a probablement débuté en mars 2026 ou avant [[8](#ref-8)]. La RD Congo et l'Ouganda ont déclaré l'épidémie le 15/05/2026 [[9](#ref-9)] et l'OMS a déclaré une urgence de santé publique de portée internationale le 17/05/2026 [[10](#ref-10)].
 - **Bilan au 14/10/2026.** 9 167 cas confirmés et 4 413 décès, soit une létalité de 48,1 % (calcul : 4 413 / 9 167) ; sept provinces de RD Congo sont touchées [[2](#ref-2)].
