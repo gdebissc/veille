@@ -1,6 +1,6 @@
 # Diphtérie toxinogène — circulation autochtone en Île-de-France et épidémie au Sénégal (2026)
 
-- **Date :** 2026-10-16
+- **Date :** 2026-10-19 (mise à jour de la veille du jour)
 - **Sujet :** Maladies infectieuses émergentes / maladies à prévention vaccinale ré-émergentes
 - **Type :** veille
 
@@ -19,6 +19,8 @@ La diphtérie est causée par la bactérie *Corynebacterium diphtheriae*, hautem
 Le traitement de la diphtérie respiratoire repose sur l'administration rapide de l'antitoxine diphtérique équine (DAT), sans attendre la confirmation de laboratoire, associée aux antibiotiques (pénicilline ou macrolides) pendant 14 jours, à l'isolement et à la surveillance des contacts [[5](#ref-5), [6](#ref-6)]. La DAT n'est plus produite aux États-Unis et son approvisionnement mondial est fragile : les enquêtes de 2025 documentent des ruptures et des délais de production, et des anticorps monoclonaux anti-toxine sont en développement [[4](#ref-4)].
 
 ### Situation épidémiologique
+
+- **Veille du 19/10/2026 :** pas de nouvelle donnée publiée ; derniers bilans : 248 cas confirmés et 11 décès au Sénégal au 04/10/2026 (létalité 4,4 %) et circulation de souches tox+ persistante en Île-de-France (sources : COREB, Santé publique France).
 
 - **France.** Grâce à une couverture vaccinale très élevée, la diphtérie à *C. diphtheriae* a été éradiquée de France métropolitaine entre 1990 et 2010 ; depuis 2024, quelques cas contractés localement, touchant principalement des personnes sans domicile ou en situation de précarité, sont régulièrement identifiés, en particulier en Île-de-France [[3](#ref-3)]. Les analyses génomiques suggèrent une circulation francilienne d'une souche de *C. diphtheriae* issue de l'un des principaux clusters de l'épidémie 2022-2023 chez les migrants [[1](#ref-1)].
 - **Sénégal et Afrique.** L'épidémie déclarée fin juillet 2026 comptait 248 cas confirmés et 11 décès au 04/10/2026 (létalité 4,4 %, calcul) ; l'Afrique reste une source de cas importés vers l'Europe [[2](#ref-2), [3](#ref-3)].
