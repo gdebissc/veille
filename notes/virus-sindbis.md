@@ -1,6 +1,6 @@
 # Virus Sindbis (SINV) — premier cas autochtone en Allemagne et absence de contre-mesures (2026)
 
-- **Date :** 2026-10-16
+- **Date :** 2026-10-19 (mise à jour de la veille du jour)
 - **Sujet :** Maladies infectieuses émergentes / alphaviroses à moustiques
 - **Type :** veille
 
@@ -19,6 +19,8 @@ Le SINV appartient au genre *Alphavirus* (famille des *Togaviridae*), transmis �
 Aucun vaccin n'est homologué contre le SINV ; la prise en charge est symptomatique (antalgiques, anti-inflammatoires) et la prévention repose sur la protection contre les piqûres et la surveillance entomologique [[2](#ref-2)].
 
 ### Situation épidémiologique
+
+- **Veille du 19/10/2026 :** aucun nouveau cas signalé ; situation inchangée : 1 cas symptomatique autochtone dans le sud-ouest de l'Allemagne (début des signes le 12/07/2026) (source : ECDC).
 
 En 2026, un cas symptomatique autochtone de SINV a été identifié dans le sud-ouest de l'Allemagne, avec début des signes le 12/07/2026 et confirmation en septembre ; c'est le seul cas rapporté, aucun nouveau cas n'ayant été signalé au 09/10/2026 [[1](#ref-1)]. Le caractère inhabituel tient à la survenue de ce cas hors zone d'endémie fennoscandienne, dans une région d'Europe occidentale où la transmission autochtone n'était pas documentée.
 
