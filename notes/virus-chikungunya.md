@@ -1,6 +1,6 @@
 # Virus du chikungunya (CHIKV) — transmission autochtone en France et circulation mondiale en 2026
 
-- **Date :** 2026-10-16 (mise à jour de la veille du jour)
+- **Date :** 2026-10-19 (mise à jour de la veille du jour)
 - **Sujet :** Maladies infectieuses émergentes / arboviroses
 - **Type :** veille
 
@@ -15,6 +15,8 @@ Le chikungunya est une arbovirose transmise par les moustiques *Aedes*, capable 
 Le virus du chikungunya est un alphavirus à ARN simple brin de polarité positive, enveloppé, de la famille des *Togaviridae*. Il est transmis à l'humain par les piqûres de moustiques *Aedes aegypti* et *Aedes albopictus* ; ce dernier est implanté dans 83 des 96 départements métropolitains français en 2026 [[3](#ref-3)]. La maladie associe le plus souvent fièvre brutale et arthralgies souvent invalidantes ; les formes chroniques (arthralgies persistantes) sont fréquentes et les formes sévères rares [[1](#ref-1)].
 
 ### Situation épidémiologique
+
+- **Veille du 19/10/2026 :** pas de nouveau bulletin national SPF (prochain attendu le 21/10) ; dernier bilan inchangé : 162 cas autochtones dans 22 foyers en France hexagonale au 12/10/2026 (source : Santé publique France).
 
 - **France hexagonale.** Depuis le 1er mai 2026 (début de la surveillance renforcée), 26 épisodes de transmission vectorielle autochtone ont été identifiés au 12/10/2026 : 22 foyers de chikungunya (+2 par rapport à la semaine précédente) totalisant 162 cas (1 à 34 cas par foyer) dans le Tarn, le Lot et le Gard (Occitanie), la Gironde, les Landes et les Pyrénées-Atlantiques (Nouvelle-Aquitaine), le Val-de-Marne (Île-de-France) et le Var (PACA), et 4 foyers de dengue totalisant 6 cas (Tarn, Hérault, Dordogne, Bouches-du-Rhône) [[1](#ref-1)]. Le plus grand foyer est Prayssac (Lot, 34 cas) [[4](#ref-4)]. Entre le 1er mai et le 11 octobre, 159 cas importés de chikungunya, 442 de dengue et 17 de Zika ont été identifiés [[1](#ref-1)]. Le premier cas autochtone de la saison a été détecté fin juillet 2026 dans le Tarn [[1](#ref-1)].
 - **Europe et monde.** Au 07/10/2026, deux pays d'Europe rapportaient des cas autochtones : la France (146 cas) et l'Italie (1 cas à Rome) [[2](#ref-2)]. La baisse des cas importés par rapport à 2025 s'explique par la fin de la grande épidémie de La Réunion [[7](#ref-7)].
