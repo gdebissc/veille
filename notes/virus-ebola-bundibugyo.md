@@ -5,7 +5,7 @@
 - **Agents liés :** virus-ebola-bundibugyo
 - **Niveau N associé :** N = 2 (E = 13) à la veille du 19/10/2026
 - **Créée le :** date non retrouvée (historique git tronqué) ; version fusionnée du 15/10/2026
-- **Dernière mise à jour :** 18/10/2026
+- **Dernière mise à jour :** 19/10/2026
 - **Dernière vérification de l'état de la recherche :** 16/10/2026
 
 ## Résumé
@@ -105,6 +105,7 @@ Le premier test RT-PCR à obtenir une autorisation d'usage d'urgence de l'OMS po
 | 16/10/2026 | Mise à jour de la veille : bilan OMS Afrique au 07/10/2026 (8 787 cas, 4 242 décès, 2 292 guérisons), décès du cas importé au Kenya le 05/10/2026, extension à la zone d'Alimbongo (Nord-Kivu) | OMS Afrique, OMS (DON619) |
 | 17/10/2026 | Mise à jour de la veille : bilan ECDC au 15/10/2026 (9 277 cas, 4 478 décès, 924 hospitalisés, létalité 48,3 %), 2e et 3e cas au Kenya confirmés les 14 et 16/10/2026 (première chaîne de transmission secondaire hors RD Congo, contacts en quarantaine) | ECDC, OMS Afrique |
 | 18/10/2026 | Mise à jour de la veille : quatre cas supplémentaires confirmés au Kenya le 17/10/2026 (trois soignants, un proche, tous en quarantaine), total kényan porté à 7 cas dont 1 décès, 128/130 contacts retrouvés, pas de transmission communautaire ; signalement par l'ECDC de deux cas possibles dans le Nord-Ubangi (huitième province potentielle, non confirmé) | Africa CDC, ECDC |
+| 19/10/2026 | Mise à jour de la veille : aucun nouveau bilan publié (page ECDC non renouvelée depuis le 16/10, données au 14/10 : 9 277 cas, 4 478 décès, létalité 48,3 %) ; Kenya stable à 7 cas dont 1 décès au 17/10, tous les cas détectés en quarantaine ; N = 2 (E = 13) maintenu | ECDC, Africa CDC |
 
 ## Références
 
