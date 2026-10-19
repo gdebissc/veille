@@ -1,6 +1,6 @@
 # Dengue — transmission autochtone en Europe du Sud et paysage vaccinal (2026)
 
-- **Date :** 2026-10-16
+- **Date :** 2026-10-19 (mise à jour de la veille du jour)
 - **Sujet :** Maladies infectieuses émergentes / arboviroses
 - **Type :** veille
 
@@ -19,6 +19,8 @@ Le virus de la dengue (genre *Orthoflavivirus*, quatre sérotypes DENV-1 à 4) e
 Il n'existe pas de traitement antiviral spécifique ; la prise en charge est symptomatique, avec réhydratation et surveillance des formes sévères en milieu hospitalier [[5](#ref-5)]. Deux vaccins sont commercialisés : Dengvaxia (Sanofi, chimérique vivant atténué, homologué dans l'UE en 2018), recommandé uniquement chez les personnes déjà infectées par la dengue en raison du risque accru de dengue sévère chez les séronégatifs, et Qdenga/TAK-003 (Takeda, vivant atténué tétravalent, deux doses à 3 mois d'intervalle), autorisé dans plus de 40 pays dont l'UE (2022) et l'Inde [[4](#ref-4), [5](#ref-5)]. La prévention repose sur la lutte antivectorielle et la protection contre les piqûres.
 
 ### Situation épidémiologique
+
+- **Veille du 19/10/2026 :** pas de nouveau bulletin national SPF (prochain attendu le 21/10) ; dernier bilan inchangé : 74 cas autochtones dans l'UE/EEE au 07/10/2026 (Italie 68, France 6) ; en France, 4 foyers totalisant 6 cas au 12/10/2026 (sources : ECDC, Santé publique France).
 
 - **Europe.** Au 07/10/2026, deux pays rapportent des cas autochtones : l'Italie (68 cas) et la France (6 cas) [[1](#ref-1)]. En France hexagonale, 4 foyers totalisent 6 cas au 12/10/2026 (Tarn, Hérault, Dordogne, Bouches-du-Rhône), sans nouveau foyer sur la semaine [[3](#ref-3)]. Entre le 1er mai et le 11 octobre, 442 cas importés de dengue ont été identifiés, principalement en provenance des territoires ultramarins et des zones d'endémie [[3](#ref-3)].
 - **Monde.** Plus de deux millions de cas et plus de 1 000 décès liés à la dengue ont été rapportés depuis le début 2026 (septembre) ; la transmission reste faible dans les Antilles et à La Réunion après l'épidémie de 2025 [[2](#ref-2)].
