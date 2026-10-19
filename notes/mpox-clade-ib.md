@@ -1,6 +1,6 @@
 # Mpox clade Ib — circulation mondiale et transmission locale en Europe et aux États-Unis (2026)
 
-- **Date :** 2026-10-16 (mise à jour de la veille du jour ; mise en conformité des citations avec la skill biblio)
+- **Date :** 2026-10-19 (mise à jour de la veille du jour)
 - **Sujet :** Maladies infectieuses émergentes / orthopoxviroses
 - **Type :** veille
 
@@ -19,6 +19,8 @@ Le mpox est causé par un orthopoxvirus dont il existe deux types (clades I et I
 Le vaccin JYNNEOS (MVA-BN), administré en schéma à deux doses à 28 jours d'intervalle, est le seul vaccin autorisé et recommandé pour la prophylaxie pré- et post-exposition chez l'enfant et l'adolescent [[7](#ref-7)]. Il est considéré comme sûr chez les personnes immunodéprimées, y compris vivant avec le VIH, bien que son efficacité puisse être réduite chez les personnes sévèrement immunodéprimées [[8](#ref-8)]. Le tecovirimat (TPOXX) est disponible via un protocole EA-IND de la FDA pour les formes graves ou les patients à risque de forme grave ; il n'a pas démontré d'efficacité clinique formelle dans le mpox [[7](#ref-7)].
 
 ### Situation épidémiologique
+
+- **Veille du 19/10/2026 :** le US CDC (mise à jour du 14/10/2026) juge désormais probable une transmission soutenue du clade Ib aux États-Unis : cas de transmission locale présumée dans plus de 10 juridictions, plus de 90 cas de clade I confirmés dans au moins 23 États et Porto Rico depuis novembre 2024 ; bilan mondial inchangé : 190 683 cas confirmés et 529 décès au 31/07/2026 (sources : US CDC, OMS). Score de veille réévalué : E = 10 (TE = 4), N = 1 maintenu.
 
 - **Monde.** Du 01/01/2022 au 31/07/2026, 145 pays et territoires ont rapporté 190 683 cas confirmés et 529 décès, dont environ deux tiers dans la région africaine [[6](#ref-6)]. En Afrique, la tendance à la baisse amorcée en mai 2025 se poursuivait début 2026 : 45 726 cas confirmés dont 203 décès rapportés par 30 pays du 01/01/2025 au 15/02/2026 (OMS, sitrep 63) [[4](#ref-4)] ; Madagascar concentrait 689 cas sur les six dernières semaines au 14/06/2026 [[5](#ref-5)].
 - **États-Unis.** Depuis août 2026, une proportion croissante de cas de clade I survient chez des personnes sans voyage international récent ni lien connu avec des voyageurs ; des cas à transmission domestique présumée sont rapportés dans plus de 10 juridictions, indiquant une transition probable vers une transmission soutenue du clade Ib [[1](#ref-1)]. Plus de 80 cas de clade I ont été confirmés depuis novembre 2024 dans au moins 22 États, en augmentation depuis mars 2026 ; les cas voyageurs récents sont presque exclusivement attribués au sous-clade Ib, avec des évolutions cliniques relativement légères et aucun décès associé [[2](#ref-2)].
