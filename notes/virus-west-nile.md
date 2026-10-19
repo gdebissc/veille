@@ -1,6 +1,6 @@
 # Virus West Nile (WNV) — saison 2026 record en Europe et diffusion en France
 
-- **Date :** 2026-10-17
+- **Date :** 2026-10-19 (mise à jour de la veille du jour)
 - **Sujet :** Maladies infectieuses émergentes / arboviroses
 - **Type :** veille
 
@@ -15,6 +15,8 @@ Le virus West Nile (WNV) est un flavivirus transmis par les moustiques du genre 
 Le WNV appartient au genre *Orthoflavivirus* (famille des *Flaviviridae*), qui comprend aussi les virus de l'encéphalite japonaise, de la dengue, de Zika et de la fièvre jaune [[5](#ref-5)]. La transmission humaine est principalement vectorielle (moustiques *Culex* infectés par des oiseaux) ; la plupart des infections sont asymptomatiques, et moins de 1 % évoluent vers une maladie neurovasive (méningite, encéphalite, paralysie flasque), dont la létalité peut atteindre 17 % chez les personnes vulnérables, en particulier âgées ou immunodéprimées [[3](#ref-3)]. La transmission est possible par transfusion, greffe et voie périnatale [[3](#ref-3)].
 
 ### Situation épidémiologique
+
+- **Veille du 19/10/2026 :** pas de nouveau rapport hebdomadaire ECDC (rapport de la semaine 43 non publié au 19/10) ; dernier bilan inchangé : 1 926 cas autochtones dans 19 pays et 222 zones affectées au 14/10/2026 — saison record (source : ECDC).
 
 - **Europe.** Au 07/10/2026, 1 855 cas humains autochtones ont été rapportés par 18 pays — Italie (748), Grèce (445), France (144 à cette date), Espagne (139), Roumanie (117), Macédoine du Nord (70), Pays-Bas (59), Serbie (57), Croatie (16), Belgique (15, premiers cas autochtones du pays), Chypre (13), Autriche (8), Kosovo (8), Hongrie (5), Albanie (4), Allemagne (4), Bulgarie (2), Moldavie (1) ; 208 zones affectées, dont 6 nouvelles sur la semaine [[1](#ref-1), [2](#ref-2)]. L'ECDC qualifie la saison de record historique, avec 1 715 cas dans l'UE, et souligne la diffusion vers des zones jusque-là épargnées [[2](#ref-2)]. Au 14/10/2026 (rapport hebdomadaire de la semaine 42 publié le 16/10), le bilan atteint 1 926 cas autochtones dans 19 pays et 222 zones affectées (+71 cas, +14 zones et +1 pays en une semaine) — Italie 764, Grèce 455, France 159, Espagne 141, Roumanie 121, Macédoine du Nord 70, Pays-Bas 59, Serbie 57, Chypre 21, Croatie 18, Belgique 15, Autriche 8, Kosovo 8, Albanie 7, Bulgarie 7, Allemagne 7, Hongrie 5, Slovénie 3, Moldavie 1 ; le nombre de cas France rapporté par l'ECDC (159 au 14/10) diffère de celui de Santé publique France (178 au 12/10) en raison de définitions et de remontées différentes [[1](#ref-1)].
 - **France.** 178 cas autochtones au 12/10/2026 (+17 en une semaine), répartis dans huit régions : Provence-Alpes-Côte d'Azur, Occitanie (7 départements), Île-de-France (7 départements), Auvergne-Rhône-Alpes (4 départements), Nouvelle-Aquitaine (Gironde), Pays de la Loire (3 départements), Centre-Val de Loire (Loiret) et Corse (2 départements) ; la surveillance renforcée court depuis le 01/05/2026 [[4](#ref-4)].
