@@ -1,6 +1,6 @@
 # Pneumonie d'étiologie indéterminée / peste pneumonique suspectée — épisode d'Irkoutsk (Russie, octobre 2026)
 
-- **Date :** 2026-10-16 (mise à jour de la veille du jour ; mise en conformité des citations avec la skill biblio)
+- **Date :** 2026-10-19 (mise à jour de la veille du jour)
 - **Sujet :** Maladies infectieuses émergentes / bactéries hautement pathogènes
 - **Type :** veille
 
@@ -19,6 +19,8 @@ La peste est causée par la bactérie *Yersinia pestis*, transmise à l'humain p
 Le traitement repose sur des antibiotiques administrés précocement ; les travailleurs en contact direct avec des patients atteints de peste pneumonique doivent porter des équipements de protection individuelle et recevoir une chimioprophylaxie antibiotique pendant sept jours ou toute la durée de l'exposition [[3](#ref-3)]. L'ECDC rappelle que la maladie peut être efficacement traitée par des antibiotiques disponibles dans l'Union européenne, où aucun cas de peste n'est signalé depuis des décennies [[4](#ref-4)]. Aucun vaccin contre la peste n'est largement disponible dans le monde [[3](#ref-3)].
 
 ### Situation épidémiologique
+
+- **Veille du 19/10/2026 :** aucun nouvel élément publié depuis le DON620 du 10/10/2026 ; le CDTR de la semaine 42 poursuit le suivi de l'événement, l'information disponible restant insuffisante pour conclure au risque pour la population de l'UE ; aucun cas de peste confirmé, environ 200 contacts sous observation (sources : OMS, ECDC).
 
 Une technicienne de laboratoire de l'Institut antipeste d'Irkoutsk a été hospitalisée le 29/09/2026 pour pneumonie sévère et est décédée le 02/10/2026 ; une exposition professionnelle en laboratoire a été suspectée, avec suspicion initiale de peste pneumonique [[1](#ref-1)]. Le 06/10/2026, le point focal national russe a répondu à la demande de vérification de l'OMS : aucun cas de peste n'est enregistré récemment dans l'oblast d'Irkoutsk, une investigation épidémiologique a été conduite, les contacts testés n'ont présenté aucun agent à haut risque, aucune autre pneumonie sévère liée à ce cas n'a été détectée et les autorités nient tout incident de biosécurité [[1](#ref-1)]. Environ 200 contacts ont été placés en quarantaine et l'observation des contacts s'est achevée sans aucun cas confirmé de peste [[2](#ref-2)]. L'ECDC suit la situation de près et ne relève aucune transmission interhumaine soutenue [[4](#ref-4)] ; l'OMS juge le risque très faible pour l'Europe, position relayée par la COREB Mission Nationale [[5](#ref-5)]. L'OMS a demandé des informations complémentaires sur les tests de laboratoire, les mesures prises, l'état de santé des contacts et les rapports médiatiques d'un second employé atteint de pneumonie de cause indéterminée [[1](#ref-1), [2](#ref-2)]. Aucun élément nouveau n'a été publié depuis le DON du 10/10/2026 au jour de la présente mise à jour.
 
