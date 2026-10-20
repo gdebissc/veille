@@ -40,7 +40,7 @@ La prise en charge repose sur les soins de soutien : réhydratation, correction 
 ### Points de divergence
 
 - **Nombre de cas.** 8 728 au 06/10/2026 selon l'OMS [[3](#ref-3)], 8 978 au 11/10/2026 selon la COREB [[13](#ref-13)] et 9 167 au 14/10/2026 selon le CDC [[2](#ref-2)] : les écarts reflètent surtout les dates des données.
-- **Kenya.** Un cas selon la COREB [[13](#ref-13)], deux cas et un décès selon le CDC au 14/10/2026 [[2](#ref-2)], huit cas dont un décès au 18/10/2026 selon l'ECDC [[30](#ref-30)]] (Africa CDC en rapportait sept au 17/10 [[32](#ref-32)]) : les écarts reflètent les dates des données et la confirmation rapide des cas détectés en quarantaine.
+- **Kenya.** Un cas selon la COREB [[13](#ref-13)], deux cas et un décès selon le CDC au 14/10/2026 [[2](#ref-2)], huit cas dont un décès au 18/10/2026 selon l'ECDC [[30](#ref-30)] (Africa CDC en rapportait sept au 17/10 [[32](#ref-32)]) : les écarts reflètent les dates des données et la confirmation rapide des cas détectés en quarantaine.
 - **Ouganda.** 20 cas entre mai et juin 2026 selon l'OMS [[10](#ref-10)], 21 cas confirmés et probables dont 3 décès selon le CDC, dernier cas le 21/06/2026 [[2](#ref-2)].
 - **Usage d'Ervebo.** Non recommandé hors recherche selon le recensement de l'IPPS du 31/07/2026 [[4](#ref-4)] ; 50 000 doses allouées aux personnels de santé et de première ligne selon l'OMS le 20/08/2026 [[16](#ref-16)].
 - **Fin de l'épidémie en Ouganda.** Le 25/08/2026 ou le 27/08/2026 selon la section du CDTR de l'ECDC [[10](#ref-10)].
@@ -105,8 +105,9 @@ Le premier test RT-PCR à obtenir une autorisation d'usage d'urgence de l'OMS po
 | 16/10/2026 | Mise à jour de la veille : bilan OMS Afrique au 07/10/2026 (8 787 cas, 4 242 décès, 2 292 guérisons), décès du cas importé au Kenya le 05/10/2026, extension à la zone d'Alimbongo (Nord-Kivu) | OMS Afrique, OMS (DON619) |
 | 17/10/2026 | Mise à jour de la veille : bilan ECDC au 15/10/2026 (9 277 cas, 4 478 décès, 924 hospitalisés, létalité 48,3 %), 2e et 3e cas au Kenya confirmés les 14 et 16/10/2026 (première chaîne de transmission secondaire hors RD Congo, contacts en quarantaine) | ECDC, OMS Afrique |
 | 18/10/2026 | Mise à jour de la veille : quatre cas supplémentaires confirmés au Kenya le 17/10/2026 (trois soignants, un proche, tous en quarantaine), total kényan porté à 7 cas dont 1 décès, 128/130 contacts retrouvés, pas de transmission communautaire ; signalement par l'ECDC de deux cas possibles dans le Nord-Ubangi (huitième province potentielle, non confirmé) | Africa CDC, ECDC |
-| 20/10/2026 | Mise à jour de la veille : bilan ECDC au 18/10/2026 (données au 17/10 : 9 455 cas, 4 561 décès, létalité 48,3 %, +178 cas/+83 décès depuis le 14/10) ; Nord-Ubangi confirmé comme huitième province (Wapinda, 2 cas dont 1 décès) ; huitième cas kényan le 18/10 (accompagnant de patient en quarantaine) ; page US CDC actualisée le 19/10 (aucun cas aux États-Unis) ; N = 2 (E = 13) maintenu | ECDC, US CDC |
 | 19/10/2026 | Mise à jour de la veille : aucun nouveau bilan publié (page ECDC non renouvelée depuis le 16/10, données au 14/10 : 9 277 cas, 4 478 décès, létalité 48,3 %) ; Kenya stable à 7 cas dont 1 décès au 17/10, tous les cas détectés en quarantaine ; N = 2 (E = 13) maintenu | ECDC, Africa CDC |
+| 20/10/2026 | Mise à jour de la veille : bilan ECDC au 18/10/2026 (données au 17/10 : 9 455 cas, 4 561 décès, létalité 48,3 %, +178 cas/+83 décès depuis le 14/10) ; Nord-Ubangi confirmé comme huitième province (Wapinda, 2 cas dont 1 décès) ; huitième cas kényan le 18/10 (accompagnant de patient en quarantaine) ; page US CDC actualisée le 19/10 (aucun cas aux États-Unis) ; N = 2 (E = 13) maintenu | ECDC, US CDC |
+
 
 ## Références
 
