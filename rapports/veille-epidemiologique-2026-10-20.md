@@ -156,7 +156,7 @@ Sources : OMS, ECDC, US CDC, Africa CDC, COREB, Santé publique France
 - **Influenza aviaire zoonotique (H5N1, H9N2)** : cas humains sporadiques sans transmission interhumaine soutenue ; événement habituel en zone épizootique (dernier point : 2 cas H9N2 en Chine fin septembre) ; aucun nouveau cas signalé dans les sources consultées au 20/10/2026.
 - **Choléra** : événement habituel en zone endémique ; 46 153 cas signalés sur la période récente avec une baisse des décès de 45 % (données de la semaine 40, inchangées).
 - **Fièvre de Lassa** : zone endémique au Nigéria ; 1 138 cas confirmés et 268 décès depuis janvier 2026 au 06/09/2026 (dernière donnée disponible, relayée par la COREB) [[10](#ref-10)].
-- **Infections respiratoires aiguës (grippe, bronchiolite, COVID-19) en France** : tous les indicateurs au niveau de base selon le bulletin SPF du 14/10/2026 — événements saisonniers habituels [[14](#ref-14)]].
+- **Infections respiratoires aiguës (grippe, bronchiolite, COVID-19) en France** : tous les indicateurs au niveau de base selon le bulletin SPF du 14/10/2026 — événements saisonniers habituels [[14](#ref-14)].
 
 ## Limites de la veille
 
