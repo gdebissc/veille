@@ -3,14 +3,14 @@
 - **Sujet :** Orthoebolavirus bundibugyoense (virus Bundibugyo, BDBV), épidémie de 2026 en RD Congo
 - **Type :** veille
 - **Agents liés :** virus-ebola-bundibugyo
-- **Niveau N associé :** N = 2 (E = 13) à la veille du 20/10/2026
+- **Niveau N associé :** N = 2 (E = 13) à la veille du 21/10/2026
 - **Créée le :** date non retrouvée (historique git tronqué) ; version fusionnée du 15/10/2026
-- **Dernière mise à jour :** 20/10/2026
+- **Dernière mise à jour :** 21/10/2026
 - **Dernière vérification de l'état de la recherche :** 16/10/2026
 
 ## Résumé
 
-Le virus Bundibugyo provoque une maladie hémorragique dont la létalité atteignait 30 à 50 % lors des épidémies précédentes [[1](#ref-1)]. L'épidémie de 2026 en RD Congo, détectée en mai 2026, est la plus importante connue pour cette espèce : 9 455 cas confirmés et 4 561 décès au 18/10/2026 (données jusqu'au 17/10) selon l'ECDC [[30](#ref-30)]. Aucun vaccin ni traitement spécifique n'est approuvé [[3](#ref-3)]. Les candidats les plus avancés sont l'anticorps MBP134 et le remdesivir en essai de phase III, un vaccin ChAdOx1 en phase 1 et un vaccin à ARNm en phase 1 [[4](#ref-4), [5](#ref-5)]. Le vaccin Ervebo, conçu contre le virus Ebola Zaïre, pourrait offrir une protection croisée modeste, à tester en essai de phase III [[6](#ref-6)]. Les lacunes majeures sont l'efficacité clinique de chaque candidat, des diagnostics adaptés à toutes les espèces et la maîtrise de la transmission communautaire.
+Le virus Bundibugyo provoque une maladie hémorragique dont la létalité atteignait 30 à 50 % lors des épidémies précédentes [[1](#ref-1)]. L'épidémie de 2026 en RD Congo, détectée en mai 2026, est la plus importante connue pour cette espèce : 9 552 cas confirmés et 4 602 décès au 21/10/2026 (données jusqu'au 18/10) selon l'ECDC [[30](#ref-30)]. Aucun vaccin ni traitement spécifique n'est approuvé [[3](#ref-3)]. Les candidats les plus avancés sont l'anticorps MBP134 et le remdesivir en essai de phase III, un vaccin ChAdOx1 en phase 1 et un vaccin à ARNm en phase 1 [[4](#ref-4), [5](#ref-5)]. Le vaccin Ervebo, conçu contre le virus Ebola Zaïre, pourrait offrir une protection croisée modeste, à tester en essai de phase III [[6](#ref-6)]. Les lacunes majeures sont l'efficacité clinique de chaque candidat, des diagnostics adaptés à toutes les espèces et la maîtrise de la transmission communautaire.
 
 ## Connaissances générales
 
@@ -24,7 +24,7 @@ La prise en charge repose sur les soins de soutien : réhydratation, correction 
 
 ### Situation épidémiologique
 
-- **Veille du 20/10/2026 :** page ECDC mise à jour le 19/10 (données jusqu'au 17/10) — **9 455 cas confirmés et 4 561 décès en RD Congo** (létalité brute 48,3 %, calcul : 4 561 / 9 455), soit +178 cas et +83 décès depuis la mise à jour du 16/10 ; 925 patients hospitalisés en isolement, 2 530 guéris, 80 % des contacts identifiés suivis ; **Nord-Ubangi confirmé comme huitième province affectée** (zone de santé de Wapinda, 2 cas dont 1 décès), 66 zones de santé sur 178 touchées ; au Kenya, un **huitième cas** confirmé le 18/10 (un accompagnant de patient, déjà en quarantaine), soit 8 cas dont 1 décès au 18/10, tous liés au cas index, sans transmission communautaire documentée [[30](#ref-30), [32](#ref-32)].
+- **Veille du 21/10/2026 :** page ECDC mise à jour le 20/10 à 15h00 (données jusqu'au 18/10) — **9 552 cas confirmés et 4 602 décès en RD Congo** (létalité brute 48,2 %, calcul : 4 602 / 9 552), soit +97 cas et +41 décès depuis la mise à jour du 19/10 (données au 17/10 : 9 455 cas, 4 561 décès), les nouveaux cas provenant du Nord-Kivu (48), de l'Ituri (42) et du Haut-Uélé (7) ; 937 patients hospitalisés en isolement, 2 550 guéris, 76,9 % des contacts identifiés suivis ; Ituri 6 960 cas dont 3 217 décès (28 zones sur 36), Nord-Kivu 2 084 dont 1 176 (17/34), Haut-Uélé 415 dont 177 (7/13), 66 zones de santé sur 178 touchées dans huit provinces ; au Kenya, situation stable à **8 cas confirmés dont 1 décès au 20/10**, le dernier cas ayant été confirmé le 18/10, tous liés au cas index, sans transmission communautaire documentée [[30](#ref-30), [33](#ref-33)].
 
 - **Détection.** Les premiers tests, calibrés pour le virus Ebola Zaïre, étaient négatifs ; le virus a été identifié par séquençage génomique à Kinshasa à la mi-mai 2026 [[8](#ref-8)]. L'épidémie a probablement débuté en mars 2026 ou avant [[8](#ref-8)]. La RD Congo et l'Ouganda ont déclaré l'épidémie le 15/05/2026 [[9](#ref-9)] et l'OMS a déclaré une urgence de santé publique de portée internationale le 17/05/2026 [[10](#ref-10)].
 - **Bilan au 14/10/2026.** 9 167 cas confirmés et 4 413 décès, soit une létalité de 48,1 % (calcul : 4 413 / 9 167) ; sept provinces de RD Congo sont touchées [[2](#ref-2)].
@@ -40,7 +40,7 @@ La prise en charge repose sur les soins de soutien : réhydratation, correction 
 ### Points de divergence
 
 - **Nombre de cas.** 8 728 au 06/10/2026 selon l'OMS [[3](#ref-3)], 8 978 au 11/10/2026 selon la COREB [[13](#ref-13)] et 9 167 au 14/10/2026 selon le CDC [[2](#ref-2)] : les écarts reflètent surtout les dates des données.
-- **Kenya.** Un cas selon la COREB [[13](#ref-13)], deux cas et un décès selon le CDC au 14/10/2026 [[2](#ref-2)], huit cas dont un décès au 18/10/2026 selon l'ECDC [[30](#ref-30)] (Africa CDC en rapportait sept au 17/10 [[32](#ref-32)]) : les écarts reflètent les dates des données et la confirmation rapide des cas détectés en quarantaine.
+- **Kenya.** Un cas selon la COREB [[13](#ref-13)], deux cas et un décès selon le CDC au 14/10/2026 [[2](#ref-2)], huit cas dont un décès au 20/10/2026 selon l'ECDC [[30](#ref-30)] (Africa CDC en rapportait sept au 17/10 [[32](#ref-32)]) : les écarts reflètent les dates des données et la confirmation rapide des cas détectés en quarantaine.
 - **Ouganda.** 20 cas entre mai et juin 2026 selon l'OMS [[10](#ref-10)], 21 cas confirmés et probables dont 3 décès selon le CDC, dernier cas le 21/06/2026 [[2](#ref-2)].
 - **Usage d'Ervebo.** Non recommandé hors recherche selon le recensement de l'IPPS du 31/07/2026 [[4](#ref-4)] ; 50 000 doses allouées aux personnels de santé et de première ligne selon l'OMS le 20/08/2026 [[16](#ref-16)].
 - **Fin de l'épidémie en Ouganda.** Le 25/08/2026 ou le 27/08/2026 selon la section du CDTR de l'ECDC [[10](#ref-10)].
@@ -107,6 +107,7 @@ Le premier test RT-PCR à obtenir une autorisation d'usage d'urgence de l'OMS po
 | 18/10/2026 | Mise à jour de la veille : quatre cas supplémentaires confirmés au Kenya le 17/10/2026 (trois soignants, un proche, tous en quarantaine), total kényan porté à 7 cas dont 1 décès, 128/130 contacts retrouvés, pas de transmission communautaire ; signalement par l'ECDC de deux cas possibles dans le Nord-Ubangi (huitième province potentielle, non confirmé) | Africa CDC, ECDC |
 | 19/10/2026 | Mise à jour de la veille : aucun nouveau bilan publié (page ECDC non renouvelée depuis le 16/10, données au 14/10 : 9 277 cas, 4 478 décès, létalité 48,3 %) ; Kenya stable à 7 cas dont 1 décès au 17/10, tous les cas détectés en quarantaine ; N = 2 (E = 13) maintenu | ECDC, Africa CDC |
 | 20/10/2026 | Mise à jour de la veille : bilan ECDC au 18/10/2026 (données au 17/10 : 9 455 cas, 4 561 décès, létalité 48,3 %, +178 cas/+83 décès depuis le 14/10) ; Nord-Ubangi confirmé comme huitième province (Wapinda, 2 cas dont 1 décès) ; huitième cas kényan le 18/10 (accompagnant de patient en quarantaine) ; page US CDC actualisée le 19/10 (aucun cas aux États-Unis) ; N = 2 (E = 13) maintenu | ECDC, US CDC |
+| 21/10/2026 | Mise à jour de la veille : bilan ECDC au 21/10/2026 (page mise à jour le 20/10, données au 18/10 : 9 552 cas, 4 602 décès, létalité 48,2 %, +97 cas/+41 décès depuis le 17/10) ; Ituri 6 960/3 217, Nord-Kivu 2 084/1 176, Haut-Uélé 415/177 ; 937 hospitalisés, 2 550 guéris, 76,9 % des contacts suivis ; Kenya stable à 8 cas dont 1 décès au 20/10 (rapport de situation hebdomadaire OMS Afrique semaine 41 : 324 échantillons testés, 211 lits d'isolement, 688 244 voyageurs dépistés) ; N = 2 (E = 13) maintenu | ECDC, OMS Afrique |
 
 
 ## Références
@@ -174,3 +175,5 @@ Le premier test RT-PCR à obtenir une autorisation d'usage d'urgence de l'OMS po
 <a id="ref-31"></a>[31] OMS Bureau régional de l'Afrique (2026). WHO supports Kenya's Ebola response as third case is found early in quarantine (16/10/2026). https://afro.who.int/countries/kenya/news/who-supports-kenyas-ebola-response-third-case-found-early-quarantine. Consulté le 17/10/2026.
 
 <a id="ref-32"></a>[32] Africa CDC (2026). Africa CDC Reaffirms Support to Kenya Following Confirmation of Four Additional Ebola Cases (17/10/2026). https://africacdc.org/news-item/africa-cdc-reaffirms-support-to-kenya-following-confirmation-of-four-additional-ebola-cases/. Consulté le 18/10/2026.
+
+<a id="ref-33"></a>[33] OMS Bureau régional de l'Afrique (2026). Weekly Situation Report, Emergency Preparedness and Response, Kenya, 5–16 octobre 2026. https://www.afro.who.int/sites/default/files/2026-10/Week%2041%20Situation%20Report.pdf. Consulté le 21/10/2026.
