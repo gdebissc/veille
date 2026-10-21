@@ -1,12 +1,12 @@
 # Mpox clade Ib — circulation mondiale et transmission locale en Europe et aux États-Unis (2026)
 
-- **Date :** 2026-10-19 (mise à jour de la veille du jour)
+- **Date :** 2026-10-21 (mise à jour de la veille du jour)
 - **Sujet :** Maladies infectieuses émergentes / orthopoxviroses
 - **Type :** veille
 
 ## Résumé
 
-Le clade Ib du mpox, apparu en RD Congo en 2023, poursuit son expansion internationale : 190 683 cas confirmés et 529 décès ont été rapportés par 145 pays et territoires du 01/01/2022 au 31/07/2026, dont environ deux tiers dans la région africaine [[6](#ref-6)]. Des foyers de transmission locale sont documentés en Europe (Espagne, Portugal, Italie, Pays-Bas, Allemagne) et une transmission domestique présumée progresse aux États-Unis [[1](#ref-1), [3](#ref-3)]. La létalité du clade Ib observée dans les épidémies récentes est inférieure à 0,5 % ; il n'existe pas de traitement spécifique validé, mais des vaccins (JYNNEOS/MVA-BN) sont disponibles [[1](#ref-1)].
+Le clade Ib du mpox, apparu en RD Congo en 2023, poursuit son expansion internationale : 190 683 cas confirmés et 529 décès ont été rapportés par 145 pays et territoires du 01/01/2022 au 31/07/2026, dont environ deux thirds dans la région africaine [[6](#ref-6)]. Des foyers de transmission locale sont documentés en Europe (Espagne, Portugal, Italie, Pays-Bas, Allemagne) et une transmission domestique présumée progresse aux États-Unis [[1](#ref-1), [3](#ref-3)]. La létalité du clade Ib observée dans les épidémies récentes est inférieure à 0,5 % ; il n'existe pas de traitement spécifique validé, mais des vaccins (JYNNEOS/MVA-BN) sont disponibles [[1](#ref-1)].
 
 ## Connaissances générales
 
@@ -20,7 +20,7 @@ Le vaccin JYNNEOS (MVA-BN), administré en schéma à deux doses à 28 jours d'i
 
 ### Situation épidémiologique
 
-- **Veille du 19/10/2026 :** le US CDC (mise à jour du 14/10/2026) juge désormais probable une transmission soutenue du clade Ib aux États-Unis : cas de transmission locale présumée dans plus de 10 juridictions, plus de 90 cas de clade I confirmés dans au moins 23 États et Porto Rico depuis novembre 2024 ; bilan mondial inchangé : 190 683 cas confirmés et 529 décès au 31/07/2026 (sources : US CDC, OMS). Score de veille réévalué : E = 10 (TE = 4), N = 1 maintenu.
+- **Veille du 21/10/2026 :** la page US CDC « Clade I Monkeypox Outbreaks » (mise à jour du 14/10/2026) précise que **près de 60 000 cas confirmés de clade I et plus de 150 décès** ont été rapportés dans le monde depuis janvier 2024, avec des foyers récents dans plusieurs pays d'Europe de l'Ouest vraisemblablement liés à la flambée en cours, et des dynamiques de transmission en évolution [[2](#ref-2)] ; le CDC juge probable une transmission soutenue du clade Ib aux États-Unis (transmission locale documentée depuis août 2026, plus de 90 cas de clade I dans au moins 23 États et Porto Rico depuis novembre 2024) [[1](#ref-1)] ; bilan mondial tous clades inchangé : 190 683 cas confirmés et 529 décès au 31/07/2026 (source : OMS) [[6](#ref-6)]. Score de veille : E = 10 (TE = 4), N = 1 maintenu.
 
 - **Monde.** Du 01/01/2022 au 31/07/2026, 145 pays et territoires ont rapporté 190 683 cas confirmés et 529 décès, dont environ deux tiers dans la région africaine [[6](#ref-6)]. En Afrique, la tendance à la baisse amorcée en mai 2025 se poursuivait début 2026 : 45 726 cas confirmés dont 203 décès rapportés par 30 pays du 01/01/2025 au 15/02/2026 (OMS, sitrep 63) [[4](#ref-4)] ; Madagascar concentrait 689 cas sur les six dernières semaines au 14/06/2026 [[5](#ref-5)].
 - **États-Unis.** Depuis août 2026, une proportion croissante de cas de clade I survient chez des personnes sans voyage international récent ni lien connu avec des voyageurs ; des cas à transmission domestique présumée sont rapportés dans plus de 10 juridictions, indiquant une transition probable vers une transmission soutenue du clade Ib [[1](#ref-1)]. Plus de 80 cas de clade I ont été confirmés depuis novembre 2024 dans au moins 22 États, en augmentation depuis mars 2026 ; les cas voyageurs récents sont presque exclusivement attribués au sous-clade Ib, avec des évolutions cliniques relativement légères et aucun décès associé [[2](#ref-2)].
@@ -44,7 +44,7 @@ Le vaccin JYNNEOS (MVA-BN), administré en schéma à deux doses à 28 jours d'i
 ## Références
 
 <a id="ref-1"></a>[1] US CDC (2026). Mpox Clade I Situation Summary. https://www.cdc.gov/monkeypox/situation-summary/index.html. Consulté le 16/10/2026.
-<a id="ref-2"></a>[2] US CDC (2026). 2023 Global Mpox Outbreak / Clade I cases. https://www.cdc.gov/monkeypox/outbreaks/2023/index.html. Consulté le 16/10/2026.
+<a id="ref-2"></a>[2] US CDC (2026). Clade I Monkeypox Outbreaks (mise à jour du 14/10/2026 : près de 60 000 cas confirmés et plus de 150 décès de clade I dans le monde depuis janvier 2024). https://www.cdc.gov/monkeypox/outbreaks/2023/index.html. Consulté le 21/10/2026.
 <a id="ref-3"></a>[3] ECDC (2026). Mpox monthly monitoring. https://mpox-monthly.ecdc.europa.eu/. Consulté le 16/10/2026.
 <a id="ref-4"></a>[4] OMS (2026). Multi-country outbreak of mpox, External Situation Report no. 63 (15/02/2026). https://cdn.who.int/media/docs/default-source/_sage-2026/multi-country-outbreak-of-mpox--external-situation-report_63.pdf. Consulté le 16/10/2026.
 <a id="ref-5"></a>[5] ECDC (2026). Mpox worldwide overview. https://www.ecdc.europa.eu/en/mpox-worldwide-overview. Consulté le 16/10/2026.
