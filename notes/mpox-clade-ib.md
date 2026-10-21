@@ -6,7 +6,7 @@
 
 ## Résumé
 
-Le clade Ib du mpox, apparu en RD Congo en 2023, poursuit son expansion internationale : 190 683 cas confirmés et 529 décès ont été rapportés par 145 pays et territoires du 01/01/2022 au 31/07/2026, dont environ deux thirds dans la région africaine [[6](#ref-6)]. Des foyers de transmission locale sont documentés en Europe (Espagne, Portugal, Italie, Pays-Bas, Allemagne) et une transmission domestique présumée progresse aux États-Unis [[1](#ref-1), [3](#ref-3)]. La létalité du clade Ib observée dans les épidémies récentes est inférieure à 0,5 % ; il n'existe pas de traitement spécifique validé, mais des vaccins (JYNNEOS/MVA-BN) sont disponibles [[1](#ref-1)].
+Le clade Ib du mpox, apparu en RD Congo en 2023, poursuit son expansion internationale : 190 683 cas confirmés et 529 décès ont été rapportés par 145 pays et territoires du 01/01/2022 au 31/07/2026, dont environ deux tiers dans la région africaine [[6](#ref-6)]. Des foyers de transmission locale sont documentés en Europe (Espagne, Portugal, Italie, Pays-Bas, Allemagne) et une transmission domestique présumée progresse aux États-Unis [[1](#ref-1), [3](#ref-3)]. La létalité du clade Ib observée dans les épidémies récentes est inférieure à 0,5 % ; il n'existe pas de traitement spécifique validé, mais des vaccins (JYNNEOS/MVA-BN) sont disponibles [[1](#ref-1)].
 
 ## Connaissances générales
 
