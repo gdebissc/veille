@@ -1,12 +1,12 @@
 # Virus du chikungunya (CHIKV) — transmission autochtone en France et circulation mondiale en 2026
 
-- **Date :** 2026-10-19 (mise à jour de la veille du jour)
+- **Date :** 2026-10-22 (mise à jour de la veille du jour)
 - **Sujet :** Maladies infectieuses émergentes / arboviroses
 - **Type :** veille
 
 ## Résumé
 
-Le chikungunya est une arbovirose transmise par les moustiques *Aedes*, capable de transmission autochtone en Europe du Sud où *Aedes albopictus* est établi. Au 12 octobre 2026, la France hexagonale comptait 22 foyers de transmission autochtone totalisant 162 cas (+16 cas et +2 foyers en une semaine), ainsi que 4 foyers de dengue (6 cas) [[1](#ref-1)]. Deux vaccins sont homologués dans le monde (IXCHIQ/Valneva, Vimkunya/Bavarian Nordic), sans traitement antiviral spécifique [[5](#ref-5)].
+Le chikungunya est une arbovirose transmise par les moustiques *Aedes*, capable de transmission autochtone en Europe du Sud où *Aedes albopictus* est établi. Au 14 octobre 2026, le bilan ECDC pour l'UE/EEE faisait état de 163 cas autochtones en France dans 21 foyers (+17 cas et +1 foyer en une semaine) et d'un foyer clos à Rome (Italie) [[8](#ref-8)] ; au 12 octobre, la France hexagonale comptait 22 épisodes totalisant 162 cas, ainsi que 4 foyers de dengue (6 cas) [[1](#ref-1)]. Deux vaccins sont homologués dans le monde (IXCHIQ/Valneva, Vimkunya/Bavarian Nordic), sans traitement antiviral spécifique [[5](#ref-5)].
 
 ## Connaissances générales
 
@@ -16,10 +16,11 @@ Le virus du chikungunya est un alphavirus à ARN simple brin de polarité positi
 
 ### Situation épidémiologique
 
+- **Veille du 22/10/2026 :** nouveau rapport hebdomadaire ECDC (semaine 42, données au 14/10) — la France rapporte 17 nouveaux cas autochtones, portant le total à **163 cas dans 21 foyers**, avec un nouveau foyer à Sainte-Eulalie (Gironde) ; 17 foyers sont actifs, dont les deux plus importants à Prayssac (Lot, 35 cas) et Prignac-et-Marcamps (Gironde, 30 cas) ; l'Italie reste à 1 cas à Rome (foyer clos) [[8](#ref-8)]. Le bulletin national SPF attendu le 21/10 n'était pas publié au moment de la veille (dernier : 14/10, données au 12/10 : 162 cas dans 22 épisodes) [[1](#ref-1)]. Tendance : la transmission autochtone reste active et en progression (+17 cas en une semaine au niveau UE/EEE).
 - **Veille du 19/10/2026 :** pas de nouveau bulletin national SPF (prochain attendu le 21/10) ; dernier bilan inchangé : 162 cas autochtones dans 22 foyers en France hexagonale au 12/10/2026 (source : Santé publique France).
 
 - **France hexagonale.** Depuis le 1er mai 2026 (début de la surveillance renforcée), 26 épisodes de transmission vectorielle autochtone ont été identifiés au 12/10/2026 : 22 foyers de chikungunya (+2 par rapport à la semaine précédente) totalisant 162 cas (1 à 34 cas par foyer) dans le Tarn, le Lot et le Gard (Occitanie), la Gironde, les Landes et les Pyrénées-Atlantiques (Nouvelle-Aquitaine), le Val-de-Marne (Île-de-France) et le Var (PACA), et 4 foyers de dengue totalisant 6 cas (Tarn, Hérault, Dordogne, Bouches-du-Rhône) [[1](#ref-1)]. Le plus grand foyer est Prayssac (Lot, 34 cas) [[4](#ref-4)]. Entre le 1er mai et le 11 octobre, 159 cas importés de chikungunya, 442 de dengue et 17 de Zika ont été identifiés [[1](#ref-1)]. Le premier cas autochtone de la saison a été détecté fin juillet 2026 dans le Tarn [[1](#ref-1)].
-- **Europe et monde.** Au 07/10/2026, deux pays d'Europe rapportaient des cas autochtones : la France (146 cas) et l'Italie (1 cas à Rome) [[2](#ref-2)]. La baisse des cas importés par rapport à 2025 s'explique par la fin de la grande épidémie de La Réunion [[7](#ref-7)].
+- **Europe et monde.** Au 07/10/2026, deux pays d'Europe rapportaient des cas autochtones : la France (146 cas) et l'Italie (1 cas à Rome) [[2](#ref-2)] ; au 14/10/2026 (rapport ECDC semaine 42), la France en comptait 163 dans 21 foyers et l'Italie 1 (foyer clos) [[8](#ref-8)]. La baisse des cas importés par rapport à 2025 s'explique par la fin de la grande épidémie de La Réunion [[7](#ref-7)].
 
 ### Contre-mesures
 
@@ -51,3 +52,4 @@ Les principaux fronts portent sur les stratégies de déploiement vaccinal en co
 <a id="ref-5"></a>[5] https://cdn.who.int/media/docs/default-source/crs-crr/presentation-chikv-landscape_cherian_7may2025_vf_dist.pdf
 <a id="ref-6"></a>[6] https://www.who.int/news-room/events/detail/2025/04/08/default-calendar/generating-high-quality-evidence-on-existing-vaccines-for-chikungunya-in-response-to-outbreaks
 <a id="ref-7"></a>[7] https://www.santepubliquefrance.fr/en/news/arboviral-diseases-2026-mosquito-borne-diseases-continue-spread-summer
+<a id="ref-8"></a>[8] https://chik-weekly.ecdc.europa.eu/
