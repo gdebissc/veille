@@ -1,12 +1,12 @@
 # Virus West Nile (WNV) — saison 2026 record en Europe et diffusion en France
 
-- **Date :** 2026-10-19 (mise à jour de la veille du jour)
+- **Date :** 2026-10-23 (mise à jour de la veille du jour)
 - **Sujet :** Maladies infectieuses émergentes / arboviroses
 - **Type :** veille
 
 ## Résumé
 
-Le virus West Nile (WNV) est un flavivirus transmis par les moustiques du genre *Culex*, dont le cycle associe oiseaux réservoirs et humains hôtes accidentels. La saison 2026 est la plus importante jamais enregistrée en Europe : 1 926 cas humains autochtones dans 19 pays au 14/10/2026, dont 1 715 dans l'UE au 07/10, avec des premiers cas autochtones en Belgique et une extension à de nouveaux territoires français (178 cas dans 8 régions au 12/10/2026) [[1](#ref-1), [2](#ref-2), [4](#ref-4)]. Il n'existe aucun vaccin ou antiviral homologué chez l'humain ; la prise en charge est supportive et les candidats vaccins restent en phases précoces [[3](#ref-3), [6](#ref-6)].
+Le virus West Nile (WNV) est un flavivirus transmis par les moustiques du genre *Culex*, dont le cycle associe oiseaux réservoirs et humains hôtes accidentels. La saison 2026 est la plus importante jamais enregistrée en Europe : 1 926 cas humains autochtones dans 19 pays au 14/10/2026, dont 1 715 dans l'UE au 07/10, avec des premiers cas autochtones en Belgique et une extension à de nouveaux territoires français (195 cas dans 8 régions au 19/10/2026) [[9](#ref-9)] [[1](#ref-1), [2](#ref-2), [4](#ref-4)]. Il n'existe aucun vaccin ou antiviral homologué chez l'humain ; la prise en charge est supportive et les candidats vaccins restent en phases précoces [[3](#ref-3), [6](#ref-6)].
 
 ## Connaissances générales
 
@@ -16,6 +16,7 @@ Le WNV appartient au genre *Orthoflavivirus* (famille des *Flaviviridae*), qui c
 
 ### Situation épidémiologique
 
+- **Veille du 23/10/2026 :** le rapport hebdomadaire ECDC de la semaine 43 (attendu le 23/10) n'était pas publié au moment de la veille ; dernier bilan UE/EEE inchangé : 1 926 cas autochtones dans 19 pays et 222 zones affectées au 14/10/2026. En France, le bulletin national SPF du 21/10/2026 (données au 19/10) fait état de **195 cas autochtones (+17 par rapport à la semaine précédente)**, toujours répartis dans huit régions [[9](#ref-9)]. Tendance : la saison 2026 reste la plus importante jamais documentée en Europe ; la progression se poursuit en France (+17 cas en une semaine).
 - **Veille du 19/10/2026 :** pas de nouveau rapport hebdomadaire ECDC (rapport de la semaine 43 non publié au 19/10) ; dernier bilan inchangé : 1 926 cas autochtones dans 19 pays et 222 zones affectées au 14/10/2026 — saison record (source : ECDC).
 
 - **Europe.** Au 07/10/2026, 1 855 cas humains autochtones ont été rapportés par 18 pays — Italie (748), Grèce (445), France (144 à cette date), Espagne (139), Roumanie (117), Macédoine du Nord (70), Pays-Bas (59), Serbie (57), Croatie (16), Belgique (15, premiers cas autochtones du pays), Chypre (13), Autriche (8), Kosovo (8), Hongrie (5), Albanie (4), Allemagne (4), Bulgarie (2), Moldavie (1) ; 208 zones affectées, dont 6 nouvelles sur la semaine [[1](#ref-1), [2](#ref-2)]. L'ECDC qualifie la saison de record historique, avec 1 715 cas dans l'UE, et souligne la diffusion vers des zones jusque-là épargnées [[2](#ref-2)]. Au 14/10/2026 (rapport hebdomadaire de la semaine 42 publié le 16/10), le bilan atteint 1 926 cas autochtones dans 19 pays et 222 zones affectées (+71 cas, +14 zones et +1 pays en une semaine) — Italie 764, Grèce 455, France 159, Espagne 141, Roumanie 121, Macédoine du Nord 70, Pays-Bas 59, Serbie 57, Chypre 21, Croatie 18, Belgique 15, Autriche 8, Kosovo 8, Albanie 7, Bulgarie 7, Allemagne 7, Hongrie 5, Slovénie 3, Moldavie 1 ; le nombre de cas France rapporté par l'ECDC (159 au 14/10) diffère de celui de Santé publique France (178 au 12/10) en raison de définitions et de remontées différentes [[1](#ref-1)].
@@ -54,3 +55,4 @@ Les antiviraux testés (interféron-α, ribavirine, analogues nucléosidiques) o
 <a id="ref-6"></a>[6] IDCRC (2026). IDCRC launches clinical trial to study the safety and immunogenicity of an inactivated West Nile Virus vaccine. https://idcrc.org/about/news-archive/west-nile.html. Consulté le 16/10/2026.
 <a id="ref-7"></a>[7] Infection Control Today (2026). First-of-Its-Kind West Nile Virus Vaccine Now in Phase I Clinical Trials. https://www.infectioncontroltoday.com/view/first-its-kind-west-nile-virus-vaccine-now-phase-i-clinical-trials. Consulté le 16/10/2026.
 <a id="ref-8"></a>[8] Coller B-A et al. (2026). A Phase 1, Open Label, Safety Study of HBV-002 (West Nile Recombinant Subunit Vaccine) in Healthy Adults. PubMed. https://pubmed.ncbi.nlm.nih.gov/42167201/. Consulté le 16/10/2026.
+<a id="ref-9"></a>[9] Santé publique France (2026). Chikungunya, dengue, Zika et West Nile en France hexagonale : bulletin de surveillance renforcée du 21/10/2026 (données au 19/10/2026). https://www.santepubliquefrance.fr/sites/default/files/2026-10/bullnat_arboviroses_20261021.pdf. Consulté le 23/10/2026.
