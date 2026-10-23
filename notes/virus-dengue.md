@@ -1,6 +1,6 @@
 # Dengue — transmission autochtone en Europe du Sud et paysage vaccinal (2026)
 
-- **Date :** 2026-10-19 (mise à jour de la veille du jour)
+- **Date :** 2026-10-23 (mise à jour de la veille du jour)
 - **Sujet :** Maladies infectieuses émergentes / arboviroses
 - **Type :** veille
 
@@ -20,6 +20,7 @@ Il n'existe pas de traitement antiviral spécifique ; la prise en charge est sym
 
 ### Situation épidémiologique
 
+- **Veille du 23/10/2026 :** publication du bulletin national SPF du 21/10/2026 (données au 19/10) — **5 épisodes de dengue autochtone en France hexagonale totalisant 7 cas** (+1 nouvel épisode et +1 cas par rapport au bilan au 12/10), dans le Tarn, l'Hérault (Occitanie), les Bouches-du-Rhône et le Var (PACA) et la Dordogne (Nouvelle-Aquitaine) — le nouveau foyer est situé dans le Var ; 456 cas importés de dengue identifiés depuis le 1er mai au 18/10 [[6](#ref-6)]. Dernier bilan UE/EEE disponible inchangé : 74 cas autochtones au 07/10 (Italie 68, France 6) [[1](#ref-1)].
 - **Veille du 19/10/2026 :** pas de nouveau bulletin national SPF (prochain attendu le 21/10) ; dernier bilan inchangé : 74 cas autochtones dans l'UE/EEE au 07/10/2026 (Italie 68, France 6) ; en France, 4 foyers totalisant 6 cas au 12/10/2026 (sources : ECDC, Santé publique France).
 
 - **Europe.** Au 07/10/2026, deux pays rapportent des cas autochtones : l'Italie (68 cas) et la France (6 cas) [[1](#ref-1)]. En France hexagonale, 4 foyers totalisent 6 cas au 12/10/2026 (Tarn, Hérault, Dordogne, Bouches-du-Rhône), sans nouveau foyer sur la semaine [[3](#ref-3)]. Entre le 1er mai et le 11 octobre, 442 cas importés de dengue ont été identifiés, principalement en provenance des territoires ultramarins et des zones d'endémie [[3](#ref-3)].
@@ -47,3 +48,4 @@ Il n'existe pas de traitement antiviral spécifique ; la prise en charge est sym
 <a id="ref-3"></a>[3] Santé publique France (2026). Chikungunya, dengue, Zika et virus West Nile en France hexagonale : bulletin de surveillance renforcée du 14/10/2026. https://www.santepubliquefrance.fr/en/vector-borne-diseases/chikungunya/national-bulletin/chikungunya-dengue-zika-and-west-nile-virus-mainland-france-enhanced-surveillance-bulletin-october. Consulté le 16/10/2026.
 <a id="ref-4"></a>[4] US CDC (2026). Dengue vaccines, clinical guidance. https://www.cdc.gov/dengue/hcp/vaccine/index.html. Consulté le 16/10/2026.
 <a id="ref-5"></a>[5] Dengue vaccine (historique des homologations Dengvaxia et Qdenga). https://en.wikipedia.org/wiki/Dengue_vaccine. Consulté le 16/10/2026.
+<a id="ref-6"></a>[6] Santé publique France (2026). Chikungunya, dengue, Zika et West Nile en France hexagonale : bulletin de surveillance renforcée du 21/10/2026 (données au 19/10/2026). https://www.santepubliquefrance.fr/sites/default/files/2026-10/bullnat_arboviroses_20261021.pdf. Consulté le 23/10/2026.
