@@ -3,9 +3,9 @@
 - **Sujet :** Orthoebolavirus bundibugyoense (virus Bundibugyo, BDBV), épidémie de 2026 en RD Congo
 - **Type :** veille
 - **Agents liés :** virus-ebola-bundibugyo
-- **Niveau N associé :** N = 2 (E = 14) à la veille du 22/10/2026
+- **Niveau N associé :** N = 2 (E = 14) à la veille du 23/10/2026
 - **Créée le :** date non retrouvée (historique git tronqué) ; version fusionnée du 15/10/2026
-- **Dernière mise à jour :** 22/10/2026
+- **Dernière mise à jour :** 23/10/2026
 - **Dernière vérification de l'état de la recherche :** 16/10/2026
 
 ## Résumé
@@ -24,6 +24,7 @@ La prise en charge repose sur les soins de soutien : réhydratation, correction 
 
 ### Situation épidémiologique
 
+- **Veille du 23/10/2026 :** aucun nouveau bilan publié ce jour — la page ECDC n'était toujours pas renouvelée au matin du 23/10 (dernière mise à jour le 20/10, données au 18/10 : 9 552 cas / 4 602 décès) et le rapport hebdomadaire OMS n°23 (données au 19/10 : 9 637 cas confirmés / 4 646 décès) reste le point le plus récent [[30](#ref-30), [35](#ref-35)]. Nouveau détail pour le cas importé au Nigéria (confirmé le 20/10 à Abuja) : **44 contacts ont été identifiés et font l'objet d'un suivi**, d'autres personnes exposées étant recherchées ; les mesures de prévention et de contrôle de l'infection sont renforcées dans l'établissement de santé privé où la patiente a consulté et le NCDC a activé son système de gestion des incidents ; l'OMS ne recommande aucune restriction de voyage ou de commerce [[34](#ref-34)]. Kenya stable à 8 cas confirmés dont 1 décès au 20/10 (dernier cas confirmé le 18/10) [[30](#ref-30)]. La COREB a publié une fiche Ebola actualisée le 20/10/2026 [[36](#ref-36)]. Niveau maintenu : **N = 2 (E = 14)**.
 - **Veille du 22/10/2026 :** rapport de situation hebdomadaire OMS n°23 (données au 19/10) — **9 637 cas confirmés et 4 646 décès confirmés en RD Congo** (létalité brute 48,2 %), soit +572 cas et +265 décès depuis le rapport n°22 ; 66 zones de santé sur 178 touchées dans huit provinces, avec extension récente à la zone de Wapinda (Nord-Ubangi) ; l'Ituri concentre 72,7 % des cas cumulés mais sa contribution relative diminue ; l'OMS souligne un « cluster en expansion » lié au cas importé au Kenya, la confirmation d'un cas au Nigéria et une insécurité croissante entravant la riposte [[35](#ref-35)]. **Nouveau foyer : le Nigéria a confirmé le 20/10/2026 un cas importé à Abuja (FCT)** — femme avec un voyage récent en Ouganda, symptômes débutés le 07/10 (quatre jours après son arrivée), consultation le 11/10, confirmation au laboratoire le 20/10, patiente isolée ; le Nigéria est le cinquième pays à détecter le virus ; l'OMS recommande de renforcer la surveillance aux points d'entrée et ne recommande aucune restriction de voyage [[34](#ref-34)]. La page ECDC (mise à jour du 20/10, données au 18/10 : 9 552 cas / 4 602 décès) n'était pas renouvelée au matin du 22/10 ; Kenya stable à 8 cas dont 1 décès au 20/10 [[30](#ref-30)]. Niveau réévalué : **N = 2 (E = 14)**, le sous-score TE passant de 4 à 5 du fait de la diffusion internationale désormais pleinement documentée (cluster kényan en expansion, cinquième pays touché).
 - **Veille du 21/10/2026 :** page ECDC mise à jour le 20/10 à 15h00 (données jusqu'au 18/10) — **9 552 cas confirmés et 4 602 décès en RD Congo** (létalité brute 48,2 %, calcul : 4 602 / 9 552), soit +97 cas et +41 décès depuis la mise à jour du 19/10 (données au 17/10 : 9 455 cas, 4 561 décès), les nouveaux cas provenant du Nord-Kivu (48), de l'Ituri (42) et du Haut-Uélé (7) ; 937 patients hospitalisés en isolement, 2 550 guéris, 76,9 % des contacts identifiés suivis ; Ituri 6 960 cas dont 3 217 décès (28 zones sur 36), Nord-Kivu 2 084 dont 1 176 (17/34), Haut-Uélé 415 dont 177 (7/13), 66 zones de santé sur 178 touchées dans huit provinces ; au Kenya, situation stable à **8 cas confirmés dont 1 décès au 20/10**, le dernier cas ayant été confirmé le 18/10, tous liés au cas index, sans transmission communautaire documentée [[30](#ref-30), [33](#ref-33)].
 
@@ -111,6 +112,8 @@ Le premier test RT-PCR à obtenir une autorisation d'usage d'urgence de l'OMS po
 | 21/10/2026 | Mise à jour de la veille : bilan ECDC au 21/10/2026 (page mise à jour le 20/10, données au 18/10 : 9 552 cas, 4 602 décès, létalité 48,2 %, +97 cas/+41 décès depuis le 17/10) ; Ituri 6 960/3 217, Nord-Kivu 2 084/1 176, Haut-Uélé 415/177 ; 937 hospitalisés, 2 550 guéris, 76,9 % des contacts suivis ; Kenya stable à 8 cas dont 1 décès au 20/10 (rapport de situation hebdomadaire OMS Afrique semaine 41 : 324 échantillons testés, 211 lits d'isolement, 688 244 voyageurs dépistés) ; N = 2 (E = 13) maintenu | ECDC, OMS Afrique |
 | 22/10/2026 | Mise à jour de la veille : rapport de situation hebdomadaire OMS n°23 (données au 19/10 : 9 637 cas confirmés, 4 646 décès, létalité brute 48,2 %, +572 cas/+265 décès depuis le rapport n°22) ; **confirmation le 20/10/2026 d'un cas importé au Nigéria (Abuja, FCT), cinquième pays touché** (femme arrivée d'Ouganda, symptômes depuis le 07/10, isolée) ; score réévalué à N = 2 (E = 14), TE passant de 4 à 5 (diffusion internationale documentée : cluster kényan en expansion, exportations vers cinq pays) | OMS Afrique (rapport n°23, communiqué Nigéria) |
 
+| 23/10/2026 | Mise à jour de la veille : aucun nouveau bilan (page ECDC arrêtée au 20/10, données au 18/10 ; rapport OMS n°23 au 19/10 inchangé) ; détail des contacts du cas nigérian (44 contacts identifiés et suivis, mesures de lutte anti-infectieuse renforcées, système de gestion des incidents du NCDC activé) ; publication d'une fiche COREB Ebola actualisée le 20/10/2026 ; N = 2 (E = 14) maintenu | OMS Afrique (communiqué Nigéria), ECDC, COREB |
+
 
 ## Références
 
@@ -183,3 +186,5 @@ Le premier test RT-PCR à obtenir une autorisation d'usage d'urgence de l'OMS po
 <a id="ref-34"></a>[34] OMS Bureau régional de l'Afrique (2026). Nigeria confirms imported case of Ebola Bundibugyo virus disease (communiqué du 20/10/2026). https://afro.who.int/countries/nigeria/news/nigeria-confirms-imported-case-ebola-bundibugyo-virus-disease. Consulté le 22/10/2026.
 
 <a id="ref-35"></a>[35] OMS Bureau régional de l'Afrique (2026). Ebola Bundibugyo virus disease outbreak, Democratic Republic of the Congo | Uganda — Weekly External Situation Report 23, données au 19/10/2026. https://www.afro.who.int/countries/nigeria/publication/ebola-bundibugyo-virus-disease-outbreak-democratic-republic-congo-uganda-weekly-external-situation. Consulté le 22/10/2026.
+
+<a id="ref-36"></a>[36] COREB Mission Nationale (2026). Fiche COREB — Maladie à virus Ebola, mise à jour du 20/10/2026. https://www.coreb.infectiologie.com/fr/maladie-a-virus-ebola.html. Consulté le 23/10/2026.
