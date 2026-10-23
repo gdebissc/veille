@@ -1,12 +1,12 @@
 # Virus du chikungunya (CHIKV) — transmission autochtone en France et circulation mondiale en 2026
 
-- **Date :** 2026-10-22 (mise à jour de la veille du jour)
+- **Date :** 2026-10-23 (mise à jour de la veille du jour)
 - **Sujet :** Maladies infectieuses émergentes / arboviroses
 - **Type :** veille
 
 ## Résumé
 
-Le chikungunya est une arbovirose transmise par les moustiques *Aedes*, capable de transmission autochtone en Europe du Sud où *Aedes albopictus* est établi. Au 14 octobre 2026, le bilan ECDC pour l'UE/EEE faisait état de 163 cas autochtones en France dans 21 foyers (+17 cas et +1 foyer en une semaine) et d'un foyer clos à Rome (Italie) [[8](#ref-8)] ; au 12 octobre, la France hexagonale comptait 22 épisodes totalisant 162 cas, ainsi que 4 foyers de dengue (6 cas) [[1](#ref-1)]. Deux vaccins sont homologués dans le monde (IXCHIQ/Valneva, Vimkunya/Bavarian Nordic), sans traitement antiviral spécifique [[5](#ref-5)].
+Le chikungunya est une arbovirose transmise par les moustiques *Aedes*, capable de transmission autochtone en Europe du Sud où *Aedes albopictus* est établi. Au 14 octobre 2026, le bilan ECDC pour l'UE/EEE faisait état de 163 cas autochtones en France dans 21 foyers (+17 cas et +1 foyer en une semaine) et d'un foyer clos à Rome (Italie) [[8](#ref-8)] ; au 19 octobre, la France hexagonale comptait 22 épisodes totalisant 183 cas, ainsi que 5 foyers de dengue (7 cas) [[1](#ref-1), [9](#ref-9)]. Deux vaccins sont homologués dans le monde (IXCHIQ/Valneva, Vimkunya/Bavarian Nordic), sans traitement antiviral spécifique [[5](#ref-5)].
 
 ## Connaissances générales
 
@@ -16,6 +16,7 @@ Le virus du chikungunya est un alphavirus à ARN simple brin de polarité positi
 
 ### Situation épidémiologique
 
+- **Veille du 23/10/2026 :** publication du bulletin national SPF du 21/10/2026 (données au 19/10) — **183 cas autochtones de chikungunya en France hexagonale dans 22 épisodes** (aucun nouvel épisode par rapport à la semaine précédente, +21 cas par rapport au bilan au 12/10), dans le Tarn, le Lot, le Gard, la Gironde, les Landes, les Pyrénées-Atlantiques, le Val-de-Marne et le Var ; 160 cas importés de chikungunya identifiés depuis le 1er mai au 18/10 [[9](#ref-9)]. Le rapport ECDC de la semaine 43 n'était pas publié au moment de la veille (dernier bilan UE/EEE : semaine 42, 163 cas dans 21 foyers au 14/10) [[8](#ref-8)]. Tendance : progression continue des cas en France (+21 cas en une semaine).
 - **Veille du 22/10/2026 :** nouveau rapport hebdomadaire ECDC (semaine 42, données au 14/10) — la France rapporte 17 nouveaux cas autochtones, portant le total à **163 cas dans 21 foyers**, avec un nouveau foyer à Sainte-Eulalie (Gironde) ; 17 foyers sont actifs, dont les deux plus importants à Prayssac (Lot, 35 cas) et Prignac-et-Marcamps (Gironde, 30 cas) ; l'Italie reste à 1 cas à Rome (foyer clos) [[8](#ref-8)]. Le bulletin national SPF attendu le 21/10 n'était pas publié au moment de la veille (dernier : 14/10, données au 12/10 : 162 cas dans 22 épisodes) [[1](#ref-1)]. Tendance : la transmission autochtone reste active et en progression (+17 cas en une semaine au niveau UE/EEE).
 - **Veille du 19/10/2026 :** pas de nouveau bulletin national SPF (prochain attendu le 21/10) ; dernier bilan inchangé : 162 cas autochtones dans 22 foyers en France hexagonale au 12/10/2026 (source : Santé publique France).
 
@@ -53,3 +54,4 @@ Les principaux fronts portent sur les stratégies de déploiement vaccinal en co
 <a id="ref-6"></a>[6] https://www.who.int/news-room/events/detail/2025/04/08/default-calendar/generating-high-quality-evidence-on-existing-vaccines-for-chikungunya-in-response-to-outbreaks
 <a id="ref-7"></a>[7] https://www.santepubliquefrance.fr/en/news/arboviral-diseases-2026-mosquito-borne-diseases-continue-spread-summer
 <a id="ref-8"></a>[8] https://chik-weekly.ecdc.europa.eu/
+<a id="ref-9"></a>[9] Santé publique France (2026). Chikungunya, dengue, Zika et West Nile en France hexagonale : bulletin de surveillance renforcée du 21/10/2026 (données au 19/10/2026). https://www.santepubliquefrance.fr/sites/default/files/2026-10/bullnat_arboviroses_20261021.pdf
