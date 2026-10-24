@@ -115,6 +115,8 @@ Le premier test RT-PCR à obtenir une autorisation d'usage d'urgence de l'OMS po
 
 | 23/10/2026 | Mise à jour de la veille : aucun nouveau bilan (page ECDC arrêtée au 20/10, données au 18/10 ; rapport OMS n°23 au 19/10 inchangé) ; détail des contacts du cas nigérian (44 contacts identifiés et suivis, mesures de lutte anti-infectieuse renforcées, système de gestion des incidents du NCDC activé) ; publication d'une fiche COREB Ebola actualisée le 20/10/2026 ; N = 2 (E = 14) maintenu | OMS Afrique (communiqué Nigéria), ECDC, COREB |
 
+| 24/10/2026 | Mise à jour de la veille : DON622 de l'OMS publié le 23/10 (données au 20/10 : 9 704 cas confirmés, 4 687 décès, létalité 48,3 %, +976 cas/+482 décès depuis le 08/10, dont 307 décès communautaires ; Ituri 7 040/3 271, Nord-Kivu 2 146/1 199) ; Kenya porté à 9 cas dont 1 décès (huit cas secondaires tous contacts du cas index, 135 contacts en quarantaine) ; page ECDC multi-pays mise à jour le 23/10 (quatre cas liés médicalisés ou importés dans l'UE/EEE) ; N = 2 (E = 14) maintenu | OMS (DON622), ECDC |
+
 
 ## Références
 
