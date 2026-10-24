@@ -1,12 +1,12 @@
 # Virus West Nile (WNV) — saison 2026 record en Europe et diffusion en France
 
-- **Date :** 2026-10-23 (mise à jour de la veille du jour)
+- **Date :** 2026-10-24 (mise à jour de la veille du jour)
 - **Sujet :** Maladies infectieuses émergentes / arboviroses
 - **Type :** veille
 
 ## Résumé
 
-Le virus West Nile (WNV) est un flavivirus transmis par les moustiques du genre *Culex*, dont le cycle associe oiseaux réservoirs et humains hôtes accidentels. La saison 2026 est la plus importante jamais enregistrée en Europe : 1 926 cas humains autochtones dans 19 pays au 14/10/2026, dont 1 715 dans l'UE au 07/10, avec des premiers cas autochtones en Belgique et une extension à de nouveaux territoires français (195 cas dans 8 régions au 19/10/2026) [[9](#ref-9)] [[1](#ref-1), [2](#ref-2), [4](#ref-4)]. Il n'existe aucun vaccin ou antiviral homologué chez l'humain ; la prise en charge est supportive et les candidats vaccins restent en phases précoces [[3](#ref-3), [6](#ref-6)].
+Le virus West Nile (WNV) est un flavivirus transmis par les moustiques du genre *Culex*, dont le cycle associe oiseaux réservoirs et humains hôtes accidentels. La saison 2026 est la plus importante jamais enregistrée en Europe : 1 965 cas humains autochtones dans 20 pays au 21/10/2026, avec des premiers cas autochtones en Belgique et une extension à de nouveaux territoires français (195 cas dans 8 régions au 19/10/2026) [[1](#ref-1)] [[9](#ref-9), [2](#ref-2), [4](#ref-4)]. Il n'existe aucun vaccin ou antiviral homologué chez l'humain ; la prise en charge est supportive et les candidats vaccins restent en phases précoces [[3](#ref-3), [6](#ref-6)].
 
 ## Connaissances générales
 
@@ -16,6 +16,7 @@ Le WNV appartient au genre *Orthoflavivirus* (famille des *Flaviviridae*), qui c
 
 ### Situation épidémiologique
 
+- **Veille du 24/10/2026 :** publication du rapport hebdomadaire ECDC de la semaine 43 (publié le 23/10, données au 21/10/2026) — **1 965 cas autochtones dans 20 pays et 229 zones affectées** (+39 cas, +7 zones et +1 pays par rapport à la semaine 42 ; 7 zones rapportées pour la première fois cette saison) : Italie 770, Grèce 457, France 173, Espagne 145, Roumanie 125, Macédoine du Nord 71, puis Pays-Bas, Serbie, etc. [[1](#ref-1)]. En France, dernier bulletin SPF inchangé : 195 cas autochtones au 19/10 (+17 en une semaine) dans huit régions [[9](#ref-9)]. Tendance : progression ralentie mais toujours croissante (+39 cas contre +71 la semaine précédente) ; la saison 2026 reste la plus importante jamais documentée en Europe.
 - **Veille du 23/10/2026 :** le rapport hebdomadaire ECDC de la semaine 43 (attendu le 23/10) n'était pas publié au moment de la veille ; dernier bilan UE/EEE inchangé : 1 926 cas autochtones dans 19 pays et 222 zones affectées au 14/10/2026. En France, le bulletin national SPF du 21/10/2026 (données au 19/10) fait état de **195 cas autochtones (+17 par rapport à la semaine précédente)**, toujours répartis dans huit régions [[9](#ref-9)]. Tendance : la saison 2026 reste la plus importante jamais documentée en Europe ; la progression se poursuit en France (+17 cas en une semaine).
 - **Veille du 19/10/2026 :** pas de nouveau rapport hebdomadaire ECDC (rapport de la semaine 43 non publié au 19/10) ; dernier bilan inchangé : 1 926 cas autochtones dans 19 pays et 222 zones affectées au 14/10/2026 — saison record (source : ECDC).
 
@@ -47,7 +48,7 @@ Les antiviraux testés (interféron-α, ribavirine, analogues nucléosidiques) o
 
 ## Références
 
-<a id="ref-1"></a>[1] ECDC (2026). Surveillance of West Nile virus infections in humans in Europe, weekly report — semaine 42, données au 14/10/2026 (publié le 16/10/2026). https://wnv-weekly.ecdc.europa.eu/. Consulté le 17/10/2026.
+<a id="ref-1"></a>[1] ECDC (2026). Surveillance of West Nile virus infections in humans in Europe, weekly report — semaine 43, données au 21/10/2026 (publié le 23/10/2026). https://wnv-weekly.ecdc.europa.eu/. Consulté le 24/10/2026.
 <a id="ref-2"></a>[2] ECDC (2026). Record-high West Nile virus infections reported amid spread to new parts of Europe (données au 07/10/2026). https://www.ecdc.europa.eu/en/news-events/record-high-west-nile-virus-infections-reported-amid-spread-new-parts-europe. Consulté le 16/10/2026.
 <a id="ref-3"></a>[3] (2026). West Nile Neuroinvasive Disease: Current Management, Emerging Therapies and Future Clinical Trial Priorities. https://pmc.ncbi.nlm.nih.gov/articles/PMC13354516. Consulté le 16/10/2026.
 <a id="ref-4"></a>[4] Santé publique France (2026). Chikungunya, dengue, Zika et virus West Nile en France hexagonale : bulletin de surveillance renforcée du 14/10/2026. https://www.santepubliquefrance.fr/en/vector-borne-diseases/chikungunya/national-bulletin/chikungunya-dengue-zika-and-west-nile-virus-mainland-france-enhanced-surveillance-bulletin-october. Consulté le 16/10/2026.
