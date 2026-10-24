@@ -1,12 +1,12 @@
 # Dengue — transmission autochtone en Europe du Sud et paysage vaccinal (2026)
 
-- **Date :** 2026-10-23 (mise à jour de la veille du jour)
+- **Date :** 2026-10-24 (mise à jour de la veille du jour)
 - **Sujet :** Maladies infectieuses émergentes / arboviroses
 - **Type :** veille
 
 ## Résumé
 
-La dengue, arbovirose à moustiques *Aedes* la plus répandue au monde, connaît une transmission autochtone limitée mais documentée en Europe du Sud : 74 cas autochtones au 07/10/2026 dans l'UE/EEE (Italie 68, France 6), dans un contexte mondial de plus de deux millions de cas et plus de 1 000 décès depuis le début 2026 [[1](#ref-1), [2](#ref-2)]. Deux vaccins sont commercialisés (Dengvaxia, réservé aux personnes déjà infectées ; Qdenga/TAK-003), mais aucun n'est déployé contre la transmission autochtone européenne, et il n'existe pas de traitement antiviral spécifique [[4](#ref-4), [5](#ref-5)].
+La dengue, arbovirose à moustiques *Aedes* la plus répandue au monde, connaît une transmission autochtone limitée mais documentée en Europe du Sud : 80 cas autochtones au 21/10/2026 dans l'UE/EEE (Italie 73, France 7), dans un contexte mondial de plus de deux millions de cas et plus de 1 000 décès depuis le début 2026 [[1](#ref-1), [2](#ref-2)]. Deux vaccins sont commercialisés (Dengvaxia, réservé aux personnes déjà infectées ; Qdenga/TAK-003), mais aucun n'est déployé contre la transmission autochtone européenne, et il n'existe pas de traitement antiviral spécifique [[4](#ref-4), [5](#ref-5)].
 
 ## Connaissances générales
 
@@ -20,6 +20,7 @@ Il n'existe pas de traitement antiviral spécifique ; la prise en charge est sym
 
 ### Situation épidémiologique
 
+- **Veille du 24/10/2026 :** mise à jour ECDC de la semaine 43 (publiée le 23/10, données au 21/10/2026) — **80 cas autochtones dans l'UE/EEE : Italie 73 (+3), France 7 (+1)** [[7](#ref-7)] ; en France, dernier bulletin SPF inchangé : 5 épisodes totalisant 7 cas au 19/10, 456 cas importés depuis le 1er mai au 18/10 [[6](#ref-6)]. Tendance : progression modérée et continue de la transmission autochtone, surtout en Italie.
 - **Veille du 23/10/2026 :** publication du bulletin national SPF du 21/10/2026 (données au 19/10) — **5 épisodes de dengue autochtone en France hexagonale totalisant 7 cas** (+1 nouvel épisode et +1 cas par rapport au bilan au 12/10), dans le Tarn, l'Hérault (Occitanie), les Bouches-du-Rhône et le Var (PACA) et la Dordogne (Nouvelle-Aquitaine) — le nouveau foyer est situé dans le Var ; 456 cas importés de dengue identifiés depuis le 1er mai au 18/10 [[6](#ref-6)]. Dernier bilan UE/EEE disponible inchangé : 74 cas autochtones au 07/10 (Italie 68, France 6) [[1](#ref-1)].
 - **Veille du 19/10/2026 :** pas de nouveau bulletin national SPF (prochain attendu le 21/10) ; dernier bilan inchangé : 74 cas autochtones dans l'UE/EEE au 07/10/2026 (Italie 68, France 6) ; en France, 4 foyers totalisant 6 cas au 12/10/2026 (sources : ECDC, Santé publique France).
 
@@ -49,3 +50,5 @@ Il n'existe pas de traitement antiviral spécifique ; la prise en charge est sym
 <a id="ref-4"></a>[4] US CDC (2026). Dengue vaccines, clinical guidance. https://www.cdc.gov/dengue/hcp/vaccine/index.html. Consulté le 16/10/2026.
 <a id="ref-5"></a>[5] Dengue vaccine (historique des homologations Dengvaxia et Qdenga). https://en.wikipedia.org/wiki/Dengue_vaccine. Consulté le 16/10/2026.
 <a id="ref-6"></a>[6] Santé publique France (2026). Chikungunya, dengue, Zika et West Nile en France hexagonale : bulletin de surveillance renforcée du 21/10/2026 (données au 19/10/2026). https://www.santepubliquefrance.fr/sites/default/files/2026-10/bullnat_arboviroses_20261021.pdf. Consulté le 23/10/2026.
+
+<a id="ref-7"></a>[7] ECDC (2026). Seasonal surveillance of dengue in the EU/EEA, weekly report — mise à jour semaine 43, données au 21/10/2026 (publiée le 23/10/2026). https://dengue-weekly.ecdc.europa.eu/. Consulté le 24/10/2026.
