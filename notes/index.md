@@ -1,8 +1,8 @@
 # Index des notes de connaissance
 
-| Note | Sujet | Alias | Niveau N (veille du 24/10/2026) | Dernière mise à jour |
+| Note | Sujet | Alias | Niveau N (veille du 25/10/2026) | Dernière mise à jour |
 |---|---|---|---|---|
-| [virus-ebola-bundibugyo](virus-ebola-bundibugyo.md) | Maladie à virus Ebola (virus Bundibugyo), RD Congo 2026 | BDBV, Ebola Bundibugyo | N = 2 | 24/10/2026 |
+| [virus-ebola-bundibugyo](virus-ebola-bundibugyo.md) | Maladie à virus Ebola (virus Bundibugyo), RD Congo 2026 | BDBV, Ebola Bundibugyo | N = 2 | 25/10/2026 |
 | [virus-chikungunya](virus-chikungunya.md) | Chikungunya autochtone | CHIKV | N = 1 | 24/10/2026 |
 | [virus-west-nile](virus-west-nile.md) | Virus West Nile, saison 2026 record en Europe | WNV | N = 1 | 24/10/2026 |
 | [rougeole](rougeole.md) | Rougeole, résurgence dans l'UE/EEE | morbillivirus | N = 1 | 19/10/2026 |
