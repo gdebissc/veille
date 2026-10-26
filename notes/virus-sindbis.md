@@ -19,6 +19,8 @@ Le SINV appartient au genre *Alphavirus* (famille des *Togaviridae*), transmis �
 Aucun vaccin n'est homologué contre le SINV ; la prise en charge est symptomatique (antalgiques, anti-inflammatoires) et la prévention repose sur la protection contre les piqûres et la surveillance entomologique [[2](#ref-2)].
 
 ### Situation épidémiologique
+- **Veille du 26/10/2026 :** aucune donnée nouvelle publiée ce lundi matin dans les sources autorisées (derniers bilans du 21–23/10 inchangés ; CDTR semaine 43 et veille COREB attendus les 27–28/10) ; niveau N = 1 (E = 7) maintenu.
+
 
 - **Veille du 19/10/2026 :** aucun nouveau cas signalé ; situation inchangée : 1 cas symptomatique autochtone dans le sud-ouest de l'Allemagne (début des signes le 12/07/2026) (source : ECDC).
 
