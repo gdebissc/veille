@@ -15,6 +15,8 @@ Le chikungunya est une arbovirose transmise par les moustiques *Aedes*, capable 
 Le virus du chikungunya est un alphavirus à ARN simple brin de polarité positive, enveloppé, de la famille des *Togaviridae*. Il est transmis à l'humain par les piqûres de moustiques *Aedes aegypti* et *Aedes albopictus* ; ce dernier est implanté dans 83 des 96 départements métropolitains français en 2026 [[3](#ref-3)]. La maladie associe le plus souvent fièvre brutale et arthralgies souvent invalidantes ; les formes chroniques (arthralgies persistantes) sont fréquentes et les formes sévères rares [[1](#ref-1)].
 
 ### Situation épidémiologique
+
+- **Veille du 29/10/2026 :** le bulletin national SPF du 28/10 (données au 26/10) est publié — **205 cas autochtones de chikungunya en France hexagonale, répartis en 29 épisodes de transmission vectorielle** (+22 cas et +7 épisodes par rapport au bilan au 19/10 : 183 cas / 22 épisodes), dans le Tarn, le Lot, le Gard, la Gironde, les Landes, les Pyrénées-Atlantiques, le Val-de-Marne, la Seine-Saint-Denis (département nouvellement concerné) et le Var ; 10 épisodes sont clos ; les plus grands foyers restent Prayssac (Lot, 36 cas) et Prignac-et-Marcamps (Gironde, 30 cas, clos) ; 162 cas importés depuis le 1er mai ; la courbe épidémique montre un pic en semaine 38 (semaine du 14 septembre) [[10](#ref-10)]. Dernier point ECDC disponible inchangé (semaine 43, données au 21/10 : 182 cas autochtones en France, 1 cas en Italie ; rapport de la semaine 44 non publié). Niveau maintenu : **N = 1 (E = 11, borderline)**.
 - **Veille du 26/10/2026 :** aucune donnée nouvelle publiée ce lundi matin dans les sources autorisées (mises à jour ECDC de la semaine 43 du 23/10, bulletin SPF du 21/10, pages US CDC du 14/10 et CDTR semaine 42 inchangés ; rapport hebdomadaire OMS, CDTR semaine 43 et veille COREB attendus les 26–28/10) ; niveau N = 1 (E = 11) maintenu.
 
 
@@ -58,3 +60,5 @@ Les principaux fronts portent sur les stratégies de déploiement vaccinal en co
 <a id="ref-7"></a>[7] https://www.santepubliquefrance.fr/en/news/arboviral-diseases-2026-mosquito-borne-diseases-continue-spread-summer
 <a id="ref-8"></a>[8] https://chik-weekly.ecdc.europa.eu/
 <a id="ref-9"></a>[9] Santé publique France (2026). Chikungunya, dengue, Zika et West Nile en France hexagonale : bulletin de surveillance renforcée du 21/10/2026 (données au 19/10/2026). https://www.santepubliquefrance.fr/sites/default/files/2026-10/bullnat_arboviroses_20261021.pdf
+<a id="ref-10"></a>[10] Santé publique France (2026). Chikungunya, dengue, Zika et West Nile en France hexagonale : bulletin de surveillance renforcée du 28/10/2026 (données au 26/10/2026). https://www.santepubliquefrance.fr/sites/default/files/2026-10/bullnat_arboviroses_20261028.pdf. Consulté le 29/10/2026.
+
