@@ -19,6 +19,8 @@ Le virus de la dengue (genre *Orthoflavivirus*, quatre sérotypes DENV-1 à 4) e
 Il n'existe pas de traitement antiviral spécifique ; la prise en charge est symptomatique, avec réhydratation et surveillance des formes sévères en milieu hospitalier [[5](#ref-5)]. Deux vaccins sont commercialisés : Dengvaxia (Sanofi, chimérique vivant atténué, homologué dans l'UE en 2018), recommandé uniquement chez les personnes déjà infectées par la dengue en raison du risque accru de dengue sévère chez les séronégatifs, et Qdenga/TAK-003 (Takeda, vivant atténué tétravalent, deux doses à 3 mois d'intervalle), autorisé dans plus de 40 pays dont l'UE (2022) et l'Inde [[4](#ref-4), [5](#ref-5)]. La prévention repose sur la lutte antivectorielle et la protection contre les piqûres.
 
 ### Situation épidémiologique
+
+- **Veille du 29/10/2026 :** le bulletin national SPF du 28/10 (données au 26/10) fait état de **8 cas autochtones de dengue en France hexagonale, répartis en 5 épisodes** (+1 cas et aucun nouvel épisode par rapport au bilan au 19/10 : 7 cas / 5 épisodes), dans le Tarn, l'Hérault, les Bouches-du-Rhône, le Var et la Dordogne ; 4 épisodes sont clos ; **467 cas importés depuis le 1er mai** [[8](#ref-8)]. Dernier point ECDC disponible inchangé (semaine 43, données au 21/10 : 80 cas autochtones dans l'UE/EEE — Italie 73, France 7 ; rapport de la semaine 44 non publié). Niveau maintenu : **N = 1 (E = 9)**.
 - **Veille du 26/10/2026 :** aucune donnée nouvelle publiée ce lundi matin dans les sources autorisées (derniers bilans du 21–23/10 inchangés ; CDTR semaine 43 et veille COREB attendus les 27–28/10) ; niveau N = 1 (E = 9) maintenu.
 
 
@@ -54,3 +56,5 @@ Il n'existe pas de traitement antiviral spécifique ; la prise en charge est sym
 <a id="ref-6"></a>[6] Santé publique France (2026). Chikungunya, dengue, Zika et West Nile en France hexagonale : bulletin de surveillance renforcée du 21/10/2026 (données au 19/10/2026). https://www.santepubliquefrance.fr/sites/default/files/2026-10/bullnat_arboviroses_20261021.pdf. Consulté le 23/10/2026.
 
 <a id="ref-7"></a>[7] ECDC (2026). Seasonal surveillance of dengue in the EU/EEA, weekly report — mise à jour semaine 43, données au 21/10/2026 (publiée le 23/10/2026). https://dengue-weekly.ecdc.europa.eu/. Consulté le 24/10/2026.
+<a id="ref-8"></a>[8] Santé publique France (2026). Chikungunya, dengue, Zika et West Nile en France hexagonale : bulletin de surveillance renforcée du 28/10/2026 (données au 26/10/2026). https://www.santepubliquefrance.fr/sites/default/files/2026-10/bullnat_arboviroses_20261028.pdf. Consulté le 29/10/2026.
+
