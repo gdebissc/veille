@@ -1,6 +1,6 @@
 # Virus West Nile (WNV) — saison 2026 record en Europe et diffusion en France
 
-- **Date :** 2026-10-24 (mise à jour de la veille du jour)
+- **Date :** 2026-10-29 (mise à jour de la veille du jour)
 - **Sujet :** Maladies infectieuses émergentes / arboviroses
 - **Type :** veille
 
