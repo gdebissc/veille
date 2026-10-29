@@ -1,6 +1,6 @@
 # Virus du chikungunya (CHIKV) — transmission autochtone en France et circulation mondiale en 2026
 
-- **Date :** 2026-10-24 (mise à jour de la veille du jour)
+- **Date :** 2026-10-29 (mise à jour de la veille du jour)
 - **Sujet :** Maladies infectieuses émergentes / arboviroses
 - **Type :** veille
 
