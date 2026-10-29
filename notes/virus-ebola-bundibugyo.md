@@ -5,7 +5,7 @@
 - **Agents liés :** virus-ebola-bundibugyo
 - **Niveau N associé :** N = 2 (E = 14) à la veille du 28/10/2026
 - **Créée le :** date non retrouvée (historique git tronqué) ; version fusionnée du 15/10/2026
-- **Dernière mise à jour :** 28/10/2026
+- **Dernière mise à jour :** 29/10/2026
 - **Dernière vérification de l'état de la recherche :** 16/10/2026
 
 ## Résumé
@@ -23,6 +23,8 @@ La transmission se fait par contact avec les liquides corporels d'une personne m
 La prise en charge repose sur les soins de soutien : réhydratation, correction des troubles électrolytiques, traitement de la fièvre, de la douleur, des vomissements et de la diarrhée, et des infections associées [[7](#ref-7)]. Les deux traitements approuvés par la FDA, Inmazeb et Ebanga, ne concernent que l'espèce Orthoebolavirus zairense [[7](#ref-7)]. Aucun vaccin ni traitement spécifique n'est approuvé pour le virus Bundibugyo [[3](#ref-3)]. La réponse repose donc presque entièrement sur des mesures non pharmaceutiques : isolement et contrôle de l'infection [[8](#ref-8)].
 
 ### Situation épidémiologique
+
+- **Veille du 29/10/2026 :** la page ECDC multi-pays a été mise à jour le 28/10 à 16h00 (données au 26/10) — **10 141 cas confirmés et 4 928 décès en RD Congo** (+81 cas et +41 décès depuis le bilan au 25/10 ; létalité brute ≈ 48,6 %, calcul), transmission communautaire en cours dans les huit provinces [[49](#ref-49)] ; Kenya inchangé (9 cas dont 2 décès au 26/10, dernier cas le 20/10) ; **au Nigéria, le cas importé et l'un de ses contacts proches ont été médicalement évacués vers la Suisse et 54 contacts étaient tracés et suivis au 26/10** [[49](#ref-49)] ; la page US CDC du 28/10 qualifie la flambée de **deuxième plus grande épidémie d'Ebola jamais documentée** (aucun cas aux États-Unis, flambée ougandaise terminée) [[50](#ref-50)] ; la veille COREB du 28/10 confirme l'extension à 8 provinces et un taux de létalité brut de 49 % [[51](#ref-51)] ; le rapport hebdomadaire OMS AFRO n°24 (données attendues au 26/10) n'était toujours pas publié au moment de la veille, et les conclusions de la réunion ministérielle Africa CDC du 28/10 n'étaient pas encore publiées. Niveau maintenu : **N = 2 (E = 14)**.
 
 - **Veille du 28/10/2026 :** la page ECDC multi-pays a été mise à jour le 27/10 à 16h30 (données au 25/10) — **10 060 cas confirmés et 4 887 décès en RD Congo : l'épidémie dépasse les 10 000 cas confirmés** (létalité brute ≈ 48,6 %, calcul), huit provinces affectées [[45](#ref-45)] ; Kenya inchangé (9 cas dont 2 décès au 26/10) ; **le cas nigérian a été médicalement évacué vers la Suisse** et **trois experts ECDC sont déployés au Nigéria depuis le 26/10** (surveillance, recherche des contacts, IPC, préparation) [[45](#ref-45), [46](#ref-46)] ; la page US CDC du 27/10 précise que la flambée ougandaise est terminée (21 cas dont 3 décès, dernier cas le 21/06/2026) et que le Sud-Kivu ne rapporte plus de cas confirmé depuis le 29/05/2026 (aucun cas aux États-Unis, risque faible) [[48](#ref-48)] ; communiqué conjoint Africa CDC du 27/10 (1,5 million USD d'appui au Kenya, 10 experts déployés, équipements d'environ 350 000 USD pour le centre d'opérations d'urgence) ; **réunion extraordinaire des ministres africains de la Santé le 28/10/2026** [[47](#ref-47), [39](#ref-39)] ; le rapport hebdomadaire OMS AFRO n°24 n'était toujours pas publié au moment de la veille. Niveau maintenu : **N = 2 (E = 14)**.
 
@@ -125,6 +127,7 @@ Le premier test RT-PCR à obtenir une autorisation d'usage d'urgence de l'OMS po
 | 26/10/2026 | Mise à jour de la veille : aucun nouveau bilan (DON622 et page ECDC du 23/10 inchangés) ; intégration du détail du rapport hebdomadaire OMS AFRO n°23 au 19/10 (2 574 guérisons, 1 029 cas en isolation, 31 725 contacts sous suivi, 301 cas de soignants dont 48 décès, occupation des lits 66,9 %, première baisse des décès hebdomadaires : -5,2 %) ; N = 2 (E = 14) maintenu | OMS Afrique (rapport n°23) |
 | 27/10/2026 | Mise à jour de la veille : bilan ECDC au 24/10/2026 (9 964 cas, 4 851 décès, létalité ≈ 48,7 %, huit provinces) ; deuxième décès au Kenya le 23/10 (9 cas dont 2 décès au 25/10) ; 53 contacts suivis au Nigéria ; sortie de quarantaine de 20 contacts kényans (OMS Afrique, 26/10) ; page US CDC du 26/10 inchangée sur le risque ; démarrage de l'essai vaccinal Tumaini à Bunia (premier participant vacciné le 26/10) ; N = 2 (E = 14) maintenu | ECDC, US CDC, OMS Afrique, MSF |
 | 28/10/2026 | Mise à jour de la veille : bilan ECDC au 25/10/2026 (**10 060 cas, 4 887 décès — seuil des 10 000 cas franchi**, létalité ≈ 48,6 %) ; Kenya inchangé (9 cas dont 2 décès au 26/10) ; cas nigérian évacué vers la Suisse ; déploiement de trois experts ECDC au Nigéria (26/10) ; page US CDC du 27/10 (flambée ougandaise terminée, aucun cas aux États-Unis) ; communiqué conjoint Africa CDC du 27/10 (1,5 M USD au Kenya) ; réunion ministérielle extraordinaire du 28/10 ; N = 2 (E = 14) maintenu | ECDC, US CDC, Africa CDC |
+| 29/10/2026 | Mise à jour de la veille : bilan ECDC au 26/10/2026 (10 141 cas, 4 928 décès, létalité ≈ 48,6 %, +81 cas/+41 décès vs 25/10) ; cas nigérian et un contact évacués en Suisse, 54 contacts suivis au 26/10 ; page US CDC du 28/10 (deuxième plus grande épidémie d'Ebola documentée) ; veille COREB du 28/10 ; N = 2 (E = 14) maintenu | ECDC, US CDC, COREB |
 
 
 ## Références
@@ -224,4 +227,9 @@ Le premier test RT-PCR à obtenir une autorisation d'usage d'urgence de l'OMS po
 <a id="ref-47"></a>[47] Africa CDC (2026). Africa CDC Commends Kenya's Decisive Leadership and Strengthens Joint Efforts to Contain Ebola (joint statement, 27/10/2026). https://africacdc.org/news-item/africa-cdc-commends-kenyas-decisive-leadership-and-strengthens-joint-efforts-to-contain-ebola/. Consulté le 28/10/2026.
 
 <a id="ref-48"></a>[48] US CDC (2026). Ebola Outbreak: Current Situation (mise à jour du 27/10/2026). https://www.cdc.gov/ebola/situation-summary/index.html. Consulté le 28/10/2026.
+<a id="ref-49"></a>[49] ECDC (2026). Ebola disease: Multi-country outbreak 2026 (page de situation, mise à jour du 28/10/2026 à 16h00, données jusqu'au 26/10/2026). https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026. Consulté le 29/10/2026.
+
+<a id="ref-50"></a>[50] US CDC (2026). Ebola Outbreak: Current Situation (mise à jour du 28/10/2026). https://www.cdc.gov/ebola/situation-summary/index.html. Consulté le 29/10/2026.
+
+<a id="ref-51"></a>[51] COREB Mission Nationale (2026). Veille épidémiologique REB de la COREB du 28/10/2026. https://www.coreb.infectiologie.com/UserFiles/File/veille-reb/veille-epidemiologique-reb-de-la-coreb-20261028.pdf. Consulté le 29/10/2026.
 
