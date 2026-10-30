@@ -1,6 +1,6 @@
 # Virus Shamonda (souche SHAV-EU1) : premier cas humain mondial, France, 2026
 
-- **Date :** 2026-10-27
+- **Date :** 2026-10-30
 - **Sujet :** Virus Shamonda (SHAV, genre Orthobunyavirus, sérogroupe Simbu) — émergence européenne 2026 et premier cas humain mondial
 - **Type :** veille
 
@@ -25,6 +25,9 @@ Le virus se transmet entre ruminants (bovins, ovins, caprins) par piqûres de mo
 Le seul cas humain documenté est une encéphalite fatale survenue environ un mois après une greffe de cellules souches allogénique, avec détection du virus dans le liquide céphalorachidien par méta-transcriptomique, confirmée par RT-PCR et séquençage [[5](#ref-5), [6](#ref-6)]. Le spectre clinique en population immunocompétente est inconnu ; il est impossible de conclure à une pathogénicité pour la population générale à partir de ce cas unique [[5](#ref-5)].
 
 ### Situation épidémiologique
+
+- **Veille du 30/10/2026 :** aucune donnée humaine nouvelle depuis l'annonce du 22/10/2026 (dernier point ECDC publié le 27/10, sans changement) ; l'activité des Culicoides décline avec le refroidissement des températures en Europe ; situation animale inchangée au dernier point (bovins dans 52 départements français, circulation dans 11 pays européens) ; niveau N = 1 (E = 10) maintenu.
+
 
 - **Emergence animale en Europe (2026).** Des signes cliniques (fièvre, diarrhée, chute de production laitière) sont rapportés dès mi-juin 2026 chez des bovins laitiers du sud de l'Allemagne, de Suisse et de l'est de la France ; après exclusion des principaux agents, une RT-PCR pan-Simbuvirus puis le séquençage métagénomique permettent d'identifier un virus Shamonda et de reconstituer des génomes complets — première détection du virus en Europe [[3](#ref-3), [12](#ref-12), [13](#ref-13)]. Deux introductions indépendantes ont été identifiées en Allemagne, désignées clades SHAV-EU1 et SHAV-EU2 [[4](#ref-4)]. Le virus s'est depuis propagé chez des animaux d'élevage en Allemagne, Autriche, France, Irlande, Italie, Liechtenstein, Luxembourg, Pays-Bas, Portugal, Suisse et Espagne, ainsi qu'à Jersey [[5](#ref-5)].
 - **Situation en France (au 20/10/2026).** Le virus a été détecté chez des bovins dans 52 départements hexagonaux, chez des ovins dans deux départements (Oise, Aveyron) et chez un cheval (Hérault) [[2](#ref-2), [14](#ref-14)].
