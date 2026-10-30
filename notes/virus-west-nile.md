@@ -1,6 +1,6 @@
 # Virus West Nile (WNV) — saison 2026 record en Europe et diffusion en France
 
-- **Date :** 2026-10-29 (mise à jour de la veille du jour)
+- **Date :** 2026-10-30 (mise à jour de la veille du jour)
 - **Sujet :** Maladies infectieuses émergentes / arboviroses
 - **Type :** veille
 
@@ -15,6 +15,9 @@ Le virus West Nile (WNV) est un flavivirus transmis par les moustiques du genre 
 Le WNV appartient au genre *Orthoflavivirus* (famille des *Flaviviridae*), qui comprend aussi les virus de l'encéphalite japonaise, de la dengue, de Zika et de la fièvre jaune [[5](#ref-5)]. La transmission humaine est principalement vectorielle (moustiques *Culex* infectés par des oiseaux) ; la plupart des infections sont asymptomatiques, et moins de 1 % évoluent vers une maladie neurovasive (méningite, encéphalite, paralysie flasque), dont la létalité peut atteindre 17 % chez les personnes vulnérables, en particulier âgées ou immunodéprimées [[3](#ref-3)]. La transmission est possible par transfusion, greffe et voie périnatale [[3](#ref-3)].
 
 ### Situation épidémiologique
+
+- **Veille du 30/10/2026 :** aucune donnée nouvelle publiée dans les sources autorisées — le rapport hebdomadaire ECDC de la semaine 44 n'était pas publié au moment de la veille (dernier disponible : semaine 43, 1 965 cas autochtones dans 20 pays de l'UE/EEE au 21/10, saison la plus importante jamais documentée en Europe) [[1](#ref-1)] et le dernier bulletin national SPF reste celui du 28/10 (201 cas autochtones en France au 26/10, huit régions) [[10](#ref-10)] ; l'activité est en déclin saisonnier après le pic de fin août ; niveau N = 1 (E = 11, borderline) maintenu.
+
 
 - **Veille du 29/10/2026 :** le bulletin national SPF du 28/10 (données au 26/10) fait état de **201 cas autochtones d'infection à virus West Nile en France hexagonale (+6 par rapport à la semaine précédente)**, dans huit régions (PACA, Occitanie, Île-de-France, Auvergne-Rhône-Alpes, Nouvelle-Aquitaine, Pays de la Loire, Centre-Val de Loire, Corse) ; pour 20 cas, aucun lieu précis de contamination n'a pu être identifié [[10](#ref-10)]. Dernier point ECDC disponible inchangé (semaine 43, données au 21/10 : 1 965 cas autochtones dans 20 pays de l'UE/EEE, dont Italie 770, Grèce 457, France 173 ; rapport de la semaine 44 non publié). Niveau maintenu : **N = 1 (E = 11, borderline)**.
 - **Veille du 26/10/2026 :** aucune donnée nouvelle publiée ce lundi matin dans les sources autorisées (mises à jour ECDC de la semaine 43 du 23/10, bulletin SPF du 21/10, pages US CDC du 14/10 et CDTR semaine 42 inchangés ; rapport hebdomadaire OMS, CDTR semaine 43 et veille COREB attendus les 26–28/10) ; niveau N = 1 (E = 11) maintenu.
