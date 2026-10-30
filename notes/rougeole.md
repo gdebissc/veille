@@ -1,6 +1,6 @@
 # Rougeole — résurgence en Europe et enjeux d'élimination (2026)
 
-- **Date :** 2026-10-19 (mise à jour de la veille du jour)
+- **Date :** 2026-10-30 (mise à jour de la veille du jour)
 - **Sujet :** Maladies infectieuses émergentes / maladies à prévention vaccinale
 - **Type :** veille
 
@@ -19,6 +19,9 @@ La rougeole est causée par un morbillivirus (famille des *Paramyxoviridae*), tr
 La vaccination par le vaccin vivant atténué, seul ou combiné (rougeole-rubéole, ROR), administrée en deux doses, est la pierre angulaire de la prévention ; deux doses atteignent une efficacité d'environ 97 % ; l'immunité de troupe requiert une couverture d'au moins 95 % sur chaque dose [[2](#ref-2)]. Il n'existe pas de traitement antiviral spécifique ; la prise en charge est supportive, avec supplémentation en vitamine A recommandée par l'OMS dans les zones d'endémie [[2](#ref-2)].
 
 ### Situation épidémiologique
+
+- **Veille du 30/10/2026 :** aucune donnée nouvelle publiée dans les sources autorisées (dernier point mensuel ECDC inchangé : 143 cas rapportés par l'UE/EEE en août 2026) ; niveau N = 1 (E = 11, borderline) maintenu.
+
 - **Veille du 26/10/2026 :** aucune donnée nouvelle publiée ce lundi matin dans les sources autorisées (mises à jour ECDC de la semaine 43 du 23/10, bulletin SPF du 21/10, pages US CDC du 14/10 et CDTR semaine 42 inchangés ; rapport hebdomadaire OMS, CDTR semaine 43 et veille COREB attendus les 26–28/10) ; niveau N = 1 (E = 11) maintenu.
 
 
