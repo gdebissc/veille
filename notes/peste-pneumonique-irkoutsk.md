@@ -1,6 +1,6 @@
 # Pneumonie d'étiologie indéterminée / peste pneumonique suspectée — épisode d'Irkoutsk (Russie, octobre 2026)
 
-- **Date :** 2026-10-19 (mise à jour de la veille du jour)
+- **Date :** 2026-10-30 (mise à jour de la veille du jour)
 - **Sujet :** Maladies infectieuses émergentes / bactéries hautement pathogènes
 - **Type :** veille
 
@@ -19,6 +19,9 @@ La peste est causée par la bactérie *Yersinia pestis*, transmise à l'humain p
 Le traitement repose sur des antibiotiques administrés précocement ; les travailleurs en contact direct avec des patients atteints de peste pneumonique doivent porter des équipements de protection individuelle et recevoir une chimioprophylaxie antibiotique pendant sept jours ou toute la durée de l'exposition [[3](#ref-3)]. L'ECDC rappelle que la maladie peut être efficacement traitée par des antibiotiques disponibles dans l'Union européenne, où aucun cas de peste n'est signalé depuis des décennies [[4](#ref-4)]. Aucun vaccin contre la peste n'est largement disponible dans le monde [[3](#ref-3)].
 
 ### Situation épidémiologique
+
+- **Veille du 30/10/2026 :** aucun nouvel élément publié dans les sources autorisées depuis le DON620 du 10/10/2026 [[1](#ref-1)] ; l'OMS ne relève aucune transmission en cours et ne recommande aucune restriction de voyage ; niveau N = 1 (E = 9, provisoires) maintenu.
+
 - **Veille du 26/10/2026 :** aucune donnée nouvelle publiée ce lundi matin dans les sources autorisées (derniers bilans du 21–23/10 inchangés ; CDTR semaine 43 et veille COREB attendus les 27–28/10) ; niveau N = 1 (E = 9, provisoires) maintenu.
 
 
