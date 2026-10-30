@@ -1,6 +1,6 @@
 # Diphtérie toxinogène — circulation autochtone en Île-de-France et épidémie au Sénégal (2026)
 
-- **Date :** 2026-10-19 (mise à jour de la veille du jour)
+- **Date :** 2026-10-30 (mise à jour de la veille du jour)
 - **Sujet :** Maladies infectieuses émergentes / maladies à prévention vaccinale ré-émergentes
 - **Type :** veille
 
@@ -19,6 +19,9 @@ La diphtérie est causée par la bactérie *Corynebacterium diphtheriae*, hautem
 Le traitement de la diphtérie respiratoire repose sur l'administration rapide de l'antitoxine diphtérique équine (DAT), sans attendre la confirmation de laboratoire, associée aux antibiotiques (pénicilline ou macrolides) pendant 14 jours, à l'isolement et à la surveillance des contacts [[5](#ref-5), [6](#ref-6)]. La DAT n'est plus produite aux États-Unis et son approvisionnement mondial est fragile : les enquêtes de 2025 documentent des ruptures et des délais de production, et des anticorps monoclonaux anti-toxine sont en développement [[4](#ref-4)].
 
 ### Situation épidémiologique
+
+- **Veille du 30/10/2026 :** aucune donnée nouvelle publiée dans les sources autorisées (la COREB publie tous les 15 jours ; dernier point : veille du 28/10 — neuf pays africains touchés en 2026, Sénégal 248 cas et 11 décès au 04/10) ; aucun nouveau cas français documenté ; niveau N = 1 (E = 10) maintenu.
+
 - **Veille du 26/10/2026 :** aucune donnée nouvelle publiée ce lundi matin dans les sources autorisées (mises à jour ECDC de la semaine 43 du 23/10, bulletin SPF du 21/10, pages US CDC du 14/10 et CDTR semaine 42 inchangés ; rapport hebdomadaire OMS, CDTR semaine 43 et veille COREB attendus les 26–28/10) ; niveau N = 1 (E = 10) maintenu.
 
 
