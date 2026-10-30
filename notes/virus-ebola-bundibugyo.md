@@ -5,7 +5,7 @@
 - **Agents liés :** virus-ebola-bundibugyo
 - **Niveau N associé :** N = 2 (E = 14) à la veille du 28/10/2026
 - **Créée le :** date non retrouvée (historique git tronqué) ; version fusionnée du 15/10/2026
-- **Dernière mise à jour :** 29/10/2026
+- **Dernière mise à jour :** 30/10/2026
 - **Dernière vérification de l'état de la recherche :** 16/10/2026
 
 ## Résumé
@@ -23,6 +23,9 @@ La transmission se fait par contact avec les liquides corporels d'une personne m
 La prise en charge repose sur les soins de soutien : réhydratation, correction des troubles électrolytiques, traitement de la fièvre, de la douleur, des vomissements et de la diarrhée, et des infections associées [[7](#ref-7)]. Les deux traitements approuvés par la FDA, Inmazeb et Ebanga, ne concernent que l'espèce Orthoebolavirus zairense [[7](#ref-7)]. Aucun vaccin ni traitement spécifique n'est approuvé pour le virus Bundibugyo [[3](#ref-3)]. La réponse repose donc presque entièrement sur des mesures non pharmaceutiques : isolement et contrôle de l'infection [[8](#ref-8)].
 
 ### Situation épidémiologique
+
+- **Veille du 30/10/2026 :** la page ECDC multi-pays a été mise à jour le 29/10 à 16h00 (données au 27/10) — **10 193 cas confirmés et 4 960 décès en RD Congo** (+52 cas et +32 décès depuis le bilan au 26/10 ; létalité brute ≈ 48,7 %, calcul) [[52](#ref-52)] ; au Nigéria, **62 contacts identifiés et suivis au 27/10** (contre 54 au 26/10), trois experts ECDC déployés depuis le 26/10 [[52](#ref-52)] ; au Kenya, situation inchangée (9 cas confirmés dont 2 décès, deuxième décès le 23/10, dernier cas le 20/10) et **20 contacts du cas index sortis de quarantaine le 26/10** [[52](#ref-52), [53](#ref-53)] ; la page US CDC du 29/10 confirme un risque faible pour les États-Unis (aucun cas confirmé) et une épidémie restant la deuxième plus grande jamais documentée [[54](#ref-54)] ; niveau N = 2 (E = 14) maintenu.
+
 
 - **Veille du 29/10/2026 :** la page ECDC multi-pays a été mise à jour le 28/10 à 16h00 (données au 26/10) — **10 141 cas confirmés et 4 928 décès en RD Congo** (+81 cas et +41 décès depuis le bilan au 25/10 ; létalité brute ≈ 48,6 %, calcul), transmission communautaire en cours dans les huit provinces [[49](#ref-49)] ; Kenya inchangé (9 cas dont 2 décès au 26/10, dernier cas le 20/10) ; **au Nigéria, le cas importé et l'un de ses contacts proches ont été médicalement évacués vers la Suisse et 54 contacts étaient tracés et suivis au 26/10** [[49](#ref-49)] ; la page US CDC du 28/10 qualifie la flambée de **deuxième plus grande épidémie d'Ebola jamais documentée** (aucun cas aux États-Unis, flambée ougandaise terminée) [[50](#ref-50)] ; la veille COREB du 28/10 confirme l'extension à 8 provinces et un taux de létalité brut de 49 % [[51](#ref-51)] ; le rapport hebdomadaire OMS AFRO n°24 (données attendues au 26/10) n'était toujours pas publié au moment de la veille, et les conclusions de la réunion ministérielle Africa CDC du 28/10 n'étaient pas encore publiées. Niveau maintenu : **N = 2 (E = 14)**.
 
@@ -233,3 +236,8 @@ Le premier test RT-PCR à obtenir une autorisation d'usage d'urgence de l'OMS po
 
 <a id="ref-51"></a>[51] COREB Mission Nationale (2026). Veille épidémiologique REB de la COREB du 28/10/2026. https://www.coreb.infectiologie.com/UserFiles/File/veille-reb/veille-epidemiologique-reb-de-la-coreb-20261028.pdf. Consulté le 29/10/2026.
 
+<a id="ref-52"></a>[52] ECDC (2026). Ebola disease: Multi-country outbreak 2026 (page de situation, mise à jour du 29/10/2026 à 16h00, données jusqu'au 27/10/2026). https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026. Consulté le 30/10/2026.
+
+<a id="ref-53"></a>[53] OMS Bureau régional de l'Afrique (2026). Twenty contacts of Kenya's first Ebola case released from quarantine (26/10/2026). https://www.afro.who.int/countries/kenya/news/twenty-contacts-kenyas-first-ebola-case-released-quarantine. Consulté le 30/10/2026.
+
+<a id="ref-54"></a>[54] US CDC (2026). Ebola Outbreak: Current Situation (mise à jour du 29/10/2026). https://www.cdc.gov/ebola/situation-summary/index.html. Consulté le 30/10/2026.
