@@ -1,6 +1,6 @@
 # Fièvre de Crimée-Congo (CCHF) — cas autochtones en Espagne et candidats vaccinaux (2026)
 
-- **Date :** 2026-10-19 (mise à jour de la veille du jour)
+- **Date :** 2026-10-30 (mise à jour de la veille du jour)
 - **Sujet :** Maladies infectieuses émergentes / fièvres hémorragiques virales à tiques
 - **Type :** veille
 
@@ -19,6 +19,9 @@ Le virus CCHF (genre *Orthonairovirus*, famille des *Nairoviridae*) est un virus
 Il n'existe pas de vaccin homologué ni de traitement antiviral validé ; la ribavirine est utilisée dans certaines pratiques sans preuve d'efficacité consolidée, et la prise en charge repose sur les soins de support et le contrôle de l'infection en soins intensifs [[3](#ref-3), [5](#ref-5)]. La prévention repose sur l'évitement des piqûres de tiques et la protection des professions agricoles et abattoirs dans les zones d'endémie.
 
 ### Situation épidémiologique
+
+- **Veille du 30/10/2026 :** aucune donnée nouvelle publiée dans les sources autorisées (l'ECDC a clos sa surveillance hebdomadaire de la saison 2026 ; 4 cas autochtones en Espagne, aucun nouveau cas depuis la semaine 34) ; niveau N = 1 (E = 11, borderline) maintenu.
+
 - **Veille du 26/10/2026 :** aucune donnée nouvelle publiée ce lundi matin dans les sources autorisées (mises à jour ECDC de la semaine 43 du 23/10, bulletin SPF du 21/10, pages US CDC du 14/10 et CDTR semaine 42 inchangés ; rapport hebdomadaire OMS, CDTR semaine 43 et veille COREB attendus les 26–28/10) ; niveau N = 1 (E = 11) maintenu.
 
 
