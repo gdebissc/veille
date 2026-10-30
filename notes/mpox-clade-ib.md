@@ -1,6 +1,6 @@
 # Mpox clade Ib — circulation mondiale et transmission locale en Europe et aux États-Unis (2026)
 
-- **Date :** 2026-10-28 (mise à jour de la veille du jour)
+- **Date :** 2026-10-30 (mise à jour de la veille du jour)
 - **Sujet :** Maladies infectieuses émergentes / orthopoxviroses
 - **Type :** veille
 
@@ -19,6 +19,9 @@ Le mpox est causé par un orthopoxvirus dont il existe deux types (clades I et I
 Le vaccin JYNNEOS (MVA-BN), administré en schéma à deux doses à 28 jours d'intervalle, est le seul vaccin autorisé et recommandé pour la prophylaxie pré- et post-exposition chez l'enfant et l'adolescent [[7](#ref-7)]. Il est considéré comme sûr chez les personnes immunodéprimées, y compris vivant avec le VIH, bien que son efficacité puisse être réduite chez les personnes sévèrement immunodéprimées [[8](#ref-8)]. Le tecovirimat (TPOXX) est disponible via un protocole EA-IND de la FDA pour les formes graves ou les patients à risque de forme grave ; il n'a pas démontré d'efficacité clinique formelle dans le mpox [[7](#ref-7)].
 
 ### Situation épidémiologique
+
+- **Veille du 30/10/2026 :** aucune donnée nouvelle publiée dans les sources autorisées depuis la mise à jour US CDC du 27/10 (près de 60 000 cas de clade I et plus de 150 décès dans le monde depuis janvier 2024 ; près de 130 cas aux États-Unis, transmission domestique présumée dans 15 juridictions) [[2](#ref-2)] ; niveau N = 1 (E = 10) maintenu.
+
 - **Veille du 28/10/2026 :** pages US CDC renouvelées le 27/10/2026 — aux États-Unis, **près de 130 cas de clade I confirmés depuis novembre 2024 dans au moins 26 États et Porto Rico** (contre plus de 90 cas dans au moins 23 États au 14/10) et **transmission domestique présumée rapportée dans 15 juridictions** (contre plus de 10), confirmant la transition probable vers une transmission soutenue du clade Ib ; cumuls mondiaux rappelés : clade I ≈ 60 000 cas confirmés et > 150 décès depuis janvier 2024 ; clade II > 114 000 cas et > 220 décès depuis 2022 (dont ≈ 19 000 cas en 2025) [[1](#ref-1), [2](#ref-2), [9](#ref-9)]. Score de veille : E = 10 (TE = 4), N = 1 maintenu.
 
 - **Veille du 26/10/2026 :** aucune donnée nouvelle publiée ce lundi matin dans les sources autorisées (mises à jour ECDC de la semaine 43 du 23/10, bulletin SPF du 21/10, pages US CDC du 14/10 et CDTR semaine 42 inchangés ; rapport hebdomadaire OMS, CDTR semaine 43 et veille COREB attendus les 26–28/10) ; niveau N = 1 (E = 10) maintenu.
