@@ -44,8 +44,8 @@ def entete_note(md):
             champs = dict(zip(noms, vals))
             creee = champs.get("Créée le", "")
             maj = champs.get("Dernière mise à jour", "")
-            n = re.search(r"N\s*=\s*\d", champs.get("Niveau N associé", ""))
-            niveau = n.group(0).replace(" ", " ") if n else ""
+            n = re.match(r"\s*(?:N\s*=\s*)?(\d)\b", champs.get("Niveau N associé", ""))
+            niveau = f"N = {n.group(1)}" if n else ""
             break
     return titre, creee, maj, niveau
 
